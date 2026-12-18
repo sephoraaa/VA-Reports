@@ -1,0 +1,2151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SASReport xmlns="http://www.sas.com/sasreportmodel/bird-4.65.0" label="Retail Dashboard (Export to Excel Workbook)" features="promptModelV2" implicitInteractions="sectionPrompt reportPrompt sectionLink" createdLocale="en_US" createdVersion="4.0.2" dateCreated="2017-04-07T17:23:39Z" dateModified="2021-05-18T07:17:12Z" createdApplication="SAS Visual Analytics 8.1" lastModifiedApplication="SAS Visual Analytics 2020" nextUniqueNameIndex="8222">
+	<Results>
+		<Result ref="dd7311" type="relational" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:22.669Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses an aggregate measure.</Parameter>
+						<Parameter key="unsupportedFeature">Linked selection actions are not supported.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="Product Age" ref="bi7272" varname="bi7272" column="c0"/>
+				<StringVariable label="Product Health" ref="bi7273" varname="bi7273" column="c1"/>
+				<StringVariable label="Product Size" ref="bi7275" varname="bi7275" column="c2"/>
+				<NumericVariable format="PERCENT12.2" usage="quantitative" label="Actual vs Baseline" ref="bi7290" varname="bi7290" column="c3"/>
+				<NumericVariable format="PERCENT12." usage="quantitative" label="Actual vs Forecast" ref="bi7292" varname="bi7292" column="c4"/>
+				<NumericVariable format="PERCENT12.2" usage="quantitative" label="Forecast vs Baseline" ref="bi7620" varname="bi7620" column="c5"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<StringColumn maxLength="1" colname="c1" encoding="text"/>
+				<StringColumn maxLength="1" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<NumericColumn dataType="double" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+			</Columns>
+			<DefinedRowSortItems>
+				<DefinedMeasureSortItem variable="bi7290" sortDirection="descending"/>
+				<DefinedSortItem variable="bi7272" sortDirection="ascending"/>
+				<DefinedSortItem variable="bi7273" sortDirection="ascending"/>
+				<DefinedSortItem variable="bi7275" sortDirection="descending"/>
+			</DefinedRowSortItems>
+			<Data isIndexed="true" availableRowCount="13" contentKey="2BVAQEGBVCTO2JASYQ56RUWDR2NSV7FS" size="899" format="CSV" rowCount="13" grandTotal="false" dataLayout="minimal"><![CDATA[2,-100,-100,0.19726056835275924,0.05235345440153982,0.13769814062484004
+2,4,-100,0.19726056835275924,0.05235345440153982,0.13769814062484004
+2,4,1,0.19726056835275924,0.05235345440153982,0.13769814062484004
+0,-100,-100,0.0991980934979992,-0.03720661933447362,0.14167599774957293
+0,6,-100,0.13516405002809537,-0.0507557664631062,0.19586088587387296
+0,6,5,0.44879053732096313,-0.08999920775345288,0.5920761274770862
+0,6,1,0.08715222353809456,-0.04233034222601877,0.13520587680002744
+0,4,-100,0.08416913129880671,-0.031156182497427708,0.11903395749947925
+0,4,1,0.10815854612140277,-0.02500610946392775,0.1365799897598474
+0,4,5,0.02898710629289867,-0.046062428339668865,0.07867342356790036
+3,-100,-100,-0.12119515827519609,-0.19525430808077615,0.09202801648923117
+3,4,-100,-0.12119515827519609,-0.19525430808077615,0.09202801648923117
+3,4,1,-0.12119515827519609,-0.19525430808077615,0.09202801648923117
+]]></Data>
+			<StringTable contentKey="VD6TDELCHXYVVZVZTZNOIRA5FCGIAA6K" size="70" format="CSV" rowCount="7"><![CDATA["Dog"
+"Large"
+"Mature Dog"
+"Puppy"
+"Regular"
+"Small"
+"Weight Control"
+]]></StringTable>
+		</Result>
+		<Result ref="dd8193" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<Variables>
+				<StringVariable label="ChannelType" ref="bi8196" varname="bi8196" column="c0"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi8196" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="true" availableRowCount="3" contentKey="MLDECGXBI5GOSSCIXNDUMQUUK6EHHNX6" size="6" format="CSV" rowCount="3" grandTotal="false" dataLayout="minimal"><![CDATA[0
+1
+2
+]]></Data>
+			<StringTable contentKey="R6BRNCLSNVF6DJEOCRI537DJPQSGZZ3B" size="28" format="CSV" rowCount="3"><![CDATA["Internet"
+"Resale"
+"Store"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2854" type="relational" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:22.669Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses an aggregate measure.</Parameter>
+						<Parameter key="unsupportedFeature">Linked selection actions are not supported.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="Name" ref="bi2856" varname="bi2856" column="c0"/>
+				<NumericVariable format="DOLLAR8." usage="quantitative" definedAggregation="sum" label="Revenue ($) Actual" ref="bi2858" varname="bi2858" column="c1"/>
+				<NumericVariable format="PERCENT12.2" usage="quantitative" label="Actual vs Baseline" ref="bi7111" varname="bi7111" column="c2"/>
+				<NumericVariable format="PERCENT12." usage="quantitative" label="Actual vs Forecast" ref="bi7552" varname="bi7552" column="c3"/>
+				<NumericVariable format="PERCENT12.2" usage="quantitative" label="Forecast vs Baseline" ref="bi7628" varname="bi7628" column="c4"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<NumericColumn dataType="double" colname="c4" encoding="text"/>
+			</Columns>
+			<Data isIndexed="true" availableRowCount="12" contentKey="R47Q7FMHBZPPNX3T3MGBGWCGSOAM7MDW" size="854" format="CSV" rowCount="12" grandTotal="false" dataLayout="minimal"><![CDATA[0,2339.95,0.19726056835275924,0.05235345440153982,0.13769814062484004
+1,1428.37,0.1475340033581579,-0.019999725561227352,0.17095273673808775
+2,2329.06,-0.041452312555046236,-0.14000022154855055,0.11459062137312835
+3,5193.0,0.24265367459846468,0.06876701784571312,0.16269837471524012
+4,2412.26,0.02389249438660103,-0.0800028985175608,0.11293013068927042
+5,1318.36,-0.007131937070257509,-0.05000180147721139,0.045126258632505724
+6,2681.62,0.1256952636019796,-0.026044825720128003,0.15579781629508976
+7,2385.64,0.04686135550826073,-0.059998187484977795,0.1136801456875178
+8,1033.77,0.44879053732096313,-0.08999920775345288,0.5920761274770862
+9,1263.49,-0.04619948818214076,-0.06999904312559338,0.02559089296363667
+10,1576.47,-0.13696582834243923,-0.2099993485439958,0.09244741769130538
+11,966.8,-0.09420527474586589,-0.16999338947982934,0.09131025436829535
+]]></Data>
+			<StringTable contentKey="L4SWT4XVIXYBZBIGVZ3BKZYZPQRTCAGG" size="424" format="CSV" rowCount="12"><![CDATA["Iamz Dog Active Maturity 1X17.4 LB"
+"Iamz Dog Hlth Natl Bag 1X15.5 LB"
+"Iamz Dog Lamb and Rice 1X17.4 LB"
+"Iamz Dog Large Breed 1X17.4 LB"
+"Iamz Dog Mini Chunks 1X17.4 LB"
+"Iamz Dog Small Breed 4X7 LB"
+"Iamz Dog Weight Cntrl Lrg Breed 1X17.4 L"
+"Iamz Dog Weight Control 1X17.4 LB"
+"Iamz Healthy Nat Weight Control 4X7 LB"
+"Iamz Mini Chunks 5x4.0 LB"
+"Iamz Puppy Large Breed 1X17.4 LB"
+"Iamz Smart Puppy Original 1X17.4 LB"
+]]></StringTable>
+		</Result>
+		<Result ref="dd431" type="flattenedMultidimensional" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses a data item, filter, or rank that references a parameter.</Parameter>
+						<Parameter key="unsupportedFeature">The set of possible values for parameter &quot;Sales Change&quot; could not be derived. Parameters must be bound to data.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<OlapVariables>
+				<Hierarchy depth="1" label="Location" varname="bi6506" ref="bi6506">
+					<Level column="c0" uniqueLevelName="bi31" label="Region"/>
+					<DrillLevel label="State" uniqueLevelName="bi362"/>
+				</Hierarchy>
+				<Measure column="c1" format="DOLLAR14." definedAggregation="sum" usage="quantitative" label="Sales" varname="bi435" ref="bi435"/>
+				<Measure column="c2" format="DOLLAR12." definedAggregation="sum" usage="quantitative" label="Adjusted Sales" varname="bi436" ref="bi436"/>
+			</OlapVariables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi435" sortDirection="descending"/>
+				<DefinedSortItem variable="bi6506" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="7" contentKey="R7I37OH5HRVDUDC7I54HXJGFO3BQXABI" size="203" format="CSV" rowCount="7" grandTotal="false" dataLayout="minimal"><![CDATA[0,7850360.0,9420432.00000001
+6,6928792.0,8314550.4000000125
+1,6878669.0,8254402.800000008
+4,6503672.0,7804406.400000018
+5,6056772.0,7268126.400000023
+3,3002792.0,3603350.4000000064
+2,1686666.0,2023999.2
+]]></Data>
+			<StringTable contentKey="UR5Y34GNQNFOOISXSD7UXFVG5Z7BIHI6" size="113" format="CSV" rowCount="7"><![CDATA["US Atlantic Coast"
+"US Midwest"
+"US Northeast"
+"US South Central"
+"US Southeast"
+"US Southwest"
+"US West Coast"
+]]></StringTable>
+			<Parameters>
+				<Parameter label="Sales Change" prompt="pr380" dataType="double" format="PERCENT12.">0.2</Parameter>
+			</Parameters>
+		</Result>
+		<Result ref="dd374" type="relational" status="warning" dataLevel="baseline" label="Région" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses a data item, filter, or rank that references a parameter.</Parameter>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object type requires an advanced query.</Parameter>
+						<Parameter key="unsupportedFeature">The set of possible values for parameter &quot;Sales Change&quot; could not be derived. Parameters must be bound to data.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="State" ref="bi6697" varname="bi6697" column="c0"/>
+				<StringVariable label="ID de carte" ref="bi6696" varname="bi6696" column="c1"/>
+				<StringVariable label="ID de polygone" ref="bi6695" varname="bi6695" column="c2"/>
+				<NumericVariable format="PERCENT12." usage="quantitative" label="Adjust ROI" ref="bi7532" varname="bi7532" column="c3"/>
+				<StringVariable label="State" ref="bi7975" varname="bi7975" column="c4"/>
+				<NumericVariable format="DOLLAR12." usage="quantitative" label="Sales per SQFT" ref="bi7969" varname="bi7969" column="c5"/>
+				<NumericVariable format="DOLLAR14." usage="quantitative" label="Regular Sales Avg" ref="bi7970" varname="bi7970" column="c6"/>
+				<NumericVariable format="DOLLAR14." usage="quantitative" label="Sales" ref="bi7971" varname="bi7971" column="c7"/>
+				<NumericVariable format="DOLLAR12." usage="quantitative" label="Adjusted Sales" ref="bi7972" varname="bi7972" column="c8"/>
+				<StringVariable label="State" ref="bi7973" varname="bi7973" column="c9"/>
+				<NumericVariable format="PERCENT12." usage="quantitative" label="Adjust ROI" ref="bi7974" varname="bi7974" column="c10"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<StringColumn maxLength="2" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<NumericColumn dataType="double" colname="c6" encoding="text"/>
+				<NumericColumn dataType="double" colname="c7" encoding="text"/>
+				<NumericColumn dataType="double" colname="c8" encoding="text"/>
+				<StringColumn maxLength="2" colname="c9" encoding="text"/>
+				<NumericColumn dataType="double" colname="c10" encoding="text"/>
+			</Columns>
+			<DataFile contentKey="F6XA37QLHL6M6DRVOFAQSTGPUZERBBE2" size="4704" format="CSV" rowCount="41" grandTotal="false" dataLayout="minimal" file="dd374.csv" isIndexed="true" availableRowCount="41"/>
+			<StringTableFile contentKey="DNCVZHHLXXOWUXOOYPAQUR2ACPC3UYBC" size="555" format="CSV" rowCount="83" file="dd374index.csv"/>
+			<Parameters>
+				<Parameter label="Sales Change" prompt="pr380" dataType="double" format="PERCENT12.">0.2</Parameter>
+				<Parameter label="Cost Change" prompt="pr424" dataType="double" format="PERCENT12.">0.56</Parameter>
+			</Parameters>
+			<MapDataFiles>
+				<MapDataFile contentKey="C6ZVD7OAOSNYN46N64MPNUSDM22X6Z3M" size="479016" mapId="MAPSGFK.VANAMERICA1" file="dd374_MAPSGFK.VANAMERICA1.gml"/>
+			</MapDataFiles>
+		</Result>
+		<Result ref="dd7233" type="relational" status="success" dataLevel="interactive" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:22.669Z">
+			<Variables>
+				<StringVariable usage="rollup" label="Name" ref="bi8206" varname="ru0" column="c0"/>
+				<NumericVariable format="PERCENT12.2" usage="quantitative" label="Actual vs Baseline" ref="bi7237" varname="bi7237" column="c1"/>
+				<NumericVariable format="PERCENT12.2" usage="quantitative" label="Forecast vs Baseline" ref="bi7238" varname="bi7238" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="0" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi7237" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="13" contentKey="QLQP3FYAYXSSJFX3ZUWTKHLHLCBJGKCF" size="556" format="CSV" rowCount="13" grandTotal="false" dataLayout="rollup"><![CDATA[-100,0.006753138234964675,0.08525598542957835
+0,0.19726056835275924,0.13769814062484004
+1,0.1475340033581579,0.17095273673808775
+2,-0.041452312555046236,0.11459062137312835
+3,0.24265367459846468,0.16269837471524012
+4,0.02389249438660103,0.11293013068927042
+5,-0.007131937070257509,0.045126258632505724
+6,0.1256952636019796,0.15579781629508976
+7,0.04686135550826073,0.1136801456875178
+8,0.44879053732096313,0.5920761274770862
+9,-0.04619948818214076,0.02559089296363667
+10,-0.13696582834243923,0.09244741769130538
+11,-0.09420527474586589,0.09131025436829535
+]]></Data>
+			<StringTable contentKey="L4SWT4XVIXYBZBIGVZ3BKZYZPQRTCAGG" size="424" format="CSV" rowCount="12"><![CDATA["Iamz Dog Active Maturity 1X17.4 LB"
+"Iamz Dog Hlth Natl Bag 1X15.5 LB"
+"Iamz Dog Lamb and Rice 1X17.4 LB"
+"Iamz Dog Large Breed 1X17.4 LB"
+"Iamz Dog Mini Chunks 1X17.4 LB"
+"Iamz Dog Small Breed 4X7 LB"
+"Iamz Dog Weight Cntrl Lrg Breed 1X17.4 L"
+"Iamz Dog Weight Control 1X17.4 LB"
+"Iamz Healthy Nat Weight Control 4X7 LB"
+"Iamz Mini Chunks 5x4.0 LB"
+"Iamz Puppy Large Breed 1X17.4 LB"
+"Iamz Smart Puppy Original 1X17.4 LB"
+]]></StringTable>
+		</Result>
+		<Result ref="dd8052" type="flattenedMultidimensional" status="success" dataLevel="interactive" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<OlapVariables>
+				<Hierarchy depth="2" usage="rollup" varname="ru0" ref="bi8054">
+					<Level column="c0" uniqueLevelName="bi29" label="Department"/>
+					<Level column="c1" uniqueLevelName="bi28" label="Class"/>
+				</Hierarchy>
+				<Hierarchy depth="1" usage="rollup" label="ChannelType" varname="ru1" ref="bi8208">
+					<Level column="c2" uniqueLevelName="bi8208" label="ChannelType"/>
+				</Hierarchy>
+				<Hierarchy depth="2" label="Merchandise Hierarchy" varname="bi8054" ref="bi8054">
+					<Level column="c3" uniqueLevelName="bi29" label="Department"/>
+					<Level column="c4" uniqueLevelName="bi28" label="Class"/>
+				</Hierarchy>
+				<Measure column="c5" format="DOLLAR14." definedAggregation="sum" usage="quantitative" label="Sales" varname="bi8055" ref="bi8055"/>
+				<Measure column="c6" format="DOLLAR15." definedAggregation="sum" usage="quantitative" label="Marketing Budget" varname="bi8056" ref="bi8056"/>
+			</OlapVariables>
+			<Columns>
+				<StringColumn maxLength="0" colname="c0" encoding="text"/>
+				<StringColumn maxLength="0" colname="c1" encoding="text"/>
+				<StringColumn maxLength="0" colname="c2" encoding="text"/>
+				<StringColumn maxLength="0" colname="c3" encoding="text"/>
+				<StringColumn maxLength="0" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<NumericColumn dataType="double" colname="c6" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi8055" sortDirection="descending"/>
+				<DefinedSortItem variable="bi8054" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="BP3FWYMFVNY24EFAU3PB7HPVZIKOYYQ5" size="4378" format="CSV" rowCount="98" grandTotal="false" dataLayout="rollup" file="dd8052.csv" isIndexed="true" availableRowCount="98"/>
+			<StringTableFile contentKey="X7SYX5AFBIM6WZIDYM6CCZ62BMZF5NS6" size="317" format="CSV" rowCount="25" file="dd8052index.csv"/>
+		</Result>
+		<Result ref="dd8075" type="flattenedMultidimensional" status="success" dataLevel="interactive" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<OlapVariables>
+				<Hierarchy depth="2" usage="rollup" varname="ru0" ref="bi8077">
+					<Level column="c0" uniqueLevelName="bi29" label="Department"/>
+					<Level column="c1" uniqueLevelName="bi28" label="Class"/>
+				</Hierarchy>
+				<Hierarchy depth="1" usage="rollup" label="ChannelType" varname="ru1" ref="bi8209">
+					<Level column="c2" uniqueLevelName="bi8209" label="ChannelType"/>
+				</Hierarchy>
+				<Hierarchy depth="2" label="Merchandise Hierarchy" varname="bi8077" ref="bi8077">
+					<Level column="c3" uniqueLevelName="bi29" label="Department"/>
+					<Level column="c4" uniqueLevelName="bi28" label="Class"/>
+				</Hierarchy>
+				<Measure column="c5" format="DOLLAR14." definedAggregation="sum" usage="quantitative" label="Sales" varname="bi8078" ref="bi8078"/>
+				<Measure column="c6" format="DOLLAR15." definedAggregation="sum" usage="quantitative" label="Marketing Budget" varname="bi8079" ref="bi8079"/>
+			</OlapVariables>
+			<Columns>
+				<StringColumn maxLength="0" colname="c0" encoding="text"/>
+				<StringColumn maxLength="0" colname="c1" encoding="text"/>
+				<StringColumn maxLength="0" colname="c2" encoding="text"/>
+				<StringColumn maxLength="0" colname="c3" encoding="text"/>
+				<StringColumn maxLength="0" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<NumericColumn dataType="double" colname="c6" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi8078" sortDirection="descending"/>
+				<DefinedSortItem variable="bi8077" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="HESCWELFCLDQDUAMW25SZP4AGMXMFUPR" size="7770" format="CSV" rowCount="171" grandTotal="false" dataLayout="rollup" file="dd8075.csv" isIndexed="true" availableRowCount="171"/>
+			<StringTableFile contentKey="TGVPAZQEIPIY5G2T5POGLUTHZCQ6YEBR" size="658" format="CSV" rowCount="50" file="dd8075index.csv"/>
+		</Result>
+		<Result ref="dd8098" type="flattenedMultidimensional" status="success" dataLevel="interactive" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<OlapVariables>
+				<Hierarchy depth="2" usage="rollup" varname="ru1" ref="bi8100">
+					<Level column="c0" uniqueLevelName="bi29" label="Department"/>
+					<Level column="c1" uniqueLevelName="bi28" label="Class"/>
+				</Hierarchy>
+				<Hierarchy depth="1" usage="rollup" label="ChannelType" varname="ru0" ref="bi8210">
+					<Level column="c2" uniqueLevelName="bi8210" label="ChannelType"/>
+				</Hierarchy>
+				<Hierarchy depth="2" label="Merchandise Hierarchy" varname="bi8100" ref="bi8100">
+					<Level column="c3" uniqueLevelName="bi29" label="Department"/>
+					<Level column="c4" uniqueLevelName="bi28" label="Class"/>
+				</Hierarchy>
+				<Measure column="c5" format="DOLLAR14." definedAggregation="sum" usage="quantitative" label="Sales" varname="bi8101" ref="bi8101"/>
+				<Measure column="c6" format="DOLLAR15." definedAggregation="sum" usage="quantitative" label="Marketing Budget" varname="bi8102" ref="bi8102"/>
+			</OlapVariables>
+			<Columns>
+				<StringColumn maxLength="0" colname="c0" encoding="text"/>
+				<StringColumn maxLength="0" colname="c1" encoding="text"/>
+				<StringColumn maxLength="0" colname="c2" encoding="text"/>
+				<StringColumn maxLength="0" colname="c3" encoding="text"/>
+				<StringColumn maxLength="0" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<NumericColumn dataType="double" colname="c6" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi8101" sortDirection="descending"/>
+				<DefinedSortItem variable="bi8100" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="34" contentKey="P425N3WJVZPWGCQIMWQ6AMVH3A5QVQF4" size="1416" format="CSV" rowCount="34" grandTotal="false" dataLayout="rollup"><![CDATA[-100,-100,-100,-100,-100,1333338.0,4.608496059432988E10
+-100,-100,-100,7,-100,1333310.0,4.608496059204988E10
+-100,-100,-100,5,-100,28.0,2.2800000000000002
+-100,-100,8,-100,-100,1308323.0,4.4704556720059875E10
+-100,-100,8,7,-100,1308295.0,4.470455671777988E10
+-100,-100,8,5,-100,28.0,2.2800000000000002
+-100,-100,10,-100,-100,.,.
+-100,-100,11,-100,-100,25015.0,1.38040387427E9
+-100,-100,11,7,-100,25015.0,1.38040387427E9
+7,-100,8,7,-100,993978.0,2.554320406958988E10
+7,-100,8,7,9,314393.0,9.066016139540022E9
+7,-100,8,7,3,250612.0,5.981915504010012E9
+7,-100,8,7,4,209763.0,5.488940452280006E9
+7,-100,8,7,6,117799.0,2.9903931554000025E9
+7,-100,8,7,2,101411.0,2.0159388183600004E9
+7,-100,10,7,-100,.,.
+7,-100,11,7,-100,18993.0,8.8685889067E8
+7,-100,11,7,3,6334.0,2.8661975769E8
+7,-100,11,7,9,5700.0,2.6844117838000005E8
+7,-100,11,7,4,3049.0,1.2387231875E8
+7,-100,11,7,6,2212.0,1.0589766736000001E8
+7,-100,11,7,1,1698.0,1.0202796849000001E8
+7,-100,-100,7,-100,1012491.0,2.6374905006039875E10
+7,-100,-100,7,9,320093.0,9.334457317920023E9
+7,-100,-100,7,3,256946.0,6.268535261700008E9
+7,-100,-100,7,4,212812.0,5.612812771030005E9
+7,-100,-100,7,6,120011.0,3.096290822760002E9
+7,-100,-100,7,2,102629.0,2.0628088326300004E9
+5,-100,8,5,-100,28.0,2.2800000000000002
+5,-100,8,5,0,28.0,2.2800000000000002
+5,-100,10,5,-100,.,.
+5,-100,11,5,-100,.,.
+5,-100,-100,5,-100,28.0,2.2800000000000002
+5,-100,-100,5,0,28.0,2.2800000000000002
+]]></Data>
+			<StringTable contentKey="WRS5JM75NAO5NYM6SK6VMIGS6J6VF2QF" size="153" format="CSV" rowCount="12"><![CDATA["baby_toiletries"
+"bath & body"
+"diet & nutrition"
+"face"
+"fragrance sets"
+"grocery"
+"hair accessories"
+"health"
+"Internet"
+"oral care"
+"Resale"
+"Store"
+]]></StringTable>
+		</Result>
+		<Result ref="dd8127" type="flattenedMultidimensional" status="success" dataLevel="interactive" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-18T14:06:20.869Z">
+			<OlapVariables>
+				<Hierarchy depth="3" label="Time" varname="bi8122" ref="bi8122">
+					<Level column="c0" uniqueLevelName="bi8006" label="Year" format="BEST12."/>
+					<Level column="c1" uniqueLevelName="bi8017" label="Quarter" format="QTR4"/>
+					<Level column="c2" uniqueLevelName="bi8018" label="Month" format="MONTH7"/>
+				</Hierarchy>
+				<Hierarchy depth="1" label="ChannelType" varname="bi8211" ref="bi8211">
+					<Level column="c3" uniqueLevelName="bi8211" label="ChannelType"/>
+				</Hierarchy>
+				<Hierarchy depth="2" label="Location" varname="bi8124" ref="bi8124">
+					<Level column="c4" uniqueLevelName="bi31" label="Region"/>
+					<Level column="c5" uniqueLevelName="bi362" label="State"/>
+				</Hierarchy>
+				<Measure column="c6" format="DOLLAR14." definedAggregation="sum" usage="quantitative" label="Sales" varname="bi8123" ref="bi8123"/>
+			</OlapVariables>
+			<Columns>
+				<NumericColumn dataType="double" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericColumn dataType="date" colname="c2" encoding="text"/>
+				<StringColumn maxLength="2" colname="c3" encoding="text"/>
+				<StringColumn maxLength="2" colname="c4" encoding="text"/>
+				<StringColumn maxLength="2" colname="c5" encoding="text"/>
+				<NumericAggregations colname="c6" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi8122" sortDirection="ascending">
+					<DefinedSortLevel uniqueLevelName="bi8006" sortDirection="ascending"/>
+					<DefinedSortLevel uniqueLevelName="bi8017" sortDirection="ascending"/>
+					<DefinedSortLevel uniqueLevelName="bi8018" sortDirection="ascending"/>
+				</DefinedSortItem>
+			</DefinedColumnSortItems>
+			<DefinedRowSortItems>
+				<DefinedSortItem variable="bi8124" sortDirection="ascending">
+					<DefinedSortLevel uniqueLevelName="bi31" sortDirection="ascending"/>
+					<DefinedSortLevel uniqueLevelName="bi362" sortDirection="ascending"/>
+				</DefinedSortItem>
+			</DefinedRowSortItems>
+			<DataFile contentKey="PJTTVDADJ22YGDMUBK6TQJNNNIB54M7V" size="18804" format="CSV" rowCount="540" grandTotal="false" dataLayout="partiallyAggregated" file="dd8127.csv" isIndexed="true" availableRowCount="540"/>
+			<StringTableFile contentKey="STL6OKVIHNLKEOPYFTLRA6H4AHYRMR6I" size="351" format="CSV" rowCount="52" file="dd8127index.csv"/>
+		</Result>
+	</Results>
+	<DataDefinitions>
+		<DataDefinition dataSource="ds378" type="mapprovider" name="dd377"/>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd372">
+			<BusinessItems>
+				<LookupDataItem property="polygonId" lookup="bi362" name="bi7962"/>
+				<LookupDataItem property="mapId" lookup="bi362" name="bi7963"/>
+				<RelationalDataItem includeAssociatedColumns="true" name="bi7960" base="bi362"/>
+				<RelationalFilterItem name="bi7088">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi7960,binned},&apos;AL&apos;,&apos;AR&apos;,&apos;AZ&apos;,&apos;CA&apos;,&apos;CO&apos;,&apos;CT&apos;,&apos;DC&apos;,&apos;DE&apos;,&apos;FL&apos;,&apos;GA&apos;,&apos;IA&apos;,&apos;IL&apos;,&apos;KS&apos;,&apos;KY&apos;,&apos;LA&apos;,&apos;MA&apos;,&apos;MD&apos;,&apos;MI&apos;,&apos;MN&apos;,&apos;MO&apos;,&apos;MT&apos;,&apos;NC&apos;,&apos;NH&apos;,&apos;NJ&apos;,&apos;NM&apos;,&apos;NV&apos;,&apos;NY&apos;,&apos;OH&apos;,&apos;OK&apos;,&apos;OR&apos;,&apos;PA&apos;,&apos;RI&apos;,&apos;SC&apos;,&apos;SD&apos;,&apos;TN&apos;,&apos;TX&apos;,&apos;UT&apos;,&apos;VA&apos;,&apos;VT&apos;,&apos;WA&apos;,&apos;WV&apos;),ismissing(${bi7960,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi7961" base="bi479"/>
+				<RelationalDataItem name="bi7964" base="bi383"/>
+				<RelationalDataItem name="bi7965" base="bi382"/>
+				<RelationalDataItem name="bi7966" base="bi36"/>
+				<RelationalDataItem name="bi7967" base="bi381"/>
+				<SyntheticItems name="si7968">
+					<Item purpose="geoItem" root="bi7960" name="bi6697"/>
+					<Item purpose="dataTip" root="bi7964" name="bi7969"/>
+					<Item purpose="dataTip" root="bi7965" name="bi7970"/>
+					<Item purpose="dataTip" root="bi7966" name="bi7971"/>
+					<Item purpose="dataTip" root="bi7967" name="bi7972"/>
+					<Item purpose="dataTip" root="bi7960" name="bi7973"/>
+					<Item purpose="dataTip" root="bi7961" name="bi7974"/>
+					<Item purpose="color" root="bi7961" name="bi7532"/>
+					<Item purpose="mapId" root="bi7963" name="bi6696"/>
+					<Item purpose="polygonId" root="bi7962" name="bi6695"/>
+					<Item purpose="geoItemRaw" root="bi7960" name="bi7975"/>
+				</SyntheticItems>
+				<MultidimensionalDataItem name="bi8199" base="bi6505"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds10" type="procedural" name="dd373">
+				<ProceduralQuery type="geoMap" scoreCodeNumber="7976">
+					<Arguments>
+						<Argument purpose="geoType">
+							<StringValue>region</StringValue>
+						</Argument>
+						<Argument purpose="geoItem">
+							<ReferenceValue>bi7960</ReferenceValue>
+						</Argument>
+						<Argument purpose="polygonId">
+							<ReferenceValue>bi7962</ReferenceValue>
+						</Argument>
+						<Argument purpose="mapId">
+							<ReferenceValue>bi7963</ReferenceValue>
+						</Argument>
+					</Arguments>
+					<SortItems>
+						<SortItem ref="bi7961" sortDirection="ascending"/>
+					</SortItems>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRows="5000" maxRowsLookup="geoRegion" maxRowsBehavior="truncate" name="dd374" syntheticItems="si7968"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi7088"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds1351" name="dd2852">
+			<BusinessItems>
+				<RelationalDataItem name="bi2856" base="bi1360"/>
+				<RelationalDataItem name="bi2858" base="bi1352"/>
+				<RelationalFilterItem name="bi4696">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2856,binned},&apos;Iamz Dog Active Maturity 1X17.4 LB&apos;,&apos;Iamz Dog Hlth Natl Bag 1X15.5 LB&apos;,&apos;Iamz Dog Lamb and Rice 1X17.4 LB&apos;,&apos;Iamz Dog Large Breed 1X17.4 LB&apos;,&apos;Iamz Dog Mini Chunks 1X17.4 LB&apos;,&apos;Iamz Dog Small Breed 4X7 LB&apos;,&apos;Iamz Dog Weight Cntrl Lrg Breed 1X17.4 L&apos;,&apos;Iamz Dog Weight Control 1X17.4 LB&apos;,&apos;Iamz Healthy Nat Weight Control 4X7 LB&apos;,&apos;Iamz Mini Chunks 5x4.0 LB&apos;,&apos;Iamz Puppy Large Breed 1X17.4 LB&apos;,&apos;Iamz Smart Puppy Original 1X17.4 LB&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi7111" base="bi2872"/>
+				<RelationalDataItem name="bi7552" base="bi2869"/>
+				<RelationalDataItem name="bi7628" base="bi3643"/>
+				<RelationalDataItem name="bi8202" base="bi3698"/>
+				<RelationalDataItem name="bi8203" base="bi3854"/>
+				<RelationalDataItem name="bi8204" base="bi3681"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1351" type="multidimensional" name="dd2853">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2856"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi2858"/>
+							<BusinessItem ref="bi7111"/>
+							<BusinessItem ref="bi7552"/>
+							<BusinessItem ref="bi7628"/>
+						</Axis>
+					</Axes>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRows="1500" maxRowsLookup="treeMap" maxRowsBehavior="truncate" name="dd2854"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi4696"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd429">
+			<BusinessItems>
+				<RelationalDataItem name="bi435" base="bi36"/>
+				<RelationalDataItem name="bi436" base="bi381"/>
+				<MultidimensionalDataItem name="bi6506" base="bi6505"/>
+				<RelationalDataItem name="bi7089" base="bi362"/>
+				<RelationalFilterItem name="bi7090">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi7089,binned},&apos;AL&apos;,&apos;AR&apos;,&apos;AZ&apos;,&apos;CA&apos;,&apos;CO&apos;,&apos;CT&apos;,&apos;DC&apos;,&apos;DE&apos;,&apos;FL&apos;,&apos;GA&apos;,&apos;IA&apos;,&apos;IL&apos;,&apos;KS&apos;,&apos;KY&apos;,&apos;LA&apos;,&apos;MA&apos;,&apos;MD&apos;,&apos;MI&apos;,&apos;MN&apos;,&apos;MO&apos;,&apos;MT&apos;,&apos;NC&apos;,&apos;NH&apos;,&apos;NJ&apos;,&apos;NM&apos;,&apos;NV&apos;,&apos;NY&apos;,&apos;OH&apos;,&apos;OK&apos;,&apos;OR&apos;,&apos;PA&apos;,&apos;RI&apos;,&apos;SC&apos;,&apos;SD&apos;,&apos;TN&apos;,&apos;TX&apos;,&apos;UT&apos;,&apos;VA&apos;,&apos;VT&apos;,&apos;WA&apos;,&apos;WV&apos;),ismissing(${bi7089,binned}))</Expression>
+				</RelationalFilterItem>
+			</BusinessItems>
+			<DataDefinition dataSource="ds10" type="multidimensional" name="dd430">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi6506"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi435"/>
+							<BusinessItem ref="bi436"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi435" sortDirection="descending"/>
+						<SortItem ref="bi6506" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRows="3000" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd431"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi7090"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds1351" name="dd7231">
+			<BusinessItems>
+				<RelationalDataItem name="bi7237" base="bi2872"/>
+				<RelationalDataItem name="bi7238" base="bi3643"/>
+				<RelationalDataItem name="bi8206" base="bi1360"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1351" type="multidimensional" name="dd7232">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi7237"/>
+							<BusinessItem ref="bi7238"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi7237" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" name="dd7233"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds1351" name="dd7309">
+			<BusinessItems>
+				<RelationalDataItem name="bi7272" base="bi3698"/>
+				<RelationalDataItem name="bi7273" base="bi3854"/>
+				<RelationalDataItem name="bi7275" base="bi3681"/>
+				<RelationalDataItem name="bi7290" base="bi2872"/>
+				<RelationalDataItem name="bi7292" base="bi2869"/>
+				<RelationalFilterItem name="bi7287">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>notMissing(${bi7272,binned})</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi7620" base="bi3643"/>
+				<RelationalDataItem name="bi8207" base="bi1360"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds1351" type="multidimensional" name="dd7310">
+				<MultidimensionalQuery rowSubtotals="false" columnSubtotals="true" detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi7290"/>
+							<BusinessItem ref="bi7292"/>
+							<BusinessItem ref="bi7620"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi7272"/>
+							<BusinessItem ref="bi7273"/>
+							<BusinessItem ref="bi7275"/>
+						</Axis>
+					</Axes>
+					<RowSortItems>
+						<MeasureSortItem ref="bi7290" sortDirection="descending"/>
+						<SortItem ref="bi7272" sortDirection="ascending"/>
+						<SortItem ref="bi7273" sortDirection="ascending"/>
+						<SortItem ref="bi7275" sortDirection="descending"/>
+					</RowSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="crosstab" maxRowsBehavior="noData" name="dd7311"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi7287"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd8058">
+			<BusinessItems>
+				<MultidimensionalDataItem name="bi8054" base="bi157"/>
+				<RelationalDataItem name="bi8055" base="bi36"/>
+				<RelationalDataItem name="bi8056" base="bi25"/>
+				<RelationalDataItem name="bi8053" base="bi42"/>
+				<RelationalFilterItem name="bi8057">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi8053,binned},&apos;FAST&apos;),ismissing(${bi8053,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi8059" base="bi28"/>
+				<RelationalDataItem name="bi8208" base="bi12"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds10" type="multidimensional" name="dd8060">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi8054"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi8055"/>
+							<BusinessItem ref="bi8056"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi8055" sortDirection="descending"/>
+						<SortItem ref="bi8054" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd8052"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi8057"/>
+				</DetailFilters>
+			</AppliedFilters>
+			<RankItems>
+				<RankItem rankBy="bi8055" groupBy="bi8054" subset="all" name="rk8212">
+					<RankLevel uniqueLevelName="bi28" n="5" includeTies="true" subset="top" type="count" name="rk8213"/>
+				</RankItem>
+			</RankItems>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd8081">
+			<BusinessItems>
+				<MultidimensionalDataItem name="bi8077" base="bi157"/>
+				<RelationalDataItem name="bi8078" base="bi36"/>
+				<RelationalDataItem name="bi8079" base="bi25"/>
+				<RelationalDataItem name="bi8076" base="bi42"/>
+				<RelationalFilterItem name="bi8080">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi8076,binned},&apos;GRAND&apos;),ismissing(${bi8076,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi8082" base="bi28"/>
+				<RelationalDataItem name="bi8209" base="bi12"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds10" type="multidimensional" name="dd8083">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi8077"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi8078"/>
+							<BusinessItem ref="bi8079"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi8078" sortDirection="descending"/>
+						<SortItem ref="bi8077" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd8075"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi8080"/>
+				</DetailFilters>
+			</AppliedFilters>
+			<RankItems>
+				<RankItem rankBy="bi8078" groupBy="bi8077" subset="all" name="rk8214">
+					<RankLevel uniqueLevelName="bi28" n="5" includeTies="true" subset="top" type="count" name="rk8215"/>
+				</RankItem>
+			</RankItems>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd8104">
+			<BusinessItems>
+				<MultidimensionalDataItem name="bi8100" base="bi157"/>
+				<RelationalDataItem name="bi8101" base="bi36"/>
+				<RelationalDataItem name="bi8102" base="bi25"/>
+				<RelationalDataItem name="bi8099" base="bi42"/>
+				<RelationalFilterItem name="bi8103">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi8099,binned},&apos;MODA&apos;),ismissing(${bi8099,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi8105" base="bi28"/>
+				<RelationalDataItem name="bi8210" base="bi12"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds10" type="multidimensional" name="dd8106">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi8100"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi8101"/>
+							<BusinessItem ref="bi8102"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi8101" sortDirection="descending"/>
+						<SortItem ref="bi8100" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd8098"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi8103"/>
+				</DetailFilters>
+			</AppliedFilters>
+			<RankItems>
+				<RankItem rankBy="bi8101" groupBy="bi8100" subset="all" name="rk8216">
+					<RankLevel uniqueLevelName="bi28" n="5" includeTies="true" subset="top" type="count" name="rk8217"/>
+				</RankItem>
+			</RankItems>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd8125">
+			<BusinessItems>
+				<MultidimensionalDataItem name="bi8122" base="bi8019"/>
+				<RelationalDataItem name="bi8123" base="bi36"/>
+				<MultidimensionalDataItem name="bi8124" base="bi6505"/>
+				<RelationalDataItem name="bi8211" base="bi12"/>
+			</BusinessItems>
+			<NavigationSteps>
+				<Step>expand(${bi8122,binned},[2020])</Step>
+				<Step>expand(${bi8124,binned},[&apos;US Southeast&apos;])</Step>
+				<Step>expand(${bi8122,binned},[2020,274])</Step>
+			</NavigationSteps>
+			<DataDefinition dataSource="ds10" type="multidimensional" name="dd8126">
+				<MultidimensionalQuery rowSubtotals="true" columnSubtotals="true" rowTotals="true" columnTotals="true" detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi8122"/>
+							<BusinessItem ref="bi8123"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi8124"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi8122" sortDirection="ascending">
+							<SortLevel uniqueLevelName="bi8006" sortDirection="ascending"/>
+							<SortLevel uniqueLevelName="bi8017" sortDirection="ascending"/>
+							<SortLevel uniqueLevelName="bi8018" sortDirection="ascending"/>
+						</SortItem>
+					</ColumnSortItems>
+					<RowSortItems>
+						<SortItem ref="bi8124" sortDirection="ascending">
+							<SortLevel uniqueLevelName="bi31" sortDirection="ascending"/>
+							<SortLevel uniqueLevelName="bi362" sortDirection="ascending"/>
+						</SortItem>
+					</RowSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="crosstab" maxRowsBehavior="noData" name="dd8127"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds10" name="dd8191">
+			<BusinessItems>
+				<RelationalDataItem name="bi8196" base="bi12"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds10" type="relational" name="dd8192">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi8196"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi8196" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="buttonBar" maxRowsBehavior="truncate" name="dd8193"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+	</DataDefinitions>
+	<DataSources>
+		<DataSource label="RAND_RETAILDEMO" type="relational" name="ds10">
+			<CasResource server="cas-shared-default" library="DataVizGallery" table="RAND_RETAILDEMO" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi11" xref="brand_name1"/>
+				<DataItem name="bi12" xref="ChannelType"/>
+				<DataItem name="bi13" xref="City"/>
+				<DataItem name="bi14" xref="City_Lat"/>
+				<DataItem name="bi15" xref="City_Long"/>
+				<DataItem name="bi16" xref="Country"/>
+				<DataItem name="bi17" xref="Country_Lat"/>
+				<DataItem name="bi18" xref="Country_Long"/>
+				<DataItem name="bi19" xref="age"/>
+				<DataItem name="bi20" xref="age_bucket"/>
+				<DataItem name="bi21" xref="CustID"/>
+				<DataItem name="bi22" xref="loyalty_card" usage="quantitative"/>
+				<DataItem name="bi23" xref="bucket" usage="categorical" format="F12.0"/>
+				<DataItem name="bi24" xref="Margin" format="DOLLAR9."/>
+				<DataItem name="bi25" xref="mkt_bdgt"/>
+				<DataItem name="bi26" xref="MDY"/>
+				<DataItem name="bi27" xref="brand_name"/>
+				<DataItem name="bi28" xref="Class"/>
+				<DataItem name="bi29" xref="Department"/>
+				<DataItem name="bi30" label="Region (original)" xref="Region"/>
+				<DataItem name="bi31" label="Region" xref="Region_2" usage="categorical">
+					<GeoInfo geoType="column" coordinateSpace="WGS84">
+						<Lookup property="latitude" ref="bi32"/>
+						<Lookup property="longitude" ref="bi33"/>
+					</GeoInfo>
+				</DataItem>
+				<DataItem name="bi32" xref="Region_2_Lat"/>
+				<DataItem name="bi33" xref="Region_2_Long"/>
+				<DataItem name="bi34" xref="Region_Lat"/>
+				<DataItem name="bi35" xref="Region_Long"/>
+				<DataItem name="bi36" xref="Sales" format="DOLLAR14."/>
+				<DataItem name="bi37" xref="Cost" format="DOLLAR3."/>
+				<DataItem name="bi38" label="State (original)" xref="State"/>
+				<DataItem name="bi39" xref="State_Lat"/>
+				<DataItem name="bi40" xref="State_Long"/>
+				<DataItem name="bi41" xref="Storeage"/>
+				<DataItem name="bi42" xref="Storechain"/>
+				<DataItem name="bi43" xref="Storechain1"/>
+				<DataItem name="bi44" xref="StoreNum"/>
+				<DataItem name="bi45" xref="sss"/>
+				<DataItem name="bi46" xref="Date"/>
+				<DataItem name="bi47" xref="trx_dow_new"/>
+				<DataItem name="bi49" xref="trx_tod"/>
+				<DataItem name="bi50" label="Year (original)" xref="Year" usage="categorical" format="F12.0"/>
+				<PredefinedDataItem calculation="totalCount" name="bi51" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi52" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<AggregateCalculatedItem dataType="double" name="bi78" label="Marketing Pct of Sales" format="PERCENT12.2">
+					<Expression>div(aggregate(average,group,${bi25,raw}),aggregate(sum,group,${bi36,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<Hierarchy name="bi157" label="Merchandise Hierarchy">
+					<Level ref="bi29"/>
+					<Level ref="bi28"/>
+				</Hierarchy>
+				<DataItem name="bi234" label="Transaction MMYYYY" xref="Date" format="MMYY8"/>
+				<DataItem name="bi362" label="State" xref="State" usage="categorical">
+					<GeoInfo geoType="external" coordinateSpace="WGS84">
+						<Lookup property="longitude" externalSource="us.state.postal.abbrev"/>
+						<Lookup property="latitude" externalSource="us.state.postal.abbrev"/>
+						<Lookup property="polygonId" externalSource="us.state.postal.abbrev"/>
+						<Lookup property="mapId" externalSource="us.state.postal.abbrev"/>
+					</GeoInfo>
+				</DataItem>
+				<CalculatedItem dataType="double" name="bi381" label="Adjusted Sales" usage="quantitative" format="DOLLAR12." aggregation="sum">
+					<Expression>cond(in(${bi31,binned},&apos;US_MW&apos;,&apos;US_CS&apos;,&apos;US_AT&apos;,&apos;LATA&apos;,&apos;EU&apos;,&apos;ASIA&apos;),times(${bi36,raw},plus(0.85,#{pr380})),times(${bi36,raw},plus(1,#{pr380})))</Expression>
+				</CalculatedItem>
+				<DataItem name="bi382" label="Regular Sales Avg" xref="Sales" format="DOLLAR14." aggregation="average"/>
+				<AggregateCalculatedItem dataType="double" name="bi383" label="Sales per SQFT" format="DOLLAR12.">
+					<Expression>div(aggregate(sum,group,${bi36,raw}),aggregate(average,group,${bi45,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<AggregateCalculatedItem dataType="double" name="bi477" label="ROI" format="PERCENT12.">
+					<Expression>div(minus(aggregate(sum,group,${bi36,raw}),aggregate(sum,group,${bi37,raw})),aggregate(sum,group,${bi37,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<CalculatedItem dataType="double" name="bi478" label="Adjusted Sales Cost" usage="quantitative" format="DOLLAR12." aggregation="sum">
+					<Expression>times(${bi37,raw},plus(1,#{pr424}))</Expression>
+				</CalculatedItem>
+				<AggregateCalculatedItem dataType="double" name="bi479" label="Adjust ROI" format="PERCENT12.">
+					<Expression>div(minus(aggregate(sum,group,${bi381,raw}),aggregate(sum,group,${bi478,raw})),aggregate(sum,group,${bi478,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<DataItem name="bi1488" label="Transaction Date DOW" xref="Date" format="DOWNAME11"/>
+				<DataItem name="bi2419" xref="trx_hr_char" usage="categorical" format="F12.0"/>
+				<DataItem name="bi6322" label="Region 1" xref="Region" usage="categorical">
+					<GeoInfo geoType="column" coordinateSpace="WGS84" regionMapProvider="RegionsRetail">
+						<Lookup property="polygonId" ref="bi31"/>
+					</GeoInfo>
+				</DataItem>
+				<Hierarchy name="bi6456" label="Location 1">
+					<Level ref="bi6322"/>
+					<Level ref="bi362"/>
+				</Hierarchy>
+				<Hierarchy name="bi6505" label="Location">
+					<Level ref="bi31"/>
+					<Level ref="bi362"/>
+				</Hierarchy>
+				<CalculatedItem dataType="double" name="bi8006" label="Year" usage="categorical" format="BEST12." aggregation="sum">
+					<Expression>plus(${bi50,binned},11)</Expression>
+				</CalculatedItem>
+				<DataItem name="bi8017" label="Quarter" xref="Date" format="QTR4"/>
+				<DataItem name="bi8018" label="Month" xref="Date" format="MONTH7"/>
+				<Hierarchy name="bi8019" label="Time">
+					<Level ref="bi8006"/>
+					<Level ref="bi8017"/>
+					<Level ref="bi8018"/>
+				</Hierarchy>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource label="EsriMapProvider" type="mapprovider" name="ds378">
+			<EsriMapProvider url="https://services.arcgisonline.com/ArcGIS/rest/services" service="Canvas/World_Light_Gray_Base"/>
+		</DataSource>
+		<DataSource label="PROMO_EFFECTIVENESS_X_EFFECTS_2" type="relational" name="ds1351">
+			<CasResource server="cas-shared-default" library="DataVizGallery" table="PROMO_EFFECTIVENESS_X_EFFECTS_2" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi1352" xref="revenue_____actual" format="DOLLAR8."/>
+				<DataItem name="bi1353" xref="revenue_____baseline" format="DOLLAR8."/>
+				<DataItem name="bi1354" xref="revenue_____expected" format="DOLLAR8."/>
+				<DataItem name="bi1355" xref="forecast_accuracy"/>
+				<DataItem name="bi1356" xref="revenue_____expected_change"/>
+				<DataItem name="bi1357" xref="halo___cannibal_impact"/>
+				<DataItem name="bi1358" xref="own_price_impact"/>
+				<DataItem name="bi1359" xref="prod_hier_sk"/>
+				<DataItem name="bi1360" xref="name"/>
+				<DataItem name="bi1361" xref="promotion_name"/>
+				<DataItem name="bi1362" xref="total_price_impact"/>
+				<PredefinedDataItem calculation="totalCount" name="bi1363" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi1364" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<AggregateCalculatedItem dataType="double" name="bi2869" label="Actual vs Forecast" format="PERCENT12.">
+					<Expression>div(minus(aggregate(sum,group,${bi1352,raw}),aggregate(sum,group,${bi1354,raw})),aggregate(sum,group,${bi1354,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<AggregateCalculatedItem dataType="double" name="bi2872" label="Actual vs Baseline" format="PERCENT12.2">
+					<Expression>div(minus(aggregate(sum,group,${bi1352,raw}),aggregate(sum,group,${bi1353,raw})),aggregate(sum,group,${bi1353,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<AggregateCalculatedItem dataType="double" name="bi3643" label="Forecast vs Baseline" format="PERCENT12.2">
+					<Expression>div(minus(aggregate(sum,group,${bi1354,raw}),aggregate(sum,group,${bi1353,raw})),aggregate(sum,group,${bi1353,raw}))</Expression>
+				</AggregateCalculatedItem>
+				<GroupedItem grouping="gr3683" dataType="string" label="Product Size" name="bi3681">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi1360" variable="var3682"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<GroupedItem grouping="gr3700" dataType="string" label="Product Age" name="bi3698">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi1360" variable="var3699"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<GroupedItem grouping="gr3856" dataType="string" label="Product Health" name="bi3854">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi1360" variable="var3855"/>
+					</GroupingParameters>
+				</GroupedItem>
+			</BusinessItemFolder>
+		</DataSource>
+	</DataSources>
+	<VisualElements>
+		<Graph graphType="geo" graphSubType="geoRegion" supplementalVisuals="ve379" mapData="dd377" resultDefinitions="dd374" name="ve371" data="dd372" label="ROI Region Map" description="This Geo Map shows the adjusted ROI by state. " applyDynamicBrushes="yes" sourceInteractionVariables="bi7975">
+			<EditorProperties>
+				<Property key="derivedVisualType">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi8199</Property>
+			</EditorProperties>
+			<Title auto="false"><P><Span>Map of Adjust ROI by State (darker color means higher ROI)</Span></P></Title>
+<![CDATA[<StatGraph opaque="false" includeMissingDiscrete="true" attrPriority="color" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DataNameMap>
+            <Entry model="LayoutOverlayMap" data="dd374"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutOverlayMap name="LayoutOverlayMap" cycleAttrs="true" cycleColorResponses="true">
+        <MapLayer name="MapLayer" dataTransparency="0"/>
+        <MapRegionLayer name="MapRegionLayer" dataTransparency="0.125" auxiliary="Role1 Role1" tip="Role2 Role3 Role4 Role5 Role6 Role7" identification="dd374#bi6695" colorResponse="dd374#bi7532" dataSetName="dd374#bi6696">
+            <Roles>
+                <Role name="Role1" type="variable">dd374#bi6697</Role>
+                <Role name="Role2" type="variable">dd374#bi7969</Role>
+                <Role name="Role3" type="variable">dd374#bi7970</Role>
+                <Role name="Role4" type="variable">dd374#bi7971</Role>
+                <Role name="Role5" type="variable">dd374#bi7972</Role>
+                <Role name="Role6" type="variable">dd374#bi7973</Role>
+                <Role name="Role7" type="variable">dd374#bi7974</Role>
+            </Roles>
+        </MapRegionLayer>
+    </LayoutOverlayMap>
+    <LayoutGlobalLegend border="false" legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <ContinuousLegend border="false" opaque="false" vAlign="bottom" valueStyle="inflections" displayMissing="automatic" extractScale="true" type="fillcolor" title_type="KEYWORD" title="AUTO">
+            <PadAttrs top="2px" bottom="2px" left="2px" right="2px"/>
+            <GraphNames>
+                <Value>MapRegionLayer</Value>
+            </GraphNames>
+        </ContinuousLegend>
+    </LayoutGlobalLegend>
+    <Animation keyframesPerSecond="1" playDirectionForward="true" repeatEnabled="false"/>
+</StatGraph>]]>
+		</Graph>
+		<Text name="ve473" label="Text 2" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph5"><Span class="span27"><Span>Identify the performance of various regions and states. Use this analysis to make decisions on new store locations and store modifications and/or improvements using current and forecasted sales. </Span></Span></P>
+		</Text>
+		<Text name="ve2983" label="Promotion Effectiveness Text" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph6"><Span class="span28"><Span>Assess the success of promotions by comparing actual revenue to forecast and baseline revenue. Select individual products to further refine results. </Span></Span></P>
+		</Text>
+		<VisualContainer containerType="layout" name="ve6637" label="Layout Container 5" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="visualType">LAYOUT_CONTAINER</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Graph graphType="treeMap" supplementalVisuals="ve2855" resultDefinitions="dd2854" name="ve2851" data="dd2852" label="Sales vs Base Tree Map" description="This tile chart shows the Actual sales (size of box) with the Actual vs Baseline percentage (color of box). " applyDynamicBrushes="yes" sourceInteractionVariables="bi2856">
+			<EditorProperties>
+				<Property key="addedInteractionQueryDataItems">bi8202,bi8203,bi8204</Property>
+			</EditorProperties>
+			<Title><P><Span>Actual vs Baseline by Product Name - </Span><Span class="span22">Select Product Name for additional information</Span></P></Title>
+<![CDATA[<StatGraph attrPriority="color" border="false" displayOptionPolicy="union" includeMissingDiscrete="true" missingValueDisplay="autolabel" opaque="false" selectionMode="multiple">
+    <PadAttrs bottom="0px" left="0px" right="0px" top="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar assignedType="any" description="TILE_VAR" name="TILE" required="true" type="character">
+                <DefaultValues>
+                    <Value>dd2854.bi2856</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="SIZE_VAR" name="SIZE" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd2854.bi2858</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="COLOR_VAR" name="COLOR" required="false" type="numeric">
+                <DefaultValues>
+                    <Value>dd2854.bi7111</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="numeric" description="TIP_VAR" multiplesAllowed="true" name="TIP" required="false" type="any">
+                <DefaultValues>
+                    <Value>dd2854.bi2856</Value>
+                    <Value>dd2854.bi2858</Value>
+                    <Value>dd2854.bi7111</Value>
+                    <Value>dd2854.bi7552</Value>
+                    <Value>dd2854.bi7628</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="HIDDEN_VAR" multiplesAllowed="true" name="HIDDEN" required="false" type="character"/>
+        </DynVars>
+    </Meta>
+    <LayoutRegion>
+        <TreeMap _stmt="treemap" arrangement="standard" colorModel="TwoColorRamp" colorResponse="COLOR" display="NOLEVELINDICATOR DATALABEL" name="TreeMap" size="SIZE" tileBy="TILE" tip="TIP" tipListPolicy="replace">
+            <OutlineAttrs thickness="3px"/>
+        </TreeMap>
+    </LayoutRegion>
+    <LayoutGlobalLegend allowCollapsed="true" hAlign="center" legendTitlePosition="top" position="bottom" vAlign="bottom">
+        <SizeLegend border="false" extractScale="true" opaque="false" title="AUTO" title_type="KEYWORD">
+            <GraphNames>
+                <Value>TreeMap</Value>
+            </GraphNames>
+        </SizeLegend>
+        <ContinuousLegend border="false" displayMissing="automatic" extractScale="true" opaque="false" title="AUTO" title_type="KEYWORD">
+            <GraphNames>
+                <Value>TreeMap</Value>
+            </GraphNames>
+        </ContinuousLegend>
+    </LayoutGlobalLegend>
+</StatGraph>]]>
+		</Graph>
+		<Graph graphType="bar" supplementalVisuals="ve432" resultDefinitions="dd431" name="ve428" data="dd429" label="Sales Region" applyDynamicBrushes="yes" sourceInteractionVariables="bi6506">
+			<EditorProperties>
+				<Property key="measureAxisLayout">sharedAxis</Property>
+				<Property key="specifyWidthSelected">true</Property>
+			</EditorProperties>
+			<Title><P><Span>Sales by Region - </Span><Span class="span25">Select a bar to filter the map</Span></P></Title>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" attrPriority="color" selectionMode="multiple" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd431.bi6506</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd431.bi435</Value>
+                    <Value>dd431.bi436</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd431.bi435</Value>
+                    <Value>dd431.bi436</Value>
+                    <Value>dd431.bi6506</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_94" data="dd431"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_94" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D>
+            <BarChartParm name="DRM439" tipListPolicy="replace" _stmt="barchart" groupDisplay="cluster" orient="horizontal" barLabel="false" stat="none" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP"/>
+            <XAxisOpts name="AxisOptions_1558" display="TICKVALUES" gridDisplay="off" reverse="false">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TickValueAttrs size="9pt"/>
+            </XAxisOpts>
+            <YAxisOpts name="AxisOptions_153" display="TICKVALUES" gridDisplay="off" reverse="true">
+                <DiscreteOpts tickValueFitPolicy="rotatealwaysdrop" sortOrder="data" tickValueAppearance="hyperlink"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TickValueAttrs size="9pt"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="left" vAlign="bottom" legendTitlePosition="top" position="bottom">
+        <AutoLegend>
+            <GraphNames>
+                <Value>DRM439</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="AxisOptions_1558"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="AxisOptions_153"/>
+</StatGraph>]]>
+		</Graph>
+		<Table resultDefinitions="dd431" name="ve432" data="dd429" applyDynamicBrushes="yes" sourceInteractionVariables="bi6506">
+			<Columns>
+				<Column variable="bi6506"/>
+				<Column variable="bi435"/>
+				<Column variable="bi436"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="layout" name="ve7162" label="Layout Container 4" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="visualType">LAYOUT_CONTAINER</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="layout" name="ve7164" label="Layout Container 1" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="visualType">LAYOUT_CONTAINER</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Graph graphType="keyValue" supplementalVisuals="ve7234" resultDefinitions="dd7233" name="ve7225" data="dd7231" label="Gauge 1" description="This key value metric shows the Promotional Sales life (Actual vs Baseline). If you hover over the number you will see other important promotion metrics." applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="addedInteractionQueryDataItems">bi8206</Property>
+			</EditorProperties>
+			<Title><P class="paragraph7"><Span>Promotional Sales Lift</Span></P></Title>
+<![CDATA[<StatGraph border="false" opaque="false" attrPriority="color" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="any" type="character"/>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric">
+                <DefaultValues>
+                    <Value>dd7233.bi7237</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd7233.bi7237</Value>
+                    <Value>dd7233.bi7238</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutRegion>
+        <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="OUTLINE CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE"/>
+    </LayoutRegion>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="dataWidth" resultDefinitions="dd7233" name="ve7234" data="dd7231" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi7237"/>
+				<Column variable="bi7238"/>
+			</Columns>
+		</Table>
+		<Crosstab resultDefinitions="dd7311" name="ve7268" data="dd7309" label="Promotion Details" description="This table shows the breakout of promotion metrics by product categories; age, health and size." applyDynamicBrushes="yes" sourceInteractionVariables="bi7272 bi7273 bi7275">
+			<EditorProperties>
+				<Property key="addedInteractionQueryDataItems">bi8207</Property>
+			</EditorProperties>
+			<Axes>
+				<Axis type="row">
+					<Hierarchy name="ve7312" variable="bi7272"/>
+					<Hierarchy name="ve7313" class="hierarchybi7273" variable="bi7273"/>
+					<Hierarchy name="ve7314" variable="bi7275"/>
+				</Axis>
+				<Axis type="column">
+					<Measures>
+						<Measure name="ve7315" class="measurebi7290" variable="bi7290"/>
+						<Measure name="ve7316" class="measurebi7292" variable="bi7292"/>
+						<Measure name="ve7621" class="measurebi7620" variable="bi7620"/>
+					</Measures>
+				</Axis>
+			</Axes>
+		</Crosstab>
+		<VisualContainer containerType="layout" name="ve7495" label="Layout Container 6" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="visualType">LAYOUT_CONTAINER</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Prompt interactOnAggregateData="false" required="true" name="ve7497" label="Sales Change Filter" description="Use this slider to see what the outcome would be if sales changed." selectionDisabled="false" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="autoChartCategory">CONTROL</Property>
+			</EditorProperties>
+			<Title><P><Span>Sales Change:</Span></P></Title>
+			<Slider orientation="horizontal" defaultFormat="PERCENT12.">
+				<NumericConstraint min="-1.0" max="1.0" minBehavior="fixed" maxBehavior="fixed" userValuesAllowed="false" required="true" minInclusive="true" maxInclusive="true"/>
+			</Slider>
+		</Prompt>
+		<Table resultDefinitions="dd2854" name="ve2855" data="dd2852" applyDynamicBrushes="yes" sourceInteractionVariables="bi2856">
+			<Columns>
+				<Column variable="bi2856"/>
+				<Column variable="bi2858"/>
+				<Column variable="bi7111"/>
+				<Column variable="bi7552"/>
+				<Column variable="bi7628"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="layout" name="ve8112" label="Layout Container 2 (1)" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="visualType">LAYOUT_CONTAINER</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Graph graphType="dualAxisBarLine" supplementalVisuals="ve8061" resultDefinitions="dd8052" name="ve8062" data="dd8058" label="Dual Axis Bar-Line - Merchandise Hierarchy 3 (1)" description="Sales versus the marketing budget for the FAST store banner." applyDynamicBrushes="yes" sourceInteractionVariables="bi8054">
+			<EditorProperties>
+				<Property key="addedInteractionQueryDataItems">bi8208</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph attrPriority="color" border="false" displayOptionPolicy="union" includeMissingDiscrete="true" missingValueDisplay="autolabel" opaque="false" selectionMode="multiple">
+    <PadAttrs bottom="0px" left="0px" right="0px" top="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar assignedType="any" description="CATEGORY_VAR" name="CATEGORY" required="true" type="character">
+                <DefaultValues>
+                    <Value>dd8052.bi8054</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="BAR_MEASURE_VAR" name="RESPONSE" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd8052.bi8055</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="LINE_MEASURE_VAR" multiplesAllowed="false" name="RESPONSE2" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd8052.bi8056</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="HORIZONTAL_SERIES_VAR" multiplesAllowed="true" name="COLUMN" required="false" type="character"/>
+            <DynVar description="VERTICAL_SERIES_VAR" multiplesAllowed="true" name="ROW" required="false" type="character"/>
+            <DynVar description="TIP_VAR" multiplesAllowed="true" name="TIP" required="false" type="any">
+                <DefaultValues>
+                    <Value>dd8052.bi8054</Value>
+                    <Value>dd8052.bi8055</Value>
+                    <Value>dd8052.bi8056</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="ANIMATION" multiplesAllowed="false" name="KEY_FRAME" required="false" type="time"/>
+            <DynVar description="HIDDEN_VAR" multiplesAllowed="true" name="HIDDEN" required="false" type="character"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix columnVars="COLUMN" includeMissingClass="true" rowVars="ROW">
+        <LayoutPrototypeOverlay2D alignVerticalAxisTicks="true" cycleAttrs="true">
+            <BarChartParm _stmt="barchart" barLabel="false" category="CATEGORY" name="BarChart" responseVars="RESPONSE" stat="none" tip="TIP" tipListPolicy="replace">
+                <OutlineAttrs color="Outlines:line_color"/>
+            </BarChartParm>
+            <LineChart _stmt="linechart" category="CATEGORY" display="MARKERS NOFILL" fadeType="auto" name="LineChart" responseVars="RESPONSE2" stat="none" tip="TIP" tipListPolicy="replace" yAxis="y2">
+                <LineAttrs thickness="2px"/>
+                <MarkerAttrs size="9px"/>
+            </LineChart>
+            <XAxisOpts display="TICKVALUES" name="categoryAxis">
+                <DiscreteOpts sortOrder="data" tickValueAppearance="hyperlink" tickValueFitPolicy="staggertruncatedrop"/>
+                <TickValueAttrs size="9pt"/>
+            </XAxisOpts>
+            <YAxisOpts display="LABEL TICKVALUES">
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="9pt"/>
+                <TickValueAttrs size="9pt"/>
+            </YAxisOpts>
+            <Y2AxisOpts>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="9pt"/>
+                <TickValueAttrs size="9pt"/>
+            </Y2AxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="left" legendTitlePosition="top" position="bottom" vAlign="bottom">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+                <Value>LineChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis axis="categoryAxis" maxPlotSize="60px" minPlotSize="35px" visible="off"/>
+</StatGraph>]]>
+		</Graph>
+		<Table resultDefinitions="dd8052" name="ve8061" data="dd8058" applyDynamicBrushes="yes" sourceInteractionVariables="bi8054">
+			<Columns>
+				<Column variable="bi8054" isVisible="true"/>
+				<Column variable="bi8055" isVisible="true"/>
+				<Column variable="bi8056" isVisible="true"/>
+			</Columns>
+		</Table>
+		<Graph graphType="dualAxisBarLine" supplementalVisuals="ve8084" resultDefinitions="dd8075" name="ve8085" data="dd8081" label="Dual Axis Bar-Line - Merchandise Hierarchy 1 (1)" description="Sales versus the marketing budget for the GRAND store banner." selectionDisabled="true" applyDynamicBrushes="yes" sourceInteractionVariables="bi8077">
+			<EditorProperties>
+				<Property key="addedInteractionQueryDataItems">bi8209</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph attrPriority="color" border="false" displayOptionPolicy="union" includeMissingDiscrete="true" missingValueDisplay="autolabel" opaque="false" selectionMode="multiple">
+    <PadAttrs bottom="0px" left="0px" right="0px" top="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar assignedType="any" description="CATEGORY_VAR" name="CATEGORY" required="true" type="character">
+                <DefaultValues>
+                    <Value>dd8075.bi8077</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="BAR_MEASURE_VAR" name="RESPONSE" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd8075.bi8078</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="LINE_MEASURE_VAR" multiplesAllowed="false" name="RESPONSE2" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd8075.bi8079</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="HORIZONTAL_SERIES_VAR" multiplesAllowed="true" name="COLUMN" required="false" type="character"/>
+            <DynVar description="VERTICAL_SERIES_VAR" multiplesAllowed="true" name="ROW" required="false" type="character"/>
+            <DynVar description="TIP_VAR" multiplesAllowed="true" name="TIP" required="false" type="any">
+                <DefaultValues>
+                    <Value>dd8075.bi8077</Value>
+                    <Value>dd8075.bi8078</Value>
+                    <Value>dd8075.bi8079</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="ANIMATION" multiplesAllowed="false" name="KEY_FRAME" required="false" type="time"/>
+            <DynVar description="HIDDEN_VAR" multiplesAllowed="true" name="HIDDEN" required="false" type="character"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix columnVars="COLUMN" includeMissingClass="true" rowVars="ROW">
+        <LayoutPrototypeOverlay2D alignVerticalAxisTicks="true" cycleAttrs="true">
+            <BarChartParm _stmt="barchart" category="CATEGORY" name="BarChart" responseVars="RESPONSE" stat="none" tip="TIP" tipListPolicy="replace">
+                <OutlineAttrs color="Outlines:line_color"/>
+            </BarChartParm>
+            <LineChart _stmt="linechart" category="CATEGORY" display="MARKERS NOFILL" fadeType="auto" name="LineChart" responseVars="RESPONSE2" stat="none" tip="TIP" tipListPolicy="replace" yAxis="y2">
+                <LineAttrs thickness="2px"/>
+                <MarkerAttrs size="9px"/>
+            </LineChart>
+            <XAxisOpts display="TICKVALUES" name="categoryAxis">
+                <DiscreteOpts sortOrder="data" tickValueAppearance="hyperlink" tickValueFitPolicy="staggertruncatedrop"/>
+                <TickValueAttrs size="9pt"/>
+            </XAxisOpts>
+            <YAxisOpts>
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="9pt"/>
+                <TickValueAttrs size="9pt"/>
+            </YAxisOpts>
+            <Y2AxisOpts>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="9pt"/>
+                <TickValueAttrs size="9pt"/>
+            </Y2AxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="left" legendTitlePosition="top" position="bottom" vAlign="bottom">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+                <Value>LineChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis axis="categoryAxis" maxPlotSize="60px" minPlotSize="35px" visible="off"/>
+</StatGraph>]]>
+		</Graph>
+		<Table resultDefinitions="dd8075" name="ve8084" data="dd8081" applyDynamicBrushes="yes" sourceInteractionVariables="bi8077">
+			<Columns>
+				<Column variable="bi8077" isVisible="true"/>
+				<Column variable="bi8078" isVisible="true"/>
+				<Column variable="bi8079" isVisible="true"/>
+			</Columns>
+		</Table>
+		<Graph graphType="dualAxisBarLine" supplementalVisuals="ve8107" resultDefinitions="dd8098" name="ve8108" data="dd8104" label="Dual Axis Bar-Line - Merchandise Hierarchy 2 (1)" description="Sales versus the marketing budget for the MODA store banner." applyDynamicBrushes="yes" sourceInteractionVariables="bi8100">
+			<EditorProperties>
+				<Property key="addedInteractionQueryDataItems">bi8210</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph attrPriority="color" border="false" displayOptionPolicy="union" includeMissingDiscrete="true" missingValueDisplay="autolabel" opaque="false" selectionMode="multiple">
+    <PadAttrs bottom="0px" left="0px" right="0px" top="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar assignedType="any" description="CATEGORY_VAR" name="CATEGORY" required="true" type="character">
+                <DefaultValues>
+                    <Value>dd8098.bi8100</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="BAR_MEASURE_VAR" name="RESPONSE" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd8098.bi8101</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar assignedType="any" description="LINE_MEASURE_VAR" multiplesAllowed="false" name="RESPONSE2" required="true" type="numeric">
+                <DefaultValues>
+                    <Value>dd8098.bi8102</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="HORIZONTAL_SERIES_VAR" multiplesAllowed="true" name="COLUMN" required="false" type="character"/>
+            <DynVar description="VERTICAL_SERIES_VAR" multiplesAllowed="true" name="ROW" required="false" type="character"/>
+            <DynVar description="TIP_VAR" multiplesAllowed="true" name="TIP" required="false" type="any">
+                <DefaultValues>
+                    <Value>dd8098.bi8100</Value>
+                    <Value>dd8098.bi8101</Value>
+                    <Value>dd8098.bi8102</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar description="ANIMATION" multiplesAllowed="false" name="KEY_FRAME" required="false" type="time"/>
+            <DynVar description="HIDDEN_VAR" multiplesAllowed="true" name="HIDDEN" required="false" type="character"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix columnVars="COLUMN" includeMissingClass="true" rowVars="ROW">
+        <LayoutPrototypeOverlay2D alignVerticalAxisTicks="true" cycleAttrs="true">
+            <BarChartParm _stmt="barchart" category="CATEGORY" name="BarChart" responseVars="RESPONSE" stat="none" tip="TIP" tipListPolicy="replace">
+                <OutlineAttrs color="Outlines:line_color"/>
+            </BarChartParm>
+            <LineChart _stmt="linechart" category="CATEGORY" display="MARKERS NOFILL" fadeType="auto" name="LineChart" responseVars="RESPONSE2" stat="none" tip="TIP" tipListPolicy="replace" yAxis="y2">
+                <LineAttrs thickness="2px"/>
+                <MarkerAttrs size="9px"/>
+            </LineChart>
+            <XAxisOpts display="TICKVALUES" name="categoryAxis">
+                <DiscreteOpts sortOrder="data" tickValueAppearance="hyperlink" tickValueFitPolicy="staggertruncatedrop"/>
+            </XAxisOpts>
+            <YAxisOpts>
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="9pt"/>
+                <TickValueAttrs size="9pt"/>
+            </YAxisOpts>
+            <Y2AxisOpts>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="9pt"/>
+                <TickValueAttrs size="9pt"/>
+            </Y2AxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="left" legendTitlePosition="top" position="bottom" vAlign="bottom">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+                <Value>LineChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis axis="categoryAxis" maxPlotSize="60px" minPlotSize="35px" visible="off"/>
+</StatGraph>]]>
+		</Graph>
+		<Table resultDefinitions="dd8098" name="ve8107" data="dd8104" applyDynamicBrushes="yes" sourceInteractionVariables="bi8100">
+			<Columns>
+				<Column variable="bi8100" isVisible="true"/>
+				<Column variable="bi8101" isVisible="true"/>
+				<Column variable="bi8102" isVisible="true"/>
+			</Columns>
+		</Table>
+		<Table resultDefinitions="dd374" name="ve379" data="dd372" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi6697"/>
+				<Column variable="bi7532"/>
+				<Column variable="bi7969"/>
+				<Column variable="bi7970"/>
+				<Column variable="bi7971"/>
+				<Column variable="bi7972"/>
+			</Columns>
+		</Table>
+		<Crosstab measureSizing="autoFill" resultDefinitions="dd8127" name="ve8132" data="dd8125" label="Crosstab - Time 2" applyDynamicBrushes="yes" sourceInteractionVariables="bi8122 bi8124">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi8211</Property>
+			</EditorProperties>
+			<Axes>
+				<Axis type="column">
+					<Hierarchy name="ve8133" variable="bi8122">
+						<Level uniqueLevelName="bi8006"/>
+						<Level uniqueLevelName="bi8017"/>
+						<Level uniqueLevelName="bi8018"/>
+					</Hierarchy>
+					<Measures>
+						<Measure compactFormat="false" name="ve8134" variable="bi8123">
+							<Cell>
+								<CellVisuals nestedElementPosition="left">
+									<SparkValue type="bar" response="bi8123" name="cv8135"/>
+								</CellVisuals>
+							</Cell>
+							<Conditions>
+								<Condition ref="cd8128">
+									<ConditionParameters>
+										<ConditionParameter variable="bi1" parameter="bi8123"/>
+									</ConditionParameters>
+									<ConditionScopes>
+										<IntersectionScope>
+											<ScopeItem ref="bi8124">
+												<ScopeLevel uniqueLevelName="bi31"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8124">
+												<ScopeLevel uniqueLevelName="bi362"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8122">
+												<ScopeLevel uniqueLevelName="bi8006"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8122">
+												<ScopeLevel uniqueLevelName="bi8017"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8122">
+												<ScopeLevel uniqueLevelName="bi8018"/>
+											</ScopeItem>
+										</IntersectionScope>
+									</ConditionScopes>
+								</Condition>
+								<Condition ref="cd8198">
+									<ConditionParameters>
+										<ConditionParameter variable="bi1" parameter="bi8123"/>
+									</ConditionParameters>
+									<ConditionScopes>
+										<IntersectionScope>
+											<ScopeItem ref="bi8124">
+												<ScopeLevel uniqueLevelName="bi31"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8124">
+												<ScopeLevel uniqueLevelName="bi362"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8122">
+												<ScopeLevel uniqueLevelName="bi8006"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8122">
+												<ScopeLevel uniqueLevelName="bi8017"/>
+											</ScopeItem>
+											<ScopeItem ref="bi8122">
+												<ScopeLevel uniqueLevelName="bi8018"/>
+											</ScopeItem>
+										</IntersectionScope>
+									</ConditionScopes>
+								</Condition>
+							</Conditions>
+						</Measure>
+					</Measures>
+				</Axis>
+				<Axis type="row">
+					<Hierarchy name="ve8136" variable="bi8124">
+						<Level uniqueLevelName="bi31"/>
+						<Level uniqueLevelName="bi362"/>
+					</Hierarchy>
+				</Axis>
+			</Axes>
+			<Summary position="after">
+				<Total columnVisible="true" rowVisible="true"/>
+				<Subtotal columnVisible="true" rowVisible="true"/>
+			</Summary>
+		</Crosstab>
+		<Text name="ve8175" label="Text 1" selectionDisabled="true" applyDynamicBrushes="no">
+			<P><Span class="span1">Use the crosstab on page one to demonstrate that the recently added Export to Excel Workbook (crosstab overflow menu) maintains all of your formatting, drill state and filter context in the Excel output. Note that the display rule only shows colored sales numbers when drilled to the month and state levels. The filter selection from the buttom bar will display in the Excel result in cell A1 so that consumers of this information will understand the filter context.</Span></P>
+		</Text>
+		<Prompt required="false" resultDefinitions="dd8193" name="ve8180" data="dd8191" label="Button bar - ChannelType 1" selectionDisabled="true" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi8196">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="autoChartCategory">CONTROL</Property>
+			</EditorProperties>
+			<LinkBar valueVariable="bi8196"/>
+		</Prompt>
+	</VisualElements>
+	<PromptDefinitions>
+		<PromptDefinition label="Sales Change" isParameter="true" format="PERCENT12." dataType="double" multiValued="false" name="pr380">
+			<CurrentValueSource visualElement="ve7497"/>
+		</PromptDefinition>
+		<PromptDefinition label="Cost Change" isParameter="true" format="PERCENT12." dataType="double" multiValued="false" name="pr424">
+			<DefaultValue>
+				<Number type="double" value="0.56" behavior="fixed"/>
+			</DefaultValue>
+		</PromptDefinition>
+	</PromptDefinitions>
+	<View>
+		<Header>
+			<MediaContainer target="mt2">
+				<ResponsiveLayout orientation="horizontal" overflow="fit">
+					<Weights mediaTarget="mt5" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+					<Weights mediaTarget="mt4" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+					<Weights mediaTarget="mt3" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+				</ResponsiveLayout>
+			</MediaContainer>
+		</Header>
+		<Section name="vi8120" label="Sales &amp; Marketing">
+			<Header location="top">
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Visual ref="ve8180" name="vi8179">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+					</Visual>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve8112" name="vi8113">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="grow"/>
+						<Visual ref="ve8062" name="vi8063">
+							<ResponsiveConstraint>
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="46.17%" flexibility="shrinkable"/>
+								</HeightConstraint>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve8085" name="vi8086">
+							<ResponsiveConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" flexibility="shrinkable"/>
+								</HeightConstraint>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve8108" name="vi8109"/>
+					</Container>
+					<Visual ref="ve8132" name="vi8137">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="98.45%" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="53.83%" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+					</Visual>
+				</MediaContainer>
+			</Body>
+		</Section>
+		<Section name="vi361" label="Geographic Effectiveness">
+			<Header>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve6637" name="vi6636">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="grow"/>
+						<Container ref="ve7495" name="vi7494">
+							<ResponsiveConstraint>
+								<WidthConstraint>
+									<Width mediaTarget="mt3" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" flexibility="shrinkable"/>
+								</HeightConstraint>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="grow">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve7497" name="vi7496">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" value="24.27%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" flexibility="fixed"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve428" name="vi426">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" value="36.02%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" value="73.55%" flexibility="shrinkable"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Visual ref="ve371" name="vi369">
+							<ResponsiveConstraint>
+								<WidthConstraint>
+									<Width mediaTarget="mt3" value="63.96%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" flexibility="flexible"/>
+								</HeightConstraint>
+							</ResponsiveConstraint>
+						</Visual>
+					</Container>
+					<Visual ref="ve473" name="vi471"/>
+				</MediaContainer>
+			</Body>
+		</Section>
+		<Section name="vi2827" label="Promotion Effectiveness">
+			<Header>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve7162" name="vi7161">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="grow"/>
+						<Visual ref="ve2851" name="vi2849">
+							<ResponsiveConstraint>
+								<WidthConstraint>
+									<Width mediaTarget="mt3" value="61.36%" flexibility="shrinkable"/>
+								</WidthConstraint>
+							</ResponsiveConstraint>
+						</Visual>
+						<Container ref="ve7164" name="vi7163">
+							<ResponsiveConstraint>
+								<WidthConstraint>
+									<Width mediaTarget="mt3" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" flexibility="shrinkable"/>
+								</HeightConstraint>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="grow">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve7225" name="vi7224">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" flexibility="flexible"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve7268" name="vi7267">
+								<ResponsiveConstraint>
+									<WidthConstraint>
+										<Width mediaTarget="mt3" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" flexibility="flexible"/>
+									</HeightConstraint>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+					</Container>
+					<Visual ref="ve2983" name="vi2981"/>
+				</MediaContainer>
+			</Body>
+		</Section>
+		<Section name="vi8173" label="Note to Authors">
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Visual ref="ve8175" name="vi8174">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="ignore" flexibility="flexible"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="21.96%" flexibility="fixed"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+					</Visual>
+				</MediaContainer>
+			</Body>
+		</Section>
+	</View>
+	<Interactions>
+		<Interaction name="ia1044" type="filter">
+			<InteractionElementReference purpose="source" ref="ve428" variable="bi6506"/>
+			<InteractionElementReference purpose="target" ref="ve371" variable="bi8199"/>
+		</Interaction>
+		<Interaction name="ia7264" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2851" variable="bi2856"/>
+			<InteractionElementReference purpose="target" ref="ve7225" variable="bi8206"/>
+		</Interaction>
+		<Interaction name="ia7288" type="brush" derived="false">
+			<InteractionElementReference purpose="source" ref="ve2851" variable="bi2856"/>
+			<InteractionElementReference purpose="target" ref="ve7268" variable="bi8207"/>
+		</Interaction>
+		<Interaction name="ia7289" type="brush" derived="true">
+			<InteractionElementReference purpose="source" ref="ve7268" variable="bi7272 bi7273 bi7275"/>
+			<InteractionElementReference purpose="target" ref="ve2851" variable="bi8202 bi8203 bi8204"/>
+		</Interaction>
+		<Interaction name="ia8201" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" variable="pr424"/>
+			<InteractionElementReference purpose="target" ref="ve371" variable="pr424"/>
+		</Interaction>
+		<Interaction name="ia8218" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" ref="ve7497"/>
+			<InteractionElementReference purpose="target" variable="pr380"/>
+		</Interaction>
+		<Interaction name="ia8219" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" variable="pr380"/>
+			<InteractionElementReference purpose="target" ref="ve371" variable="pr380"/>
+		</Interaction>
+		<Interaction name="ia8221" type="parameter" dataStage="detail" derived="true">
+			<InteractionElementReference purpose="source" variable="pr380"/>
+			<InteractionElementReference purpose="target" ref="ve428" variable="pr380"/>
+		</Interaction>
+	</Interactions>
+	<Conditions>
+		<Condition scope="local" name="cd8128">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc8129" class="If">
+				<Expression>lt(${bi1},80000)</Expression>
+			</If>
+		</Condition>
+		<Condition scope="local" name="cd8198">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc8197" class="If">
+				<Expression>gt(${bi1},700000)</Expression>
+			</If>
+		</Condition>
+	</Conditions>
+	<MediaSchemes>
+		<MediaScheme name="ms1">
+			<BaseStylesheetResource file="basems1.css" theme="opal"/>
+			<StylesheetFile file="ms1.css"/>
+		</MediaScheme>
+	</MediaSchemes>
+	<MediaTargets>
+		<MediaTarget windowSize="default" scheme="ms1" name="mt2"/>
+		<MediaTarget windowSize="small" scheme="ms1" name="mt3"/>
+		<MediaTarget windowSize="medium" scheme="ms1" name="mt4"/>
+		<MediaTarget windowSize="large" scheme="ms1" name="mt5"/>
+	</MediaTargets>
+	<Properties>
+		<Property key="displayDataSource">ds10</Property>
+		<Property key="lastSection">vi6</Property>
+		<Property key="loadedFromXML">true</Property>
+		<Property key="ReportPackagesServiceVersion">Viya4 2026.06</Property>
+		<Property key="ReportDataServiceVersion">Viya4 2026.06</Property>
+	</Properties>
+	<Groupings>
+		<Grouping outputType="string" name="gr3683">
+			<GroupingVariables>
+				<GroupingVariable variable="var3682" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Small&apos;</ValueExpression>
+				<TestExpression>in(${var3682,binned},&apos;Iamz Dog Small Breed 4X7 LB&apos;,&apos;Iamz Healthy Nat Weight Control 4X7 LB&apos;,&apos;Iamz Dog Hlth Natl Bag 1X15.5 LB&apos;,&apos;Iamz Mini Chunks 5x4.0 LB&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Large&apos;</ValueExpression>
+				<TestExpression>in(${var3682,binned},&apos;Iamz Dog Active Maturity 1X17.4 LB&apos;,&apos;Iamz Dog Lamb and Rice 1X17.4 LB&apos;,&apos;Iamz Dog Large Breed 1X17.4 LB&apos;,&apos;Iamz Dog Mini Chunks 1X17.4 LB&apos;,&apos;Iamz Dog Weight Cntrl Lrg Breed 1X17.4 L&apos;,&apos;Iamz Dog Weight Control 1X17.4 LB&apos;,&apos;Iamz Puppy Large Breed 1X17.4 LB&apos;,&apos;Iamz Smart Puppy Original 1X17.4 LB&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos; &apos;</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr3700">
+			<GroupingVariables>
+				<GroupingVariable variable="var3699" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Mature Dog&apos;</ValueExpression>
+				<TestExpression>in(${var3699,binned},&apos;Iamz Dog Active Maturity 1X17.4 LB&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Dog&apos;</ValueExpression>
+				<TestExpression>in(${var3699,binned},&apos;Iamz Dog Large Breed 1X17.4 LB&apos;,&apos;Iamz Dog Mini Chunks 1X17.4 LB&apos;,&apos;Iamz Dog Small Breed 4X7 LB&apos;,&apos;Iamz Dog Weight Cntrl Lrg Breed 1X17.4 L&apos;,&apos;Iamz Dog Lamb and Rice 1X17.4 LB&apos;,&apos;Iamz Dog Hlth Natl Bag 1X15.5 LB&apos;,&apos;Iamz Dog Weight Control 1X17.4 LB&apos;,&apos;Iamz Mini Chunks 5x4.0 LB&apos;,&apos;Iamz Healthy Nat Weight Control 4X7 LB&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Puppy&apos;</ValueExpression>
+				<TestExpression>in(${var3699,binned},&apos;Iamz Smart Puppy Original 1X17.4 LB&apos;,&apos;Iamz Puppy Large Breed 1X17.4 LB&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos; &apos;</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr3856">
+			<GroupingVariables>
+				<GroupingVariable variable="var3855" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Weight Control&apos;</ValueExpression>
+				<TestExpression>in(${var3855,binned},&apos;Iamz Dog Weight Cntrl Lrg Breed 1X17.4 L&apos;,&apos;Iamz Dog Weight Control 1X17.4 LB&apos;,&apos;Iamz Healthy Nat Weight Control 4X7 LB&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Regular&apos;</ValueExpression>
+				<TestExpression>in(${var3855,binned},&apos;Iamz Dog Active Maturity 1X17.4 LB&apos;,&apos;Iamz Dog Hlth Natl Bag 1X15.5 LB&apos;,&apos;Iamz Dog Lamb and Rice 1X17.4 LB&apos;,&apos;Iamz Dog Large Breed 1X17.4 LB&apos;,&apos;Iamz Smart Puppy Original 1X17.4 LB&apos;,&apos;Iamz Mini Chunks 5x4.0 LB&apos;,&apos;Iamz Puppy Large Breed 1X17.4 LB&apos;,&apos;Iamz Dog Small Breed 4X7 LB&apos;,&apos;Iamz Dog Mini Chunks 1X17.4 LB&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos; &apos;</ValueExpression>
+			</Other>
+		</Grouping>
+	</Groupings>
+	<History>
+	<Versions>
+		<Version key="4.0.2" lastDate="2017-04-07T00:00:00Z"/>
+		<Version key="4.1.0" lastDate="2018-01-06T00:00:00Z"/>
+		<Version key="4.1.1" lastNonce="20180316_omitTotalItems" lastDate="2018-03-29T00:00:00Z"/>
+		<Version key="4.1.2" lastDate="2018-06-21T00:00:00Z"/>
+		<Version key="4.4.0" lastDate="2021-01-13T00:00:00Z"/>
+		<Version key="4.7.0" lastDate="2021-05-18T00:00:00Z"/>
+		<Version key="4.65.0" lastDate="2026-12-18T00:00:00Z"/>
+	</Versions>
+	<Conversions>
+		<Conversion startVersion="4.0.2" finalVersion="4.1.0" date="2018-01-06T00:00:00Z"/>
+		<Conversion startVersion="4.1.0" finalVersion="4.1.1" date="2018-03-29T00:00:00Z"/>
+		<Conversion startVersion="4.1.1" finalVersion="4.1.2" date="2018-06-21T00:00:00Z"/>
+		<Conversion startVersion="4.1.2" finalVersion="4.4.0" date="2021-01-13T00:00:00Z"/>
+		<Conversion startVersion="4.4.0" finalVersion="4.7.0" date="2021-05-18T00:00:00Z"/>
+		<Conversion startVersion="4.7.0" finalVersion="4.65.0" date="2026-12-18T00:00:00Z"/>
+	</Conversions>
+	<Editors>
+		<Editor applicationName="VA">
+			<Revision editorVersion="2020" lastDate="2021-05-18T07:17:12.297Z"/>
+		</Editor>
+	</Editors>
+</History>
+	<SASReportState date="2021-05-18T07:06:05Z">
+		<VisualElements>
+			<GraphState element="ve371">
+				<RendererStates>
+					<LayoutOverlayMap/>
+				</RendererStates>
+			</GraphState>
+			<PromptState element="ve7497">
+				<Selections>
+					<Selection>fixedEq(0.2)</Selection>
+				</Selections>
+			</PromptState>
+			<PromptState element="ve8180">
+				<Selections>
+					<Selection resultDefinition="dd8193">eq(${bi8196},&apos;Internet&apos;)</Selection>
+				</Selections>
+			</PromptState>
+		</VisualElements>
+		<View/>
+	</SASReportState>
+</SASReport>

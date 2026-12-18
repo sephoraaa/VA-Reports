@@ -1,0 +1,24 @@
+Promotion Details
+  Interactivity for this object is limited for the following reasons:
+    * Linked selection actions are not supported.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses an aggregate measure.
+
+Sales vs Base Tree Map
+  Interactivity for this object is limited for the following reasons:
+    * Linked selection actions are not supported.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses an aggregate measure.
+
+Sales Region
+  Interactivity for this object is limited for the following reasons:
+    * The set of possible values for parameter "Sales Change" could not be derived. Parameters must be bound to data.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses a data item, filter, or rank that references a parameter.
+
+ROI Region Map
+  Interactivity for this object is limited for the following reasons:
+    * The set of possible values for parameter "Sales Change" could not be derived. Parameters must be bound to data.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses a data item, filter, or rank that references a parameter.
+    * This object type requires an advanced query.
