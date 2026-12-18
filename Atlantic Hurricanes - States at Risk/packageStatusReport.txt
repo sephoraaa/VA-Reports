@@ -1,0 +1,43 @@
+StormCountByYear
+  Interactivity for this object is limited for the following reasons:
+    * Linked selection actions are not supported.
+    * This object uses a join.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses an aggregate measure.
+
+Carte géographique avec régions - County 1
+  Impossible de récupérer les données géographiques.
+
+Scatter - Minimum Pressure (in millibars) 1
+  Interactivity for this object is limited for the following reasons:
+    * Linked selection actions are not supported.
+    * This object uses a join.
+
+StormCountByCityTable
+  Interactivity for this object is limited for the following reasons:
+    * Linked selection actions are not supported.
+    * This object uses a join.
+  These reasons might only be a problem because of these data complexities:
+    * This object uses a rank.
+    * This object uses an aggregate measure.
+
+Carte géographique avec régions - State 1
+  Interactivity for this object is limited for the following reasons:
+    * Linked selection actions are not supported.
+    * This object uses a join.
+  These reasons might only be a problem because of these data complexities:
+    * This object type requires an advanced query.
+
+Réseau géographique - Location (Source) 1
+  The data for this object could not be retrieved.
+    * Le réseau a dépassé le nombre maximum de noeuds.
+
+MaxWindsByYear
+  Interactivity for this object is limited for the following reasons:
+    * This object uses a join.
+
+Coordonnées géographiques - City 1
+  Interactivity for this object is limited for the following reasons:
+    * This object uses a join.
+  These reasons might only be a problem because of these data complexities:
+    * This object type requires an advanced query.

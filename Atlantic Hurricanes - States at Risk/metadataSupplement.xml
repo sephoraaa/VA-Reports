@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<metadataSupplement>
+    <tables>
+        <table dataLocale="en_US" dataSources="ds7" resourceIdentifier="'cas-shared-default','DataVizGallery','HURRICANS_1851_2017','en_US'" tableModifiedTimeStamp="2026-12-14T14:54:34.105Z">
+            <columns>
+                <column dataType="double" format="F4." label="Latitude (Target)" xref="LATITUDE_TARGET"/>
+                <column dataType="double" format="F5." label="Longitude (Target)" xref="LONGITUDE_TARGET"/>
+                <column dataType="string" label="Basin / Atlantic" xref="BASIN"/>
+                <column dataType="double" format="F2." label="ATCF cyclone number" xref="ATCF"/>
+                <column dataType="string" label="Name" xref="NAME"/>
+                <column dataType="datetime" format="DATETIME0" label="Date" xref="DATE"/>
+                <column dataType="string" label="Record Identifier" xref="ID"/>
+                <column dataType="string" label="Status of system" xref="STATUS"/>
+                <column dataType="double" format="F4." label="Latitude" xref="LATITUDE"/>
+                <column dataType="double" format="F5." label="Longitude" xref="LONGITUDE"/>
+                <column dataType="double" format="F3." label="Maximum sustained wind (in knots)" xref="WIND"/>
+                <column dataType="double" format="F4." label="Minimum Pressure (in millibars)" xref="PRESSURE"/>
+                <column dataType="double" format="F4." label="34 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" xref="RADII_NE_34"/>
+                <column dataType="double" format="F4." label="34 kt wind radii maximum extent in southeastern quadrant (in nautical miles)" xref="RADII_SE_34"/>
+                <column dataType="double" format="F4." label="34 kt wind radii maximum extent in southwestern quadrant (in nautical miles)" xref="RADII_SW_34"/>
+                <column dataType="double" format="F4." label="34 kt wind radii maximum extent in northwestern quadrant (in nautical miles)" xref="RADII_NW_34"/>
+                <column dataType="double" format="F4." label="50 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" xref="RADII_NE_50"/>
+                <column dataType="double" format="F4." label="50 kt wind radii maximum extent in southeastern quadrant (in nautical miles)" xref="RADII_SE_50"/>
+                <column dataType="double" format="F4." label="50 kt wind radii maximum extent in southwestern quadrant (in nautical miles)" xref="RADII_SW_50"/>
+                <column dataType="double" format="F4." label="50 kt wind radii maximum extent in northwestern quadrant (in nautical miles)" xref="RADII_NW_50"/>
+                <column dataType="double" format="F4." label="64 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" xref="RADII_NE_64"/>
+                <column dataType="double" format="F4." label="64 kt wind radii maximum extent in southeastern quadrant (in nautical miles)" xref="RADII_SE_64"/>
+                <column dataType="double" format="F4." label="64 kt wind radii maximum extent in southwestern quadrant (in nautical miles)" xref="RADII_SW_64"/>
+                <column dataType="double" format="F4." label="64 kt wind radii maximum extent in northwestern quadrant (in nautical miles)" xref="RADII_NW_64"/>
+                <column dataType="double" format="BEST12." label="Location ID" xref="LOCATION_ID"/>
+                <column dataType="double" format="BEST12." label="CITY_ID" xref="CITY_ID"/>
+                <column dataType="double" format="BEST12." label="Distance (mi)" xref="DISTANCE"/>
+                <column dataType="double" format="BEST12." label="Location ID (Target)" xref="LOCATION_ID_TARGET"/>
+            </columns>
+        </table>
+        <table dataLocale="en_US" dataSources="ds362" resourceIdentifier="'cas-shared-default','DataVizGallery','HURRICANS_CITIES','en_US'" tableModifiedTimeStamp="2026-12-14T14:54:34.142Z">
+            <columns>
+                <column dataType="string" label="ID value from MAP dataset" xref="ID"/>
+                <column dataType="double" format="BEST12." label="Projected Longitude: Albers" xref="X"/>
+                <column dataType="double" format="BEST12." label="Projected Latitude: Albers" xref="Y"/>
+                <column dataType="double" format="BEST12." label="Unprojected degrees longitude" xref="LONG"/>
+                <column dataType="double" format="BEST12." label="Unprojected degrees latitude" xref="LAT"/>
+                <column dataType="double" format="BEST12." label="State FIPS code" xref="STATE"/>
+                <column dataType="string" label="State postal code" xref="STATECODE"/>
+                <column dataType="double" format="BEST12." label="Numeric County code" xref="COUNTY"/>
+                <column dataType="string" label="City name" xref="CITY"/>
+                <column dataType="string" label="County name" xref="COUNTY_NAME"/>
+                <column dataType="string" label="Capital city" xref="CAPITAL"/>
+                <column dataType="string" label="Gfk pop2010 category" xref="POP_TYPE"/>
+                <column dataType="double" format="BEST12." label="Census Gov ID" xref="FEATURE_ID"/>
+                <column dataType="double" format="BEST12." label="Altitude in meters" xref="ALT_M"/>
+                <column dataType="double" format="BEST12." label="Altitude in feet" xref="ALT_FT"/>
+                <column dataType="double" format="BEST12." label="CITY_ID" xref="CITY_ID"/>
+            </columns>
+        </table>
+        <table dataLocale="en_US" dataSources="ds429" resourceIdentifier="GeneratedResource-ge920" tableModifiedTimeStamp="2026-12-14T14:54:34.142Z">
+            <columns/>
+        </table>
+    </tables>
+    <version>3</version>
+</metadataSupplement>

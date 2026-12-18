@@ -1,0 +1,3196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SASReport xmlns="http://www.sas.com/sasreportmodel/bird-4.65.0" label="Atlantic Hurricanes - States at Risk" features="promptModelV2" implicitInteractions="sectionPrompt reportPrompt sectionLink" createdLocale="en" createdVersion="4.1.3.20180713_varname" dateCreated="2018-08-01T10:35:24Z" dateModified="2021-04-30T04:40:59Z" createdApplication="SAS Visual Analytics 8.3" lastModifiedApplication="SAS Visual Analytics" nextUniqueNameIndex="3096">
+	<Results>
+		<Result ref="dd326" type="relational" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses an aggregate measure.</Parameter>
+						<Parameter key="unsupportedFeature">Linked selection actions are not supported.</Parameter>
+						<Parameter key="unsupportedFeature">This object uses a join.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<NumericVariable format="DTYEAR10" usage="categorical" label="Year" ref="bi630" varname="bi630" column="c0"/>
+				<StringVariable sortOn="custom" customSort="cs336" label="Storm Category" ref="bi633" varname="bi633" column="c1"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi634" varname="bi634" column="c2"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="datetime" colname="c0" encoding="text"/>
+				<StringColumn maxLength="1" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi633" sortOn="custom" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="RD4RY4HJ3SHGJOY4ASE72UR4MA42ZB75" size="13310" format="CSV" rowCount="739" grandTotal="false" dataLayout="minimal" file="dd326.csv" isIndexed="true" availableRowCount="739"/>
+			<StringTableFile contentKey="ATIH37QUCGTW34PWV3LWBT5H6RRMESJD" size="82" format="CSV" rowCount="6" file="dd326index.csv"/>
+		</Result>
+		<Result ref="dd664" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Variables>
+				<StringVariable sortOn="custom" customSort="cs336" label="Storm Category" ref="bi665" varname="bi665" column="c0"/>
+				<NumericVariable format="MONTH3" usage="categorical" label="Month" ref="bi2255" varname="bi2255" column="c1"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi1809" varname="bi1809" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi2255" sortDirection="ascending"/>
+				<DefinedSortItem variable="bi665" sortOn="custom" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="45" contentKey="6LRNC2USVET2MUR5IHUX7CC44C6UTOWR" size="571" format="CSV" rowCount="45" grandTotal="false" dataLayout="minimal"><![CDATA[5,0.0,6.0
+0,0.0,3.0
+5,31.0,1.0
+5,60.0,1.0
+0,60.0,1.0
+1,60.0,1.0
+5,91.0,6.0
+5,121.0,37.0
+0,121.0,5.0
+5,152.0,133.0
+0,152.0,34.0
+1,152.0,11.0
+2,152.0,2.0
+5,182.0,181.0
+0,182.0,54.0
+1,182.0,22.0
+2,182.0,9.0
+3,182.0,3.0
+4,182.0,1.0
+5,213.0,461.0
+0,213.0,235.0
+1,213.0,157.0
+2,213.0,88.0
+3,213.0,36.0
+4,213.0,7.0
+5,244.0,735.0
+0,244.0,403.0
+1,244.0,264.0
+2,244.0,159.0
+3,244.0,83.0
+4,244.0,19.0
+5,274.0,434.0
+0,274.0,215.0
+1,274.0,125.0
+2,274.0,63.0
+3,274.0,34.0
+4,274.0,5.0
+5,305.0,119.0
+0,305.0,49.0
+1,305.0,20.0
+2,305.0,8.0
+3,305.0,4.0
+4,305.0,1.0
+5,335.0,24.0
+0,335.0,7.0
+]]></Data>
+			<StringTable contentKey="ATIH37QUCGTW34PWV3LWBT5H6RRMESJD" size="82" format="CSV" rowCount="6"><![CDATA["Category 1"
+"Category 2"
+"Category 3"
+"Category 4"
+"Category 5"
+"Tropical Storm"
+]]></StringTable>
+		</Result>
+		<Result ref="dd1176" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Variables>
+				<StringVariable label="County" ref="bi1598" varname="bi1598" column="c0"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi1181" varname="bi1181" column="c1"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="3" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi1181" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="YVTTKPPM2D6YQC2BSISD64RLA5KKXHZ7" size="2641" format="CSV" rowCount="322" grandTotal="false" dataLayout="minimal" file="dd1176.csv" isIndexed="true" availableRowCount="322"/>
+			<StringTableFile contentKey="YNE6C55ZFEHFQHOPFLEH2QFYILC4JQKQ" size="3245" format="CSV" rowCount="322" file="dd1176index.csv"/>
+		</Result>
+		<Result ref="dd1273" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Variables>
+				<NumericVariable format="DTYEAR10" usage="categorical" label="Year" ref="bi1600" varname="bi1600" column="c0"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi1275" varname="bi1275" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="datetime" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi1275" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="HAHRWVGITQ66ODW2E74PDBYRLGXUXMQB" size="2756" format="CSV" rowCount="167" grandTotal="false" dataLayout="minimal" file="dd1273.csv" isIndexed="false" availableRowCount="167"/>
+		</Result>
+		<Result ref="dd1430" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Variables>
+				<StringVariable label="State" ref="bi1597" varname="bi1597" column="c0"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi1432" varname="bi1432" column="c1"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi1432" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="36" contentKey="JDKRHZKP6DPMEM7OHWLG35MJ4CVQWOJ3" size="285" format="CSV" rowCount="36" grandTotal="false" dataLayout="minimal"><![CDATA[5,1160.0
+13,919.0
+19,918.0
+15,859.0
+31,370.0
+12,357.0
+29,270.0
+6,193.0
+22,174.0
+32,166.0
+14,131.0
+1,107.0
+18,104.0
+24,98.0
+2,41.0
+30,39.0
+11,34.0
+27,33.0
+17,26.0
+35,25.0
+8,24.0
+26,24.0
+21,22.0
+16,21.0
+4,20.0
+9,20.0
+25,18.0
+28,18.0
+33,15.0
+0,8.0
+10,5.0
+23,5.0
+34,2.0
+3,1.0
+7,1.0
+20,1.0
+]]></Data>
+			<StringTable contentKey="NVG4PRQQ3YG65Q2M7Z5RUTXLATOXIXTE" size="180" format="CSV" rowCount="36"><![CDATA["AK"
+"AL"
+"AR"
+"AZ"
+"CT"
+"FL"
+"GA"
+"IA"
+"IL"
+"IN"
+"KS"
+"KY"
+"LA"
+"MA"
+"MD"
+"ME"
+"MI"
+"MO"
+"MS"
+"NC"
+"NE"
+"NH"
+"NJ"
+"NM"
+"NY"
+"OH"
+"OK"
+"PA"
+"RI"
+"SC"
+"TN"
+"TX"
+"VA"
+"VT"
+"WI"
+"WV"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2063" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Variables>
+				<NumericVariable format="DTYEAR10" usage="categorical" label="Year" ref="bi2065" varname="bi2065" column="c0"/>
+				<StringVariable label="Storm Group" ref="bi2069" varname="bi2069" column="c1"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi2068" varname="bi2068" column="c2"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="datetime" colname="c0" encoding="text"/>
+				<StringColumn maxLength="1" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi2065" sortDirection="ascending"/>
+				<DefinedSortItem variable="bi2069" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="SV4C5OCT5GUMMJCXALMURUXTEQE3MNG2" size="5384" format="CSV" rowCount="300" grandTotal="false" dataLayout="minimal" file="dd2063.csv" isIndexed="true" availableRowCount="300"/>
+			<StringTableFile contentKey="6T4HRFLXSENPO243HY5KZXLS7PEKE4BS" size="30" format="CSV" rowCount="2" file="dd2063index.csv"/>
+		</Result>
+		<Result ref="dd2099" type="relational" status="warning" dataLevel="baseline" label="Région" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="geoMapErrorRetrievingGeometries" messageLevel="warning">
+					<MessageText>Impossible de récupérer les données géographiques.</MessageText>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="County" ref="bi2105" varname="bi2105" column="c0"/>
+				<StringVariable label="ID de carte" ref="bi2608" varname="bi2608" column="c1"/>
+				<StringVariable regionMapProvider="counties" label="County FIPS" ref="bi2109" varname="bi2109" column="c2"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" label="Wind (max/mph)" ref="bi2111" varname="bi2111" column="c3"/>
+				<StringVariable label="County" ref="bi2579" varname="bi2579" column="c4"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" label="Wind (max/mph)" ref="bi2577" varname="bi2577" column="c5"/>
+				<StringVariable label="State" ref="bi2578" varname="bi2578" column="c6"/>
+				<StringVariable label="County" ref="bi2661" varname="bi2661" column="c7"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="3" colname="c0" encoding="text"/>
+				<StringColumn maxLength="0" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<StringColumn maxLength="3" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<StringColumn maxLength="3" colname="c6" encoding="text"/>
+				<StringColumn maxLength="3" colname="c7" encoding="text"/>
+			</Columns>
+			<DataFile contentKey="JB7E423EEKDUNYKPLBF5DEVE6TCDNLSM" size="2516" format="CSV" rowCount="51" grandTotal="false" dataLayout="minimal" file="dd2099.csv" isIndexed="true" availableRowCount="51"/>
+			<StringTableFile contentKey="Y5GQVUC2C3JVRRJWM2RTHLWCWIJVQT4T" size="957" format="CSV" rowCount="107" file="dd2099index.csv"/>
+		</Result>
+		<Result ref="dd2205" type="relational" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="detail" supportsExportDetail="false" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="unsupportedFeature">Linked selection actions are not supported.</Parameter>
+						<Parameter key="unsupportedFeature">This object uses a join.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<NumericVariable format="F4." usage="quantitative" definedAggregation="sum" label="Minimum Pressure (in millibars)" ref="bi2210" varname="bi2210" column="c0"/>
+				<NumericVariable format="F4." usage="quantitative" definedAggregation="sum" label="34 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" ref="bi2244" varname="bi2244" column="c1"/>
+				<StringVariable sortOn="custom" customSort="cs336" label="Storm Category" ref="bi2209" varname="bi2209" column="c2"/>
+				<StringVariable label="Name" ref="bi2239" varname="bi2239" column="c3"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="double" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+				<StringColumn maxLength="3" colname="c2" encoding="text"/>
+				<StringColumn maxLength="3" colname="c3" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi2209" sortOn="custom" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<DataFile contentKey="F2VSFHMSL4VZX3IDFSDISIUTW6D4EVKA" size="332374" format="CSV" rowCount="19633" grandTotal="false" dataLayout="detail" file="dd2205.csv" isIndexed="true" availableRowCount="19633"/>
+			<StringTableFile contentKey="5DO4IGXCIKW6ZTZ6P6OL3SZQP5S5GBHH" size="2476" format="CSV" rowCount="294" file="dd2205index.csv"/>
+		</Result>
+		<Result ref="dd728" type="relational" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses a rank.</Parameter>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object uses an aggregate measure.</Parameter>
+						<Parameter key="unsupportedFeature">Linked selection actions are not supported.</Parameter>
+						<Parameter key="unsupportedFeature">This object uses a join.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="State" ref="bi730" varname="bi730" column="c0"/>
+				<StringVariable label="City" ref="bi729" varname="bi729" column="c1"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi731" varname="bi731" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="2" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi731" sortDirection="descending"/>
+			</DefinedSortItems>
+			<Data isIndexed="true" availableRowCount="11" contentKey="4WQZGW3N6WORKZSR6XEEUM63WNHE34M6" size="108" format="CSV" rowCount="11" grandTotal="false" dataLayout="minimal"><![CDATA[5,15,48.0
+10,0,48.0
+3,1,47.0
+10,2,47.0
+10,12,45.0
+7,13,39.0
+9,8,35.0
+3,4,33.0
+14,11,33.0
+3,6,29.0
+10,6,29.0
+]]></Data>
+			<StringTable contentKey="Z2N76EWNVH5GKYTMLFNKPWRPF75Q5PGI" size="169" format="CSV" rowCount="16"><![CDATA["Bald Head Island"
+"Cedar Key"
+"Coolvale"
+"FL"
+"Flamingo"
+"GA"
+"Kenansville"
+"LA"
+"Long Beach"
+"MS"
+"NC"
+"Red Fish Cove"
+"Riverdale"
+"South Pass"
+"TX"
+"Wilmington Park"
+]]></StringTable>
+		</Result>
+		<Result ref="dd515" type="relational" status="warning" dataLevel="baseline" label="Région" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object type requires an advanced query.</Parameter>
+						<Parameter key="unsupportedFeature">Linked selection actions are not supported.</Parameter>
+						<Parameter key="unsupportedFeature">This object uses a join.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="State" ref="bi536" varname="bi536" column="c0"/>
+				<StringVariable label="ID de carte" ref="bi1127" varname="bi1127" column="c1"/>
+				<StringVariable label="ID de polygone" ref="bi1126" varname="bi1126" column="c2"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi648" varname="bi648" column="c3"/>
+				<StringVariable label="State" ref="bi2558" varname="bi2558" column="c4"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi2556" varname="bi2556" column="c5"/>
+				<StringVariable label="State" ref="bi2557" varname="bi2557" column="c6"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<StringColumn maxLength="1" colname="c1" encoding="text"/>
+				<StringColumn maxLength="2" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<StringColumn maxLength="2" colname="c4" encoding="text"/>
+				<NumericColumn dataType="double" colname="c5" encoding="text"/>
+				<StringColumn maxLength="2" colname="c6" encoding="text"/>
+			</Columns>
+			<Data isIndexed="true" availableRowCount="17" contentKey="TM3RCSSG2VZQ3LSHBFEQA6FR2JJR6OE7" size="371" format="CSV" rowCount="17" grandTotal="false" dataLayout="minimal"><![CDATA[1,6,18,1.0,1,1.0,1
+14,6,30,1.0,14,1.0,14
+11,6,26,2.0,11,2.0,11
+12,6,27,6.0,12,6.0,12
+7,6,23,8.0,7,8.0,7
+8,6,22,9.0,8,9.0,8
+13,6,28,13.0,13,13.0,13
+34,6,33,16.0,34,16.0,34
+9,6,25,18.0,9,18.0,9
+0,6,17,21.0,0,21.0,0
+5,6,24,21.0,5,21.0,5
+3,6,20,30.0,3,30.0,3
+15,6,31,31.0,15,31.0,15
+4,6,21,57.0,4,57.0,4
+16,6,32,65.0,16,65.0,16
+10,6,29,74.0,10,74.0,10
+2,6,19,117.0,2,117.0,2
+]]></Data>
+			<StringTable contentKey="JBLHLDWZOTQMGE6RBZUGAULDOADSPBQ3" size="243" format="CSV" rowCount="35"><![CDATA["AL"
+"CT"
+"FL"
+"GA"
+"LA"
+"MA"
+"MAPSGFK.VANAMERICA1"
+"MD"
+"ME"
+"MS"
+"NC"
+"NH"
+"NJ"
+"NY"
+"PA"
+"SC"
+"TX"
+"US-01"
+"US-09"
+"US-12"
+"US-13"
+"US-22"
+"US-23"
+"US-24"
+"US-25"
+"US-28"
+"US-33"
+"US-34"
+"US-36"
+"US-37"
+"US-42"
+"US-45"
+"US-48"
+"US-51"
+"VA"
+]]></StringTable>
+			<MapDataFiles>
+				<MapDataFile contentKey="LVZPKM3QQU7XWS76IFVRYIJ4JV7SJCVO" size="348720" mapId="MAPSGFK.VANAMERICA1" file="dd515_MAPSGFK.VANAMERICA1.gml"/>
+			</MapDataFiles>
+		</Result>
+		<Result ref="dd250" type="relational" status="success" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="false" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Variables>
+				<StringVariable label="Name" ref="bi617" varname="bi617" column="c0"/>
+				<NumericVariable format="DTYEAR10" usage="categorical" label="Year" ref="bi618" varname="bi618" column="c1"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" definedAggregation="max" label="Wind (max/mph)" ref="bi619" varname="bi619" column="c2"/>
+				<NumericVariable format="F8." usage="quantitative" label="Duration (days)" ref="bi1788" varname="bi1788" column="c3"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<NumericColumn dataType="datetime" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi619" sortDirection="descending"/>
+			</DefinedSortItems>
+			<Data isIndexed="true" availableRowCount="16" contentKey="HWHRC2GB42HLCXMJGD3I3TRQE2IQK564" size="465" format="CSV" rowCount="16" grandTotal="false" dataLayout="minimal"><![CDATA[0,6.31152E8,189.87869999999998,11.0
+15,1.4201568E9,184.1248,11.0
+8,8.836128E8,184.1248,12.0
+9,1.798848E9,178.37089999999998,14.0
+14,1.4201568E9,178.37089999999998,8.0
+13,1.199232E9,178.37089999999998,18.0
+7,1.4832288E9,172.617,6.0
+3,2.840832E8,172.617,8.0
+2,5.36544E8,172.617,5.0
+10,-1.577664E8,172.617,9.0
+11,1.4201568E9,172.617,8.0
+6,1.4832288E9,172.617,10.0
+12,1.798848E9,172.617,16.0
+5,5.99616E8,172.617,14.0
+1,1.0098432E9,172.617,12.0
+4,3.16224E7,172.617,13.0
+]]></Data>
+			<StringTable contentKey="2JBEPM53IJGRHGS6Z6KKEZ23TWB3KPBU" size="132" format="CSV" rowCount="16"><![CDATA["Allen"
+"Andrew"
+"Anita"
+"Camille"
+"Carla"
+"David"
+"Dean"
+"Felix"
+"Gilbert"
+"Irma"
+"Janet"
+"Katrina"
+"Maria"
+"Mitch"
+"Rita"
+"Wilma"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2582" type="relational" status="failure" label="Synthèse de l’analyse de réseau" supportsCustomQuery="true">
+			<Messages>
+				<Message messageKey="networkDiagramNodeExceededCardinalityLimit" messageLevel="error">
+					<MessageText>Le réseau a dépassé le nombre maximum de noeuds.</MessageText>
+				</Message>
+			</Messages>
+			<Data availableRowCount="0" size="0" format="CSV" rowCount="0"></Data>
+		</Result>
+		<Result ref="dd825" type="relational" status="failure" label="Dissocié - Location (Source)" supportsCustomQuery="true">
+			<Messages>
+				<Message messageKey="networkDiagramNodeExceededCardinalityLimit" messageLevel="error">
+					<MessageText>Le réseau a dépassé le nombre maximum de noeuds.</MessageText>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="Type d’élément" ref="bi828" varname="bi828" column="c0"/>
+				<StringVariable label="Type d’élément" ref="bi838" varname="bi838" column="c1"/>
+				<StringVariable label="ID" ref="bi829" varname="bi829" column="c2"/>
+				<StringVariable label="ID" ref="bi830" varname="bi830" column="c3"/>
+				<StringVariable label="Location (Source)" ref="bi831" varname="bi831" column="c4"/>
+				<StringVariable label="Identifiant du noeud de persistance" ref="bi832" varname="bi832" column="c5"/>
+				<StringVariable label="Source" ref="bi833" varname="bi833" column="c6"/>
+				<StringVariable label="Cible" ref="bi834" varname="bi834" column="c7"/>
+				<StringVariable label="Direction" ref="bi837" varname="bi837" column="c8"/>
+				<NumericVariable format="BEST." usage="quantitative" label="X" ref="bi835" varname="bi835" column="c9"/>
+				<NumericVariable format="BEST." usage="quantitative" label="Y" ref="bi836" varname="bi836" column="c10"/>
+				<NumericVariable format="F4." usage="quantitative" label="34 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" ref="bi1006" varname="bi1006" column="c11"/>
+				<StringVariable label="Storm Category" ref="bi999" varname="bi999" column="c12"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" label="Wind (max/mph)" ref="bi1117" varname="bi1117" column="c13"/>
+				<StringVariable label="Name" ref="bi1220" varname="bi1220" column="c14"/>
+				<StringVariable label="Date (1)" ref="bi2301" varname="bi2301" column="c15"/>
+				<NumericVariable format="F4." usage="quantitative" label="34 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" ref="bi1011" varname="bi1011" column="c16"/>
+				<NumericVariable format="F3." usage="quantitative" label="Maximum wind (knots)" ref="bi1033" varname="bi1033" column="c17"/>
+				<StringVariable label="Storm Category" ref="bi1041" varname="bi1041" column="c18"/>
+				<StringVariable label="Date (1)" ref="bi2305" varname="bi2305" column="c19"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="0" colname="c0" encoding="text"/>
+				<StringColumn maxLength="0" colname="c1" encoding="text"/>
+				<StringColumn maxLength="0" colname="c2" encoding="text"/>
+				<StringColumn maxLength="0" colname="c3" encoding="text"/>
+				<StringColumn maxLength="0" colname="c4" encoding="text"/>
+				<StringColumn maxLength="0" colname="c5" encoding="text"/>
+				<StringColumn maxLength="0" colname="c6" encoding="text"/>
+				<StringColumn maxLength="0" colname="c7" encoding="text"/>
+				<StringColumn maxLength="0" colname="c8" encoding="text"/>
+				<NumericColumn dataType="double" colname="c9" encoding="text"/>
+				<NumericColumn dataType="double" colname="c10" encoding="text"/>
+				<NumericColumn dataType="double" colname="c11" encoding="text"/>
+				<StringColumn maxLength="0" colname="c12" encoding="text"/>
+				<NumericColumn dataType="double" colname="c13" encoding="text"/>
+				<StringColumn maxLength="0" colname="c14" encoding="text"/>
+				<StringColumn maxLength="0" colname="c15" encoding="text"/>
+				<NumericColumn dataType="double" colname="c16" encoding="text"/>
+				<NumericColumn dataType="double" colname="c17" encoding="text"/>
+				<StringColumn maxLength="0" colname="c18" encoding="text"/>
+				<StringColumn maxLength="0" colname="c19" encoding="text"/>
+			</Columns>
+			<Data availableRowCount="0" size="0" format="CSV" rowCount="0"></Data>
+		</Result>
+		<Result ref="dd2458" type="relational" status="warning" dataLevel="baseline" label="Résultats" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="dataTruncated" messageLevel="warning">
+					<MessageText>3 000 lignes seulement de données apparaissent.</MessageText>
+				</Message>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="unsupportedFeature">This object uses a join.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="Name" ref="bi2031" varname="bi2031" column="c0"/>
+				<NumericVariable format="DTDATE11" usage="categorical" label="Date (1)" ref="bi2488" varname="bi2488" column="c1"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" definedAggregation="max" label="Wind (max/mph)" ref="bi2022" varname="bi2022" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="datetime" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi2488" sortDirection="ascending"/>
+				<DefinedSortItem variable="bi2031" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<DataFile contentKey="7K7DXY5UCXXAALXNUSJVHCPLUXOGMFC2" size="85739" format="CSV" rowCount="3000" grandTotal="false" dataLayout="minimal" file="dd2458.csv" isIndexed="true" availableRowCount="12335"/>
+			<StringTableFile contentKey="QNQ6APHCGGXKEEDRRSWF3NYBL5ZJWBEG" size="10" format="CSV" rowCount="1" file="dd2458index.csv"/>
+		</Result>
+		<Result ref="dd1248" type="relational" status="warning" dataLevel="baseline" label="Coordonnée" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="fr_FR" tableDateModified="2026-12-14T14:54:34.142Z">
+			<Messages>
+				<Message messageKey="limitedInteractivity" messageLevel="warning">
+					<MessageText>The package data is incomplete. The data required to support actions could not be retrieved. (Unsupported feature)</MessageText>
+					<Parameters>
+						<Parameter key="offlineNeedsAdvancedProcessingReason">This object type requires an advanced query.</Parameter>
+						<Parameter key="unsupportedFeature">This object uses a join.</Parameter>
+					</Parameters>
+				</Message>
+			</Messages>
+			<Variables>
+				<StringVariable label="City" ref="bi700" varname="bi700" column="c0"/>
+				<NumericVariable format="BEST." usage="categorical" coordinateSpace="WGS84" label="Latitude City" ref="bi701" varname="bi701" column="c1"/>
+				<NumericVariable format="BEST." usage="categorical" coordinateSpace="WGS84" label="Longitude City" ref="bi702" varname="bi702" column="c2"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" label="Wind (max/mph)" ref="bi1168" varname="bi1168" column="c3"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi707" varname="bi707" column="c4"/>
+				<StringVariable label="City" ref="bi2569" varname="bi2569" column="c5"/>
+				<StringVariable label="City" ref="bi2566" varname="bi2566" column="c6"/>
+				<NumericVariable format="COMMA12." usage="quantitative" label="Storm Count" ref="bi2567" varname="bi2567" column="c7"/>
+				<NumericVariable format="COMMA12.2" usage="quantitative" label="Wind (max/mph)" ref="bi2568" varname="bi2568" column="c8"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="3" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+				<NumericColumn dataType="double" colname="c3" encoding="text"/>
+				<NumericColumn dataType="double" colname="c4" encoding="text"/>
+				<StringColumn maxLength="3" colname="c5" encoding="text"/>
+				<StringColumn maxLength="3" colname="c6" encoding="text"/>
+				<NumericColumn dataType="double" colname="c7" encoding="text"/>
+				<NumericColumn dataType="double" colname="c8" encoding="text"/>
+			</Columns>
+			<DataFile contentKey="GZQAZ6CSNLD2KL2DNK4D5DLB4SHQNU52" size="28380" format="CSV" rowCount="417" grandTotal="false" dataLayout="minimal" file="dd1248.csv" isIndexed="true" availableRowCount="417"/>
+			<StringTableFile contentKey="UCTADX7OJWQYKHQCVIZRFIEBFVSRR7FM" size="5158" format="CSV" rowCount="415" file="dd1248index.csv"/>
+		</Result>
+	</Results>
+	<DataDefinitions>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd324">
+			<BusinessItems>
+				<RelationalDataItem binOption="formatBin" name="bi630" base="bi456"/>
+				<RelationalDataItem name="bi633" base="bi282"/>
+				<RelationalDataItem name="bi634" base="bi321"/>
+				<RelationalDataItem name="bi3089" base="bi451"/>
+				<RelationalDataItem name="bi3090" base="bi456"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd325">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi630"/>
+							<BusinessItem ref="bi633"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi634"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi633" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="timeSeries" maxRowsBehavior="noData" name="dd326"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<DataDefinition dataSource="ds519" type="mapprovider" name="dd517"/>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd513">
+			<BusinessItems>
+				<RelationalDataItem includeAssociatedColumns="true" name="bi2551" base="bi471"/>
+				<RelationalFilterItem name="bi540">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi2551,binned},&apos;AL&apos;,&apos;AR&apos;,&apos;AZ&apos;,&apos;CT&apos;,&apos;FL&apos;,&apos;GA&apos;,&apos;IA&apos;,&apos;IL&apos;,&apos;IN&apos;,&apos;KS&apos;,&apos;KY&apos;,&apos;LA&apos;,&apos;MA&apos;,&apos;MD&apos;,&apos;ME&apos;,&apos;MI&apos;,&apos;MO&apos;,&apos;MS&apos;,&apos;NC&apos;,&apos;NE&apos;,&apos;NH&apos;,&apos;NJ&apos;,&apos;NM&apos;,&apos;NY&apos;,&apos;OH&apos;,&apos;OK&apos;,&apos;PA&apos;,&apos;RI&apos;,&apos;SC&apos;,&apos;TN&apos;,&apos;TX&apos;,&apos;VA&apos;,&apos;VT&apos;,&apos;WI&apos;,&apos;WV&apos;),ismissing(${bi2551,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2552" base="bi321"/>
+				<RelationalDataItem name="bi709" base="bi282"/>
+				<RelationalFilterItem name="bi710">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi709,binned},&apos;Category 1&apos;,&apos;Category 2&apos;,&apos;Category 3&apos;,&apos;Category 4&apos;,&apos;Category 5&apos;),ismissing(${bi709,binned}))</Expression>
+				</RelationalFilterItem>
+				<LookupDataItem property="polygonId" lookup="bi471" name="bi2553"/>
+				<LookupDataItem property="mapId" lookup="bi471" name="bi2554"/>
+				<SyntheticItems name="si2555">
+					<Item purpose="geoItem" root="bi2551" name="bi536"/>
+					<Item purpose="dataTip" root="bi2552" name="bi2556"/>
+					<Item purpose="dataTip" root="bi2551" name="bi2557"/>
+					<Item purpose="color" root="bi2552" name="bi648"/>
+					<Item purpose="mapId" root="bi2554" name="bi1127"/>
+					<Item purpose="polygonId" root="bi2553" name="bi1126"/>
+					<Item purpose="geoItemRaw" root="bi2551" name="bi2558"/>
+				</SyntheticItems>
+				<RelationalDataItem name="bi3091" base="bi463"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="procedural" name="dd514">
+				<ProceduralQuery type="geoMap" scoreCodeNumber="2559">
+					<Arguments>
+						<Argument purpose="geoType">
+							<StringValue>region</StringValue>
+						</Argument>
+						<Argument purpose="geoItem">
+							<ReferenceValue>bi2551</ReferenceValue>
+						</Argument>
+						<Argument purpose="polygonId">
+							<ReferenceValue>bi2553</ReferenceValue>
+						</Argument>
+						<Argument purpose="mapId">
+							<ReferenceValue>bi2554</ReferenceValue>
+						</Argument>
+					</Arguments>
+					<SortItems>
+						<SortItem ref="bi2552" sortDirection="ascending"/>
+					</SortItems>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="geoRegion" maxRowsBehavior="truncate" name="dd515" syntheticItems="si2555"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi540"/>
+					<BusinessItem ref="bi710"/>
+					<BusinessItem ref="bi712"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd662">
+			<BusinessItems>
+				<RelationalDataItem name="bi665" base="bi282"/>
+				<RelationalDataItem name="bi1809" base="bi321"/>
+				<RelationalDataItem name="bi2255" base="bi2254"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd663">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi665"/>
+							<BusinessItem ref="bi2255"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi1809"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi2255" sortDirection="ascending"/>
+						<SortItem ref="bi665" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd664"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters/>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd726">
+			<BusinessItems>
+				<RelationalDataItem name="bi729" base="bi463"/>
+				<RelationalDataItem name="bi730" base="bi471"/>
+				<RelationalDataItem name="bi731" base="bi321"/>
+				<RelationalDataItem name="bi733" base="bi474"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="relational" name="dd727">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi730"/>
+							<BusinessItem ref="bi729"/>
+							<BusinessItem ref="bi731"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi731" sortDirection="descending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="listTable" maxRowsBehavior="truncate" name="dd728"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi712"/>
+				</DetailFilters>
+			</AppliedFilters>
+			<RankItems>
+				<RankItem rankBy="bi733" groupBy="bi729" n="10" includeTies="false" other="false" subset="top" type="count" name="rk2972"/>
+			</RankItems>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" dataSources="ds7 ds362" name="dd916">
+			<BusinessItems>
+				<SyntheticItems name="si918">
+					<Item purpose="message" name="bi919"/>
+				</SyntheticItems>
+				<RelationalDataItem name="bi384" base="bi333" usage="categorical"/>
+				<RelationalDataItem name="bi385" base="bi8"/>
+				<RelationalDataItem name="bi386" base="bi9"/>
+				<RelationalDataItem name="bi387" base="bi10"/>
+				<RelationalDataItem name="bi388" base="bi11"/>
+				<RelationalDataItem name="bi389" base="bi12"/>
+				<RelationalDataItem name="bi390" base="bi13"/>
+				<RelationalDataItem name="bi391" base="bi14"/>
+				<RelationalDataItem name="bi392" base="bi15"/>
+				<RelationalDataItem name="bi393" base="bi16"/>
+				<RelationalDataItem name="bi394" base="bi17"/>
+				<RelationalDataItem name="bi395" base="bi18"/>
+				<RelationalDataItem name="bi396" base="bi19"/>
+				<RelationalDataItem name="bi397" base="bi20"/>
+				<RelationalDataItem name="bi398" base="bi21"/>
+				<RelationalDataItem name="bi399" base="bi22"/>
+				<RelationalDataItem name="bi400" base="bi23"/>
+				<RelationalDataItem name="bi401" base="bi24"/>
+				<RelationalDataItem name="bi402" base="bi25"/>
+				<RelationalDataItem name="bi403" base="bi26"/>
+				<RelationalDataItem name="bi404" base="bi27"/>
+				<RelationalDataItem name="bi405" base="bi28"/>
+				<RelationalDataItem name="bi406" base="bi29"/>
+				<RelationalDataItem name="bi407" base="bi32"/>
+				<RelationalDataItem name="bi408" base="bi95"/>
+				<RelationalDataItem name="bi409" base="bi140"/>
+				<RelationalDataItem name="bi410" base="bi334"/>
+				<RelationalDataItem name="bi411" base="bi335"/>
+				<RelationalDataItem name="bi779" base="bi741"/>
+				<RelationalDataItem name="bi780" base="bi742"/>
+				<RelationalDataItem name="bi951" base="bi912"/>
+				<RelationalDataItem name="bi412" base="bi368" usage="categorical"/>
+				<RelationalDataItem name="bi413" base="bi363"/>
+				<RelationalDataItem name="bi414" base="bi364"/>
+				<RelationalDataItem name="bi415" base="bi365"/>
+				<RelationalDataItem name="bi416" base="bi366"/>
+				<RelationalDataItem name="bi417" base="bi367"/>
+				<RelationalDataItem name="bi418" base="bi369"/>
+				<RelationalDataItem name="bi419" base="bi370"/>
+				<RelationalDataItem name="bi420" base="bi371"/>
+				<RelationalDataItem name="bi421" base="bi372"/>
+				<RelationalDataItem name="bi422" base="bi373"/>
+				<RelationalDataItem name="bi423" base="bi374"/>
+				<RelationalDataItem name="bi424" base="bi375"/>
+				<RelationalDataItem name="bi425" base="bi376"/>
+				<RelationalDataItem name="bi426" base="bi377"/>
+				<RelationalDataItem name="bi427" base="bi378"/>
+			</BusinessItems>
+			<DataDefinition type="procedural" dataSources="ds7 ds362" name="dd917">
+				<ProceduralQuery type="join">
+					<GeneratedResources>
+						<GeneratedTable purpose="joinedTable" lifetime="executor" name="ge920"/>
+					</GeneratedResources>
+					<Arguments>
+						<Argument purpose="joinType">
+							<StringValue>leftOuterJoin</StringValue>
+						</Argument>
+						<ArgumentGroup group="table1">
+							<Argument purpose="dataSource">
+								<ReferenceValue>ds7</ReferenceValue>
+							</Argument>
+							<ListArgument purpose="joinColumns">
+								<ReferenceValue>bi384</ReferenceValue>
+							</ListArgument>
+							<ListArgument purpose="selectColumns">
+								<ReferenceValue>bi384</ReferenceValue>
+								<ReferenceValue>bi385</ReferenceValue>
+								<ReferenceValue>bi386</ReferenceValue>
+								<ReferenceValue>bi387</ReferenceValue>
+								<ReferenceValue>bi388</ReferenceValue>
+								<ReferenceValue>bi389</ReferenceValue>
+								<ReferenceValue>bi390</ReferenceValue>
+								<ReferenceValue>bi391</ReferenceValue>
+								<ReferenceValue>bi392</ReferenceValue>
+								<ReferenceValue>bi393</ReferenceValue>
+								<ReferenceValue>bi394</ReferenceValue>
+								<ReferenceValue>bi395</ReferenceValue>
+								<ReferenceValue>bi396</ReferenceValue>
+								<ReferenceValue>bi397</ReferenceValue>
+								<ReferenceValue>bi398</ReferenceValue>
+								<ReferenceValue>bi399</ReferenceValue>
+								<ReferenceValue>bi400</ReferenceValue>
+								<ReferenceValue>bi401</ReferenceValue>
+								<ReferenceValue>bi402</ReferenceValue>
+								<ReferenceValue>bi403</ReferenceValue>
+								<ReferenceValue>bi404</ReferenceValue>
+								<ReferenceValue>bi405</ReferenceValue>
+								<ReferenceValue>bi406</ReferenceValue>
+								<ReferenceValue>bi407</ReferenceValue>
+								<ReferenceValue>bi408</ReferenceValue>
+								<ReferenceValue>bi409</ReferenceValue>
+								<ReferenceValue>bi410</ReferenceValue>
+								<ReferenceValue>bi411</ReferenceValue>
+								<ReferenceValue>bi779</ReferenceValue>
+								<ReferenceValue>bi780</ReferenceValue>
+								<ReferenceValue>bi951</ReferenceValue>
+							</ListArgument>
+						</ArgumentGroup>
+						<ArgumentGroup group="table2">
+							<Argument purpose="dataSource">
+								<ReferenceValue>ds362</ReferenceValue>
+							</Argument>
+							<ListArgument purpose="joinColumns">
+								<ReferenceValue>bi412</ReferenceValue>
+							</ListArgument>
+							<ListArgument purpose="selectColumns">
+								<ReferenceValue>bi413</ReferenceValue>
+								<ReferenceValue>bi414</ReferenceValue>
+								<ReferenceValue>bi415</ReferenceValue>
+								<ReferenceValue>bi416</ReferenceValue>
+								<ReferenceValue>bi417</ReferenceValue>
+								<ReferenceValue>bi418</ReferenceValue>
+								<ReferenceValue>bi419</ReferenceValue>
+								<ReferenceValue>bi420</ReferenceValue>
+								<ReferenceValue>bi421</ReferenceValue>
+								<ReferenceValue>bi422</ReferenceValue>
+								<ReferenceValue>bi423</ReferenceValue>
+								<ReferenceValue>bi424</ReferenceValue>
+								<ReferenceValue>bi425</ReferenceValue>
+								<ReferenceValue>bi426</ReferenceValue>
+								<ReferenceValue>bi427</ReferenceValue>
+							</ListArgument>
+						</ArgumentGroup>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="status" name="dd968" syntheticItems="si918"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd823">
+			<BusinessItems>
+				<SyntheticItems name="si827">
+					<Item purpose="nodeSize" root="bi1010" name="bi1006"/>
+					<Item purpose="nodeColor" root="bi1040" name="bi999"/>
+					<Item purpose="linkWidth" root="bi1030" name="bi1117"/>
+					<Item purpose="linkColor" root="bi1219" name="bi1220"/>
+					<Item purpose="nodeLabel" root="bi2304" name="bi2301"/>
+					<Item purpose="dataTip" root="bi1010" name="bi1011"/>
+					<Item purpose="dataTip" root="bi1032" name="bi1033"/>
+					<Item purpose="dataTip" root="bi1040" name="bi1041"/>
+					<Item purpose="dataTip" root="bi2304" name="bi2305"/>
+					<Item purpose="itemType" name="bi828"/>
+					<Item purpose="uniqueId" name="bi829"/>
+					<Item purpose="uniqueIdLabel" name="bi830"/>
+					<Item purpose="uniqueIdRaw" root="bi1104" name="bi831"/>
+					<Item purpose="persistenceId" name="bi832"/>
+					<Item purpose="from" name="bi833"/>
+					<Item purpose="to" name="bi834"/>
+					<Item purpose="x" root="bi1112" name="bi835"/>
+					<Item purpose="y" root="bi1111" name="bi836"/>
+					<Item purpose="direction" name="bi837"/>
+					<Item purpose="directionLabel" name="bi2585"/>
+					<Item purpose="itemTypeLabel" name="bi838"/>
+					<Item purpose="latitude" root="bi1111" name="bi3069"/>
+					<Item purpose="longitude" root="bi1112" name="bi3070"/>
+				</SyntheticItems>
+				<RelationalDataItem name="bi1010" base="bi432"/>
+				<RelationalDataItem name="bi1032" base="bi449"/>
+				<RelationalDataItem name="bi1040" base="bi282"/>
+				<RelationalDataItem includeAssociatedColumns="true" name="bi1104" base="bi1068"/>
+				<RelationalDataItem includeAssociatedColumns="true" name="bi1106" base="bi1069"/>
+				<LookupDataItem property="latitude" lookup="bi1068" name="bi1111"/>
+				<LookupDataItem property="longitude" lookup="bi1068" name="bi1112"/>
+				<RelationalDataItem name="bi1030" base="bi252"/>
+				<RelationalDataItem name="bi1219" base="bi451"/>
+				<RelationalDataItem name="bi2304" base="bi2303"/>
+				<SyntheticItems name="si2581">
+					<Item purpose="textSummary" name="bi2583"/>
+				</SyntheticItems>
+				<RelationalDataItem name="bi3092" base="bi456"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="procedural" name="dd824">
+				<ProceduralQuery type="networkDiagram" scoreCodeNumber="826">
+					<Arguments>
+						<Argument purpose="source">
+							<ReferenceValue>bi1104</ReferenceValue>
+						</Argument>
+						<Argument purpose="target">
+							<ReferenceValue>bi1106</ReferenceValue>
+						</Argument>
+						<Argument purpose="repulsiveForce">
+							<DoubleValue>0.01</DoubleValue>
+						</Argument>
+						<Argument purpose="farAway">
+							<DoubleValue>1.0</DoubleValue>
+						</Argument>
+						<Argument purpose="detailedLinkAttribute">
+							<BooleanValue>true</BooleanValue>
+						</Argument>
+						<Argument purpose="linkDirection">
+							<StringValue>DIRECTED</StringValue>
+						</Argument>
+						<Argument purpose="graphPartition">
+							<BooleanValue>true</BooleanValue>
+						</Argument>
+						<Argument purpose="maxNodeCount">
+							<IntValue>100</IntValue>
+						</Argument>
+						<Argument purpose="communityCount">
+							<IntValue>5</IntValue>
+						</Argument>
+						<Argument purpose="useGeographicLocation">
+							<BooleanValue>true</BooleanValue>
+						</Argument>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" name="dd825" syntheticItems="si827"/>
+					<ResultDefinition purpose="textSummary" name="dd2582" syntheticItems="si2581"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters/>
+		</ParentDataDefinition>
+		<DataDefinition dataSource="ds1110" type="mapprovider" name="dd1108"/>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd1174">
+			<BusinessItems>
+				<RelationalDataItem name="bi1181" base="bi321"/>
+				<RelationalDataItem name="bi1598" base="bi464"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd1175">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi1598"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi1181"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi1181" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" name="dd1176"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd1276">
+			<BusinessItems>
+				<RelationalDataItem name="bi1275" base="bi321"/>
+				<RelationalDataItem name="bi1600" base="bi456"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd1277">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi1600"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi1275"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi1275" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" name="dd1273"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd1433">
+			<BusinessItems>
+				<RelationalDataItem name="bi1432" base="bi321"/>
+				<RelationalDataItem name="bi1597" base="bi471"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd1434">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi1597"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi1432"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi1432" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" name="dd1430"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd248">
+			<BusinessItems>
+				<RelationalDataItem name="bi617" base="bi451"/>
+				<RelationalDataItem name="bi618" base="bi456"/>
+				<RelationalDataItem name="bi619" base="bi252"/>
+				<RelationalDataItem name="bi1788" base="bi1666"/>
+				<AggregateFilterItem name="bi620">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>and(between(${bi619,raw},172,189.88),notMissing(${bi619,raw}))</Expression>
+				</AggregateFilterItem>
+				<RelationalFilterItem name="bi1807">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi617,binned},&apos;Abby&apos;,&apos;Able&apos;,&apos;Agnes&apos;,&apos;Alberto&apos;,&apos;Alex&apos;,&apos;Alfa&apos;,&apos;Alice&apos;,&apos;Alicia&apos;,&apos;Allen&apos;,&apos;Allison&apos;,&apos;Alma&apos;,&apos;Alpha&apos;,&apos;Amelia&apos;,&apos;Amy&apos;,&apos;Ana&apos;,&apos;Andrea&apos;,&apos;Andrew&apos;,&apos;Anita&apos;,&apos;Anna&apos;,&apos;Arlene&apos;,&apos;Arthur&apos;,&apos;Audrey&apos;,&apos;Babe&apos;,&apos;Baker&apos;,&apos;Barbara&apos;,&apos;Barry&apos;,&apos;Becky&apos;,&apos;Belle&apos;,&apos;Bertha&apos;,&apos;Beryl&apos;,&apos;Bess&apos;,&apos;Beta&apos;,&apos;Beth&apos;,&apos;Betsy&apos;,&apos;Betty&apos;,&apos;Beulah&apos;,&apos;Bill&apos;,&apos;Blanche&apos;,&apos;Bob&apos;,&apos;Bonnie&apos;,&apos;Brenda&apos;,&apos;Bret&apos;,&apos;Camille&apos;,&apos;Candice&apos;,&apos;Candy&apos;,&apos;Carla&apos;,&apos;Carmen&apos;,&apos;Carol&apos;,&apos;Caroline&apos;,&apos;Carrie&apos;,&apos;Celia&apos;,&apos;Cesar&apos;,&apos;Chantal&apos;,&apos;Charley&apos;,&apos;Charlie&apos;,&apos;Chloe&apos;,&apos;Chris&apos;,&apos;Christine&apos;,&apos;Cindy&apos;,&apos;Clara&apos;,&apos;Claudette&apos;,&apos;Cleo&apos;,&apos;Colin&apos;,&apos;Connie&apos;,&apos;Cora&apos;,&apos;Cristobal&apos;,&apos;Daisy&apos;,&apos;Danielle&apos;,&apos;Danny&apos;,&apos;David&apos;,&apos;Dawn&apos;,&apos;Dean&apos;,&apos;Debbie&apos;,&apos;Debby&apos;,&apos;Debra&apos;,&apos;Delia&apos;,&apos;Delta&apos;,&apos;Dennis&apos;,&apos;Diana&apos;,&apos;Diane&apos;,&apos;Dog&apos;,&apos;Dolly&apos;,&apos;Don&apos;,&apos;Donna&apos;,&apos;Dora&apos;,&apos;Doria&apos;,&apos;Dorian&apos;,&apos;Doris&apos;,&apos;Dorothy&apos;,&apos;Dottie&apos;,&apos;Earl&apos;,&apos;Easy&apos;,&apos;Edith&apos;,&apos;Edna&apos;,&apos;Edouard&apos;,&apos;Eight&apos;,&apos;Elaine&apos;,&apos;Elena&apos;,&apos;Ella&apos;,&apos;Ellen&apos;,&apos;Eloise&apos;,&apos;Emily&apos;,&apos;Emmy&apos;,&apos;Epsilon&apos;,&apos;Erika&apos;,&apos;Erin&apos;,&apos;Ernesto&apos;,&apos;Esther&apos;,&apos;Ethel&apos;,&apos;Eve&apos;,&apos;Evelyn&apos;,&apos;Fabian&apos;,&apos;Faith&apos;,&apos;Fay&apos;,&apos;Faye&apos;,&apos;Felice&apos;,&apos;Felix&apos;,&apos;Fern&apos;,&apos;Fernand&apos;,&apos;Fifi&apos;,&apos;Fifteen&apos;,&apos;Fiona&apos;,&apos;Five&apos;,&apos;Flora&apos;,&apos;Florence&apos;,&apos;Flossie&apos;,&apos;Flossy&apos;,&apos;Floyd&apos;,&apos;Fox&apos;,&apos;Fran&apos;,&apos;Francelia&apos;,&apos;Frances&apos;,&apos;Franklin&apos;,&apos;Fred&apos;,&apos;Frederic&apos;,&apos;Frieda&apos;,&apos;Gabrielle&apos;,&apos;Gail&apos;,&apos;Gamma&apos;,&apos;Gaston&apos;,&apos;George&apos;,&apos;Georges&apos;,&apos;Gerda&apos;,&apos;Gert&apos;,&apos;Gertrude&apos;,&apos;Gilbert&apos;,&apos;Gilda&apos;,&apos;Ginger&apos;,&apos;Ginny&apos;,&apos;Gladys&apos;,&apos;Gloria&apos;,&apos;Gonzalo&apos;,&apos;Gordon&apos;,&apos;Grace&apos;,&apos;Gracie&apos;,&apos;Greta&apos;,&apos;Gustav&apos;,&apos;Hallie&apos;,&apos;Hanna&apos;,&apos;Hannah&apos;,&apos;Harvey&apos;,&apos;Hattie&apos;,&apos;Hazel&apos;,&apos;Heidi&apos;,&apos;Helena&apos;,&apos;Helene&apos;,&apos;Henri&apos;,&apos;Hermine&apos;,&apos;Hilda&apos;,&apos;Holly&apos;,&apos;Hope&apos;,&apos;Hortense&apos;,&apos;How&apos;,&apos;Hugo&apos;,&apos;Humberto&apos;,&apos;Ian&apos;,&apos;Ida&apos;,&apos;Igor&apos;,&apos;Ike&apos;,&apos;Ilsa&apos;,&apos;Inez&apos;,&apos;Inga&apos;,&apos;Ingrid&apos;,&apos;Ione&apos;,&apos;Irene&apos;,&apos;Iris&apos;,&apos;Irma&apos;,&apos;Isaac&apos;,&apos;Isabel&apos;,&apos;Isbell&apos;,&apos;Isidore&apos;,&apos;Item&apos;,&apos;Ivan&apos;,&apos;Janet&apos;,&apos;Janice&apos;,&apos;Jeanne&apos;,&apos;Jenny&apos;,&apos;Jerry&apos;,&apos;Jig&apos;,&apos;Joan&apos;,&apos;Joaquin&apos;,&apos;Jose&apos;,&apos;Josephine&apos;,&apos;Joyce&apos;,&apos;Juan&apos;,&apos;Judith&apos;,&apos;Julia&apos;,&apos;Juliet&apos;,&apos;Kara&apos;,&apos;Karen&apos;,&apos;Karl&apos;,&apos;Kate&apos;,&apos;Katia&apos;,&apos;Katie&apos;,&apos;Katrina&apos;,&apos;Keith&apos;,&apos;Kendra&apos;,&apos;King&apos;,&apos;Kirk&apos;,&apos;Klaus&apos;,&apos;Kristy&apos;,&apos;Kyle&apos;,&apos;Larry&apos;,&apos;Laura&apos;,&apos;Laurie&apos;,&apos;Lee&apos;,&apos;Lenny&apos;,&apos;Leslie&apos;,&apos;Lili&apos;,&apos;Lisa&apos;,&apos;Lois&apos;,&apos;Lorenzo&apos;,&apos;Love&apos;,&apos;Luis&apos;,&apos;Marco&apos;,&apos;Maria&apos;,&apos;Marilyn&apos;,&apos;Martha&apos;,&apos;Matthew&apos;,&apos;Melissa&apos;,&apos;Michael&apos;,&apos;Michelle&apos;,&apos;Mike&apos;,&apos;Mindy&apos;,&apos;Mitch&apos;,&apos;Nadine&apos;,&apos;Nana&apos;,&apos;Nate&apos;,&apos;Nicholas&apos;,&apos;Nicole&apos;,&apos;Nine&apos;,&apos;Nineteen&apos;,&apos;Noel&apos;,&apos;Odette&apos;,&apos;Olga&apos;,&apos;Omar&apos;,&apos;One&apos;,&apos;Opal&apos;,&apos;Ophelia&apos;,&apos;Oscar&apos;,&apos;Otto&apos;,&apos;Pablo&apos;,&apos;Paloma&apos;,&apos;Patty&apos;,&apos;Paula&apos;,&apos;Peter&apos;,&apos;Philippe&apos;,&apos;Rafael&apos;,&apos;Richard&apos;,&apos;Rina&apos;,&apos;Rita&apos;,&apos;Roxanne&apos;,&apos;Sandy&apos;,&apos;Sean&apos;,&apos;Sebastien&apos;,&apos;Shary&apos;,&apos;Sixteen&apos;,&apos;Stan&apos;,&apos;Tammy&apos;,&apos;Tanya&apos;,&apos;Ten&apos;,&apos;Tomas&apos;,&apos;Tony&apos;,&apos;Twenty-Two&apos;,&apos;Two&apos;,&apos;Vince&apos;,&apos;Wilma&apos;,&apos;Zeta&apos;),ismissing(${bi617,binned}))</Expression>
+				</RelationalFilterItem>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="relational" name="dd249">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi617"/>
+							<BusinessItem ref="bi618"/>
+							<BusinessItem ref="bi619"/>
+							<BusinessItem ref="bi1788"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi619" sortDirection="descending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="listTable" maxRowsBehavior="truncate" name="dd250"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi1807"/>
+				</DetailFilters>
+				<AggregateFilters>
+					<BusinessItem ref="bi620"/>
+				</AggregateFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd2061">
+			<BusinessItems>
+				<RelationalDataItem name="bi2065" base="bi456"/>
+				<RelationalDataItem name="bi2068" base="bi321"/>
+				<RelationalDataItem name="bi2069" base="bi2056"/>
+				<RelationalFilterItem name="bi2070">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>notMissing(${bi2069,binned})</Expression>
+				</RelationalFilterItem>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd2062">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2065"/>
+							<BusinessItem ref="bi2069"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi2068"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi2065" sortDirection="ascending"/>
+						<SortItem ref="bi2069" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd2063"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2070"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd693">
+			<BusinessItems>
+				<LookupDataItem property="latitude" lookup="bi463" name="bi2563"/>
+				<LookupDataItem property="longitude" lookup="bi463" name="bi2564"/>
+				<RelationalDataItem includeAssociatedColumns="true" name="bi2560" base="bi463"/>
+				<RelationalDataItem name="bi2562" base="bi252"/>
+				<RelationalDataItem name="bi2561" base="bi321"/>
+				<SyntheticItems name="si2565">
+					<Item purpose="geoItem" root="bi2560" name="bi700"/>
+					<Item purpose="size" root="bi2562" name="bi1168"/>
+					<Item purpose="dataTip" root="bi2560" name="bi2566"/>
+					<Item purpose="dataTip" root="bi2561" name="bi2567"/>
+					<Item purpose="dataTip" root="bi2562" name="bi2568"/>
+					<Item purpose="color" root="bi2561" name="bi707"/>
+					<Item purpose="longitude" root="bi2564" name="bi702"/>
+					<Item purpose="latitude" root="bi2563" name="bi701"/>
+					<Item purpose="geoItemRaw" root="bi2560" name="bi2569"/>
+				</SyntheticItems>
+				<RelationalDataItem name="bi3093" base="bi471"/>
+			</BusinessItems>
+			<DataDefinition type="procedural" name="dd1247">
+				<ProceduralQuery type="geoMap" scoreCodeNumber="2570">
+					<Arguments>
+						<Argument purpose="geoType">
+							<StringValue>coordinate</StringValue>
+						</Argument>
+						<Argument purpose="geoItem">
+							<ReferenceValue>bi2560</ReferenceValue>
+						</Argument>
+						<Argument purpose="longitude">
+							<ReferenceValue>bi2564</ReferenceValue>
+						</Argument>
+						<Argument purpose="latitude">
+							<ReferenceValue>bi2563</ReferenceValue>
+						</Argument>
+					</Arguments>
+					<SortItems>
+						<SortItem ref="bi2561" sortDirection="ascending"/>
+					</SortItems>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="geoScatter" maxRowsBehavior="truncate" name="dd1248" syntheticItems="si2565"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi712"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<DataDefinition dataSource="ds699" type="mapprovider" name="dd697"/>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd2097">
+			<BusinessItems>
+				<RelationalDataItem name="bi2572" base="bi252"/>
+				<RelationalDataItem name="bi2112" base="bi160"/>
+				<RelationalFilterItem name="bi2113">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2112,binned},&apos;Landfall (center of system crossing a coastline)&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2574" base="bi471"/>
+				<RelationalFilterItem name="bi2116">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi2574,binned},&apos;AK&apos;,&apos;AL&apos;,&apos;AR&apos;,&apos;AZ&apos;,&apos;CT&apos;,&apos;FL&apos;,&apos;GA&apos;,&apos;IA&apos;,&apos;IL&apos;,&apos;IN&apos;,&apos;KS&apos;,&apos;KY&apos;,&apos;LA&apos;,&apos;MI&apos;,&apos;MO&apos;,&apos;MS&apos;,&apos;NC&apos;,&apos;NE&apos;,&apos;NH&apos;,&apos;NM&apos;,&apos;OH&apos;,&apos;OK&apos;,&apos;PA&apos;,&apos;RI&apos;,&apos;SC&apos;,&apos;TN&apos;,&apos;TX&apos;,&apos;VA&apos;,&apos;VT&apos;,&apos;WI&apos;,&apos;WV&apos;),ismissing(${bi2574,binned}))</Expression>
+				</RelationalFilterItem>
+				<SyntheticItems name="si2575">
+					<Item purpose="geoItem" root="bi2658" name="bi2105"/>
+					<Item purpose="dataTip" root="bi2572" name="bi2577"/>
+					<Item purpose="dataTip" root="bi2574" name="bi2578"/>
+					<Item purpose="dataTip" root="bi2658" name="bi2661"/>
+					<Item purpose="color" root="bi2572" name="bi2111"/>
+					<Item purpose="mapId" root="bi2660" name="bi2608"/>
+					<Item purpose="polygonId" root="bi2659" name="bi2109"/>
+					<Item purpose="geoItemRaw" root="bi2658" name="bi2579"/>
+				</SyntheticItems>
+				<RelationalDataItem includeAssociatedColumns="true" name="bi2658" base="bi464"/>
+				<LookupDataItem property="polygonId" lookup="bi464" name="bi2659"/>
+				<LookupDataItem property="mapId" lookup="bi464" name="bi2660"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="procedural" name="dd2098">
+				<ProceduralQuery type="geoMap" scoreCodeNumber="2580">
+					<Arguments>
+						<Argument purpose="geoType">
+							<StringValue>region</StringValue>
+						</Argument>
+						<Argument purpose="geoItem">
+							<ReferenceValue>bi2658</ReferenceValue>
+						</Argument>
+						<Argument purpose="polygonId">
+							<ReferenceValue>bi2659</ReferenceValue>
+						</Argument>
+						<Argument purpose="mapId">
+							<ReferenceValue>bi2660</ReferenceValue>
+						</Argument>
+					</Arguments>
+					<SortItems>
+						<SortItem ref="bi2572" sortDirection="ascending"/>
+					</SortItems>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="geoRegion" maxRowsBehavior="truncate" name="dd2099" syntheticItems="si2575"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2113"/>
+					<BusinessItem ref="bi2116"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<DataDefinition dataSource="ds2103" type="mapprovider" name="dd2101"/>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd2203">
+			<BusinessItems>
+				<RelationalDataItem name="bi2209" base="bi282"/>
+				<RelationalDataItem name="bi2210" base="bi450"/>
+				<RelationalFilterItem name="bi2211">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>and(between(${bi2210,raw},882,1024),notMissing(${bi2210,raw}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2239" base="bi451"/>
+				<RelationalDataItem name="bi2244" base="bi432"/>
+				<RelationalDataItem name="bi3094" base="bi456"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="relational" name="dd2204">
+				<RelationalQuery detail="true">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2210"/>
+							<BusinessItem ref="bi2244"/>
+							<BusinessItem ref="bi2209"/>
+							<BusinessItem ref="bi2239"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi2209" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="scatter" maxRowsBehavior="noData" name="dd2205"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2211"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds429" name="dd2456">
+			<BusinessItems>
+				<RelationalDataItem name="bi2022" base="bi252"/>
+				<RelationalDataItem name="bi2031" base="bi451"/>
+				<RelationalFilterItem label="Advanced Filter 1" name="bi2416">
+					<EditorProperties>
+						<Property key="complexity">ADVANCED</Property>
+					</EditorProperties>
+					<Expression>outsideIncludingBounds(${bi2415,binned},1441221600,1441999260)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2415" base="bi2040"/>
+				<RelationalDataItem name="bi2488" base="bi2303"/>
+				<RelationalDataItem name="bi3095" base="bi456"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds429" type="multidimensional" name="dd2457">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2031"/>
+							<BusinessItem ref="bi2488"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi2022"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi2488" sortDirection="ascending"/>
+						<SortItem ref="bi2031" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd2458"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2416"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+	</DataDefinitions>
+	<DataSources>
+		<DataSource label="HURRICANS_1851_2017" type="relational" name="ds7">
+			<CasResource server="cas-shared-default" library="DataVizGallery" table="HURRICANS_1851_2017" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi8" xref="RADII_NE_34"/>
+				<DataItem name="bi9" xref="RADII_NW_34"/>
+				<DataItem name="bi10" xref="RADII_SE_34"/>
+				<DataItem name="bi11" xref="RADII_SW_34"/>
+				<DataItem name="bi12" xref="RADII_NE_50"/>
+				<DataItem name="bi13" xref="RADII_NW_50"/>
+				<DataItem name="bi14" xref="RADII_SE_50"/>
+				<DataItem name="bi15" xref="RADII_SW_50"/>
+				<DataItem name="bi16" xref="RADII_NE_64"/>
+				<DataItem name="bi17" xref="RADII_NW_64"/>
+				<DataItem name="bi18" xref="RADII_SE_64"/>
+				<DataItem name="bi19" xref="RADII_SW_64"/>
+				<DataItem name="bi20" xref="ATCF" aggregation="max"/>
+				<DataItem name="bi21" xref="BASIN"/>
+				<DataItem name="bi22" xref="DATE"/>
+				<DataItem name="bi23" xref="LATITUDE"/>
+				<DataItem name="bi24" xref="LONGITUDE"/>
+				<DataItem name="bi25" label="Maximum wind (knots)" xref="WIND" aggregation="max"/>
+				<DataItem name="bi26" xref="PRESSURE"/>
+				<DataItem name="bi27" xref="NAME"/>
+				<DataItem name="bi28" label="Record Identifier ID" xref="ID"/>
+				<DataItem name="bi29" label="Status of system ID" xref="STATUS"/>
+				<PredefinedDataItem calculation="totalCount" name="bi30" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi31" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<DataItem name="bi32" label="Month" xref="DATE" format="DTMONYY7"/>
+				<DataItem name="bi49" label="Location" xref="DATE" usage="categorical">
+					<GeoInfo geoType="column" coordinateSpace="WGS84">
+						<Lookup property="latitude" ref="bi23"/>
+						<Lookup property="longitude" ref="bi24"/>
+					</GeoInfo>
+				</DataItem>
+				<DataItem name="bi95" label="Time" xref="DATE" format="TIMEAMPM5"/>
+				<DataItem name="bi140" label="Year" xref="DATE" format="DTYEAR10"/>
+				<DataItem name="bi333" xref="CITY_ID"/>
+				<DataItem name="bi334" xref="DISTANCE"/>
+				<DataItem name="bi335" xref="LOCATION_ID"/>
+				<DataItem name="bi741" xref="LATITUDE_TARGET"/>
+				<DataItem name="bi742" xref="LONGITUDE_TARGET"/>
+				<DataItem name="bi912" xref="LOCATION_ID_TARGET"/>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource label="HURRICANS_CITIES" type="relational" hidden="true" name="ds362">
+			<CasResource server="cas-shared-default" library="DataVizGallery" table="HURRICANS_CITIES" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi363" xref="ALT_FT"/>
+				<DataItem name="bi364" xref="ALT_M"/>
+				<DataItem name="bi365" xref="CAPITAL"/>
+				<DataItem name="bi366" xref="FEATURE_ID"/>
+				<DataItem name="bi367" xref="CITY"/>
+				<DataItem name="bi368" xref="CITY_ID"/>
+				<DataItem name="bi369" xref="COUNTY_NAME"/>
+				<DataItem name="bi370" xref="POP_TYPE"/>
+				<DataItem name="bi371" xref="ID"/>
+				<DataItem name="bi372" xref="COUNTY"/>
+				<DataItem name="bi373" xref="Y"/>
+				<DataItem name="bi374" xref="X"/>
+				<DataItem name="bi375" xref="STATE"/>
+				<DataItem name="bi376" xref="STATECODE"/>
+				<DataItem name="bi377" xref="LAT"/>
+				<DataItem name="bi378" xref="LONG"/>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource label="EsriMapProvider" type="mapprovider" name="ds519">
+			<EsriMapProvider url="https://services.arcgisonline.com/ArcGIS/rest/services" service="Reference/World_Boundaries_and_Places_Alternate"/>
+		</DataSource>
+		<DataSource label="Hurricanes City Join" type="relational" name="ds429">
+			<GeneratedResource type="standalone" resource="ge920" generator="dd917" lifetime="executor" sources="ds7 ds362" externalReferenceName="cas-shared-defaultDevDataHURRICANS_1851_2017cas-shared-defaultDevDataHURRICANS_CITIESCITY_IDRADII_NE_34RADII_NW_34RADII_SE_34RADII_SW_34RADII_NE_50RADII_NW_50RADII_SE_50RADII_SW_50RADII_NE_64RADII_NW_64RADII_SE_64RADII_SW_64ATCFBASINDATELATITUDELONGITUDEWINDPRESSURENAMEIDSTATUSDATEDATEDATEDISTANCELOCATION_IDLATITUDE_TARGETLONGITUDE_TARGETLOCATION_ID_TARGETCITY_IDALT_FTALT_MCAPITALFEATURE_IDCITYCOUNTY_NAMEPOP_TYPEIDCOUNTYYXSTATESTATECODELATLONG"/>
+			<BusinessItemFolder>
+				<GeneratedDataItem root="bi384" name="bi431" label="CITY_ID" xref="CITY_ID" usage="quantitative" format="BEST12." aggregation="sum" hidden="true"/>
+				<GeneratedDataItem root="bi385" name="bi432" label="34 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" xref="RADII_NE_34" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi386" name="bi433" label="34 kt wind radii maximum extent in northwestern quadrant (in nautical miles)" xref="RADII_NW_34" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi387" name="bi434" label="34 kt wind radii maximum extent in southeastern quadrant (in nautical miles)" xref="RADII_SE_34" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi388" name="bi435" label="34 kt wind radii maximum extent in southwestern quadrant (in nautical miles)" xref="RADII_SW_34" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi389" name="bi436" label="50 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" xref="RADII_NE_50" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi390" name="bi437" label="50 kt wind radii maximum extent in northwestern quadrant (in nautical miles)" xref="RADII_NW_50" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi391" name="bi438" label="50 kt wind radii maximum extent in southeastern quadrant (in nautical miles)" xref="RADII_SE_50" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi392" name="bi439" label="50 kt wind radii maximum extent in southwestern quadrant (in nautical miles)" xref="RADII_SW_50" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi393" name="bi440" label="64 kt wind radii maximum extent in northeastern quadrant (in nautical miles)" xref="RADII_NE_64" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi394" name="bi441" label="64 kt wind radii maximum extent in northwestern quadrant (in nautical miles)" xref="RADII_NW_64" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi395" name="bi442" label="64 kt wind radii maximum extent in southeastern quadrant (in nautical miles)" xref="RADII_SE_64" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi396" name="bi443" label="64 kt wind radii maximum extent in southwestern quadrant (in nautical miles)" xref="RADII_SW_64" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi397" name="bi444" label="ATCF cyclone number" xref="ATCF" usage="quantitative" format="F2." aggregation="sum"/>
+				<GeneratedDataItem root="bi398" name="bi445" label="Basin / Atlantic" xref="BASIN" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi399" name="bi446" label="Date/Time" xref="DATE" usage="categorical" format="DATETIME0"/>
+				<GeneratedDataItem root="bi400" name="bi447" label="Latitude" xref="LATITUDE" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi401" name="bi448" label="Longitude" xref="LONGITUDE" usage="quantitative" format="F5." aggregation="sum"/>
+				<GeneratedDataItem root="bi402" name="bi449" label="Maximum wind (knots)" xref="WIND" usage="quantitative" format="F3." aggregation="sum"/>
+				<GeneratedDataItem root="bi403" name="bi450" label="Minimum Pressure (in millibars)" xref="PRESSURE" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi404" name="bi451" label="Name" xref="NAME" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi405" name="bi452" label="Record Identifier ID" xref="ID" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi406" name="bi453" label="Status of system ID" xref="STATUS" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi407" name="bi454" label="Month/Year" xref="DATE2" usage="categorical" format="DTMONYY7"/>
+				<GeneratedDataItem root="bi408" name="bi455" label="Time" xref="DATE3" usage="categorical" format="TIMEAMPM5"/>
+				<GeneratedDataItem root="bi409" name="bi456" label="Year" xref="DATE4" usage="categorical" format="DTYEAR10"/>
+				<GeneratedDataItem root="bi410" name="bi457" label="Distance to City (mi)" xref="DISTANCE" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi411" name="bi458" label="Location ID" xref="LOCATION_ID" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi413" name="bi459" label="Altitude in feet" xref="ALT_FT" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi414" name="bi460" label="Altitude in meters" xref="ALT_M" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi415" name="bi461" label="Capital city" xref="CAPITAL" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi416" name="bi462" label="Census Gov ID" xref="FEATURE_ID" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi417" name="bi463" label="City" xref="CITY" usage="categorical" format="$.">
+					<GeoInfo geoType="column" coordinateSpace="WGS84">
+						<Lookup property="latitude" ref="bi472"/>
+						<Lookup property="longitude" ref="bi473"/>
+					</GeoInfo>
+				</GeneratedDataItem>
+				<GeneratedDataItem root="bi418" name="bi464" label="County" xref="COUNTY_NAME" usage="categorical" format="$.">
+					<GeoInfo geoType="column" coordinateSpace="WGS84" regionMapProvider="counties">
+						<Lookup property="latitude" ref="bi447"/>
+						<Lookup property="longitude" ref="bi448"/>
+						<Lookup property="polygonId" ref="bi495"/>
+					</GeoInfo>
+				</GeneratedDataItem>
+				<GeneratedDataItem root="bi419" name="bi465" label="Population (2010)" xref="POP_TYPE" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi420" name="bi466" label="ID value from MAP dataset" xref="ID2" usage="categorical" format="$."/>
+				<GeneratedDataItem root="bi421" name="bi467" label="Numeric County code" xref="COUNTY" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi422" name="bi468" label="Projected Latitude: Albers" xref="Y" usage="quantitative" format="BEST12." aggregation="sum" hidden="true"/>
+				<GeneratedDataItem root="bi423" name="bi469" label="Projected Longitude: Albers" xref="X" usage="quantitative" format="BEST12." aggregation="sum" hidden="true"/>
+				<GeneratedDataItem root="bi424" name="bi470" label="State FIPS code" xref="STATE" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<GeneratedDataItem root="bi425" name="bi471" label="State" xref="STATECODE" usage="categorical" format="$.">
+					<GeoInfo geoType="external" coordinateSpace="WGS84">
+						<Lookup property="longitude" externalSource="us.state.postal.abbrev"/>
+						<Lookup property="latitude" externalSource="us.state.postal.abbrev"/>
+						<Lookup property="polygonId" externalSource="us.state.postal.abbrev"/>
+						<Lookup property="mapId" externalSource="us.state.postal.abbrev"/>
+					</GeoInfo>
+				</GeneratedDataItem>
+				<GeneratedDataItem root="bi426" name="bi472" label="Latitude City" xref="LAT" usage="quantitative" format="BEST12." aggregation="average"/>
+				<GeneratedDataItem root="bi427" name="bi473" label="Longitude City" xref="LONG" usage="quantitative" format="BEST12." aggregation="average"/>
+				<PredefinedDataItem calculation="totalCount" name="bi474" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi475" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<CalculatedItem dataType="string" name="bi495" label="County FIPS" usage="categorical" format="$." aggregation="sum">
+					<Expression>concatenate(applySASFormat(${bi470,raw},$SASFormat{Z2.0}),applySASFormat(${bi467,raw},$SASFormat{Z3.0}))</Expression>
+				</CalculatedItem>
+				<GroupedItem grouping="gr162" dataType="string" label="Record Identifier" name="bi160">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi452" variable="var161"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<GroupedItem grouping="gr165" dataType="string" label="Status of system" name="bi163">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi453" variable="var164"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<CalculatedItem dataType="double" name="bi252" label="Wind (max/mph)" usage="quantitative" format="COMMA12.2" aggregation="max">
+					<Expression>times(${bi449,raw},1.15078)</Expression>
+				</CalculatedItem>
+				<GroupedItem customSort="cs336" grouping="gr284" dataType="string" label="Storm Category" sortOn="custom" name="bi282">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi252" variable="var283"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<CalculatedItem dataType="string" name="bi318" label="Storm ID" usage="categorical" format="$." aggregation="sum">
+					<Expression>concatenate(applySASFormat(year(datepart(${bi446,binned})),$SASFormat{Z4.0}),applySASFormat(${bi444,raw},$SASFormat{Z3.0}))</Expression>
+				</CalculatedItem>
+				<AggregateCalculatedItem dataType="double" name="bi321" label="Storm Count" format="COMMA12.">
+					<Expression>aggregate(countDistinct,group,${bi318,binned})</Expression>
+				</AggregateCalculatedItem>
+				<RelationalFilterItem label="100 miles or less" name="bi712">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">FALSE</Property>
+					</EditorProperties>
+					<Expression>or(between(${bi457,raw},0,100),ismissing(${bi457,raw}))</Expression>
+				</RelationalFilterItem>
+				<GeneratedDataItem root="bi779" name="bi799" label="Latitude (Target)" xref="LATITUDE_TARGET" usage="quantitative" format="F4." aggregation="sum"/>
+				<GeneratedDataItem root="bi780" name="bi800" label="Longitude (Target)" xref="LONGITUDE_TARGET" usage="quantitative" format="F5." aggregation="sum"/>
+				<GeneratedDataItem root="bi951" name="bi970" label="Location ID (Target)" xref="LOCATION_ID_TARGET" usage="quantitative" format="BEST12." aggregation="sum"/>
+				<CalculatedItem dataType="string" name="bi1068" label="Location (Source)" usage="categorical" format="$." aggregation="sum">
+					<GeoInfo geoType="column" coordinateSpace="WGS84">
+						<Lookup property="latitude" ref="bi447"/>
+						<Lookup property="longitude" ref="bi448"/>
+					</GeoInfo>
+					<Expression>applySASFormat(${bi458,raw},$SASFormat{Z5.0})</Expression>
+				</CalculatedItem>
+				<CalculatedItem dataType="string" name="bi1069" label="Location (Target)" usage="categorical" format="$." aggregation="sum">
+					<GeoInfo geoType="column" coordinateSpace="WGS84">
+						<Lookup property="latitude" ref="bi799"/>
+						<Lookup property="longitude" ref="bi800"/>
+					</GeoInfo>
+					<Expression>applySASFormat(${bi970,raw},$SASFormat{Z5.0})</Expression>
+				</CalculatedItem>
+				<AggregateCalculatedItem dataType="double" name="bi1666" label="Duration (days)" format="F8.">
+					<Expression>minus(aggregate(max,group,typecast(DOUBLE,datepart(${bi446,binned}))),aggregate(min,group,typecast(DOUBLE,datepart(${bi446,binned}))))</Expression>
+				</AggregateCalculatedItem>
+				<GeneratedDataItem root="bi399" name="bi2040" label="Date" xref="DATE" usage="categorical" format="DATETIME10"/>
+				<GroupedItem grouping="gr2058" dataType="string" label="Storm Group" name="bi2056">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi252" variable="var2057"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<CalculatedItem dataType="double" name="bi2156" label="Storm Rank" usage="quantitative" format="F12." aggregation="sum">
+					<Expression>cond(lt(${bi252,raw},74),0,cond(between(${bi252,raw},74,95),1,cond(between(${bi252,raw},95,110),2,cond(between(${bi252,raw},110,129),3,cond(between(${bi252,raw},129,156),4,5)))))</Expression>
+				</CalculatedItem>
+				<CalculatedItem dataType="date" name="bi2254" label="Month" usage="categorical" format="MONTH3" aggregation="sum">
+					<Expression>datepart(${bi2040,binned})</Expression>
+				</CalculatedItem>
+				<GeneratedDataItem root="bi399" name="bi2303" label="Date (1)" xref="DATE" usage="categorical" format="DTDATE11"/>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource label="EsriMapProvider" type="mapprovider" name="ds1110">
+			<EsriMapProvider url="https://services.arcgisonline.com/ArcGIS/rest/services" service="Reference/World_Reference_Overlay"/>
+		</DataSource>
+		<DataSource label="EsriMapProvider" type="mapprovider" name="ds699">
+			<EsriMapProvider url="https://services.arcgisonline.com/ArcGIS/rest/services" service="Reference/World_Reference_Overlay"/>
+		</DataSource>
+		<DataSource label="EsriMapProvider" type="mapprovider" name="ds2103">
+			<EsriMapProvider url="https://services.arcgisonline.com/ArcGIS/rest/services" service="Reference/World_Reference_Overlay"/>
+		</DataSource>
+	</DataSources>
+	<VisualElements>
+		<VisualContainer containerType="layout" name="ve142" label="Layout Container 1" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="visualType">LAYOUT_CONTAINER</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve230" label="Precision Container 1" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Text name="ve232" label="HeaderText" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<P><Span class="span1"><Span class="span2"><Span class="span3">ATLANTIC  HURRICANES</Span></Span></Span></P>
+			<P><Span class="span4"><Span class="span5"><Span class="span6">STATES  AT  RISK</Span></Span></Span></P>
+			<P><Span class="span7"><Span class="span8"><Span class="span9">1851-2017</Span></Span></Span></P>
+		</Text>
+		<Graph graphType="timeSeries" supplementalVisuals="ve329" resultDefinitions="dd326" name="ve144" data="dd324" label="StormCountByYear" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="timeSeriesBinOption">formatBin</Property>
+				<Property key="timeSeriesFixedBinCardinality">300</Property>
+				<Property key="addedInteractionQueryDataItems">bi3089,bi3090</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span6">STORM COUNTER</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" overplottingPolicy="REDUCEMARKERSIZE" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="TIME" description="TIME_VAR" required="true" assignedType="any" type="time">
+                <DefaultValues>
+                    <Value>dd326.bi630</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="RESPONSE_VAR" required="true" assignedType="any" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd326.bi634</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd326.bi633</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd326.bi630</Value>
+                    <Value>dd326.bi633</Value>
+                    <Value>dd326.bi634</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_28" data="dd326"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_28" includeMissingClass="true">
+        <LayoutPrototypeOverlay2D wallDisplay="NONE">
+            <TimeSeriesPlot name="TimeSeriesPlot" tipListPolicy="replace" _stmt="timeseriesplot" primary="true" break="true" vertexLabel="false" fadeType="auto" display="MARKERS FILL" groupDisplay="overlay" tip="TIP" group="GROUP" time="TIME" responseVars="RESPONSE">
+                <CompactLabelFormatOpts scaleType="value" precisionType="number"/>
+                <LineAttrs thickness="1px"/>
+                <MarkerAttrs size="5px"/>
+            </TimeSeriesPlot>
+            <XAxisOpts name="categoryAxis" display="TICKVALUES" gridDisplay="off">
+                <DiscreteOpts tickValueAppearance="auto"/>
+                <TimeOpts splitTickValue="false" tickValueFormat="DATA"/>
+                <TickValueAttrs color="16316922"/>
+            </XAxisOpts>
+            <YAxisOpts display="TICKVALUES" gridDisplay="off" reverse="false">
+                <DiscreteOpts tickValueFitPolicy="thin"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TimeOpts/>
+                <TickValueAttrs color="16316922"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="right" vAlign="center" legendTitlePosition="top" position="right" allowCollapsed="true" visible="off">
+        <AutoLegend sortOrder="auto">
+            <GraphNames>
+                <Value>TimeSeriesPlot</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Graph graphType="geo" graphSubType="geoRegion" supplementalVisuals="ve524" mapData="dd517" resultDefinitions="dd515" name="ve512" data="dd513" label="Carte géographique avec régions - State 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi2558">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="derivedVisualType">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi3091</Property>
+			</EditorProperties>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph opaque="false" includeMissingDiscrete="true" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DataNameMap>
+            <Entry model="LayoutOverlayMap_3" data="dd515"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutOverlayMap name="LayoutOverlayMap_3" cycleAttrs="true" cycleColorResponses="true">
+        <MapLayer name="MapLayer_3" dataTransparency="0.00999999977"/>
+        <MapRegionLayer name="MapRegionLayer_2" dataTransparency="0.100000001" auxiliary="Role1 Role1" tip="Role2 Role3" identification="dd515#bi1126" colorResponse="dd515#bi648" dataSetName="dd515#bi1127">
+            <Roles>
+                <Role name="Role1" type="variable">dd515#bi536</Role>
+                <Role name="Role2" type="variable">dd515#bi2556</Role>
+                <Role name="Role3" type="variable">dd515#bi2557</Role>
+            </Roles>
+        </MapRegionLayer>
+    </LayoutOverlayMap>
+    <LayoutGlobalLegend hAlign="left" vAlign="center" legendTitlePosition="top" position="left" allowCollapsed="true">
+        <ContinuousLegend border="false" opaque="false" vAlign="bottom" valueStyle="inflections" displayMissing="automatic" extractScale="true" type="fillcolor" title_type="KEYWORD" title="AUTO">
+            <PadAttrs top="2px" bottom="2px" left="2px" right="2px"/>
+            <GraphNames>
+                <Value>MapRegionLayer_2</Value>
+            </GraphNames>
+        </ContinuousLegend>
+        <AutoLegend opaque="false" sortOrder="ascending">
+            <GraphNames>
+                <Value>MapRegionLayer_2</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyframesPerSecond="1" playDirectionForward="true" repeatEnabled="false"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd326" name="ve329" data="dd324" applyDynamicBrushes="yes" sourceInteractionVariables="bi630 bi633 bi3090">
+			<Columns>
+				<Column variable="bi630"/>
+				<Column variable="bi634"/>
+				<Column variable="bi633"/>
+			</Columns>
+		</Table>
+		<Graph graphType="bar" supplementalVisuals="ve669" resultDefinitions="dd664" name="ve661" data="dd662" label="Bar - Month 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi665 bi2255">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span1">TOTAL HURRICANE STRIKES OVER THE YEARS</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" overplottingPolicy="REDUCEMARKERSIZE" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd664.bi2255</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd664.bi1809</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd664.bi665</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="time" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd664.bi665</Value>
+                    <Value>dd664.bi1809</Value>
+                    <Value>dd664.bi2255</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_285" data="dd664"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_285" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D wallDisplay="NONE">
+            <BarChartParm name="BarChart" tipListPolicy="replace" _stmt="barchart" groupDisplay="cluster" groupOrder="data" orient="vertical" stat="none" segmentLabel="true" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP" categoryOrderRole="response">
+                <CompactLabelFormatOpts scaleType="value" precisionType="number"/>
+                <SegmentLabelAttrs size="10pt"/>
+            </BarChartParm>
+            <XAxisOpts name="AxisOptions_450" display="LINE TICKS TICKVALUES" gridDisplay="off" reverse="false">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="auto"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TickValueAttrs color="15330543"/>
+            </XAxisOpts>
+            <YAxisOpts name="categoryAxis" display="LINE TICKS TICKVALUES" gridDisplay="off">
+                <DiscreteOpts tickValueFitPolicy="thin" sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LineAttrs color="3491227"/>
+                <TickValueAttrs color="14935270"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="left" vAlign="center" legendTitlePosition="top" position="left" allowCollapsed="true" visible="off">
+        <AutoLegend sortOrder="auto">
+            <GraphNames>
+                <Value>BarChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60dpx" minPlotSize="35dpx" visible="off" axis="AxisOptions_450"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd728" name="ve725" data="dd726" label="StormCountByCityTable" applyDynamicBrushes="yes" sourceInteractionVariables="bi729 bi730">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span3">HIGH RISK CITIES</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+			<Columns>
+				<Column variable="bi730" isVisible="true"/>
+				<Column variable="bi729" isVisible="true"/>
+				<Column variable="bi731" isVisible="true" compactFormat="false">
+					<Cell>                                                                                                                                    
+						<CellVisuals nestedElementPosition="left">
+							<SparkValue type="bar" response="bi731" name="cv737"/>
+						</CellVisuals>
+					</Cell>
+				</Column>
+			</Columns>
+		</Table>
+		<Graph graphType="network" graphSubType="networkDirected" supplementalVisuals="ve840 ve2584" mapData="dd1108" resultDefinitions="dd825" name="ve822" data="dd823" label="Réseau géographique - Location (Source) 1" applyDynamicBrushes="no" sourceInteractionVariables="bi831">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="derivedVisualType">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi3092</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span16">STORM TRACKER (6hrs interval)</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph opaque="false" includeMissingDiscrete="true" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DataNameMap>
+            <Entry model="LayoutOverlayMap_4" data="dd825"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutOverlayMap name="LayoutOverlayMap_4">
+        <MapLayer name="MapLayer_6" dataTransparency="0.00999999977"/>
+        <NetworkPlot name="NetworkPlot" display="NODEOUTLINE NODEFILL" linkType="arc" nodeScaleFactor="0.5" tip="none" fromId="dd825#bi833" linkColorGroup="dd825#bi1220" linkDirection="dd825#bi837" linkId="dd825#bi829" linkWidthResponse="dd825#bi1117" nodeGroup="dd825#bi999" nodeId="dd825#bi829" nodeLabel="dd825#bi2301" nodeLabelPriority="dd825#bi1006" nodeSizeResponse="dd825#bi1006" nodeX="dd825#bi835" nodeY="dd825#bi836" toId="dd825#bi834" type="dd825#bi828" x="dd825#bi835" y="dd825#bi836">
+            <ArcOpts curvatureFactor="1.850000023" type="clockwise"/>
+            <LinkTip>
+                <Value>dd825#bi830</Value>
+                <Value>dd825#bi833</Value>
+                <Value>dd825#bi834</Value>
+                <Value>dd825#bi1117</Value>
+                <Value>dd825#bi1220</Value>
+            </LinkTip>
+            <NodeTip>
+                <Value>dd825#bi1011</Value>
+                <Value>dd825#bi1033</Value>
+                <Value>dd825#bi1041</Value>
+                <Value>dd825#bi2305</Value>
+                <Value>dd825#bi2301</Value>
+            </NodeTip>
+            <NodeLabelAttrs size="10pt" weight="bold" color="1842204"/>
+        </NetworkPlot>
+    </LayoutOverlayMap>
+    <LayoutGlobalLegend border="false" hAlign="left" vAlign="center" legendTitlePosition="top" position="left" allowCollapsed="true">
+        <SizeLegend border="false" opaque="false" hAlign="left" vAlign="bottom" orient="horizontal" extractScale="true" type="shape" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>NetworkPlot</Value>
+            </GraphNames>
+        </SizeLegend>
+        <DiscreteLegend border="false" opaque="false" hAlign="left" vAlign="bottom" sortOrder="auto" type="fill_color" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>NetworkPlot</Value>
+            </GraphNames>
+        </DiscreteLegend>
+        <ContinuousLegend border="false" opaque="false" vAlign="bottom" valueStyle="inflections" displayMissing="automatic" extractScale="true" type="fillcolor" title_type="KEYWORD" title="AUTO">
+            <PadAttrs top="2px" bottom="2px" left="2px" right="2px"/>
+            <GraphNames>
+                <Value>NetworkPlot</Value>
+            </GraphNames>
+        </ContinuousLegend>
+        <SizeLegend border="false" opaque="false" hAlign="left" vAlign="bottom" orient="horizontal" extractScale="true" type="line" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>NetworkPlot</Value>
+            </GraphNames>
+        </SizeLegend>
+        <DiscreteLegend border="false" opaque="false" hAlign="left" vAlign="bottom" sortOrder="auto" type="line_color" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>NetworkPlot</Value>
+            </GraphNames>
+        </DiscreteLegend>
+        <ContinuousLegend border="false" opaque="false" vAlign="bottom" valueStyle="inflections" displayMissing="automatic" extractScale="true" type="linecolor" title_type="KEYWORD" title="AUTO">
+            <PadAttrs top="2px" bottom="2px" left="2px" right="2px"/>
+            <GraphNames>
+                <Value>NetworkPlot</Value>
+            </GraphNames>
+        </ContinuousLegend>
+    </LayoutGlobalLegend>
+</StatGraph>
+]]>
+		</Graph>
+		<Image scaleType="scaleToFit" file="ve1143.jpg" name="ve1143" label="BackgroundImage" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</Image>
+		<Text name="ve1148" label="FooterText" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<P class="paragraph1"><Span class="span10"><Span class="span11">Design</Span><Span>: Falko.Schulz@sas.com</Span></Span></P>
+			<P class="paragraph2"><Span class="span12"><Span class="span13">Data</Span><Span>: National Hurricane Center, https://www.nhc.noaa.gov/data</Span></Span></P>
+			<P class="paragraph3"><Span class="span14"><Span class="span15">Last updated</Span><Span>: August 2018</Span></Span></P>
+			<P class="paragraph4"><Span class="span16"><Span class="span17">Processed</Span><Span>: SAS Visual Analytics</Span></Span></P>
+		</Text>
+		<Text name="ve1160" label="Text 1" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<P><Span class="span18"><Span>The </Span><Span class="span19">Saffir–Simpson hurricane wind scale </Span><Span>(SSHWS) classifies hurricanes. To be classified as a hurricane, a tropical cyclone must have maximum sustained winds of at least 74 mph (33 m/s; 64 kn; 119 km/h) (Category 1). The highest classification in the scale, Category 5, consists of storms with sustained winds exceeding 156 mph (70 m/s; 136 kn; 251 km/h).</Span></Span></P>
+			<P><Span> </Span></P>
+			<P><Span class="span20">Category </Span><Span class="span21"><Span class="span22">One</Span></Span><Span class="span23">: 74-95 mph</Span></P>
+			<P><Span class="span24">Category </Span><Span class="span25"><Span class="span26">Two</Span></Span><Span class="span27">: 96-110 mph</Span></P>
+			<P><Span class="span28">Category </Span><Span class="span29"><Span class="span30">Three</Span></Span><Span class="span31">: 111 - 129 mph</Span></P>
+			<P><Span class="span32">Category </Span><Span class="span33"><Span class="span34">Four</Span></Span><Span class="span35">: 130 - 156 mph</Span></P>
+			<P><Span class="span36">Category </Span><Span class="span37"><Span class="span38">Five</Span></Span><Span class="span39">: &gt;157 mph</Span></P>
+			<P><Span> </Span></P>
+			<P><Span class="span40"><Span class="span41">[Source: https://en.wikipedia.org/wiki/Saffir%E2%80%93Simpson_scale]</Span></Span></P>
+		</Text>
+		<Graph graphType="keyValue" supplementalVisuals="ve1177" resultDefinitions="dd1176" name="ve1173" data="dd1174" label="Key Value - County 1" applyDynamicBrushes="no" sourceInteractionVariables="bi1598">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<Title><P class="styleForTitle_paragraph3"><Span class="styleForTitle_span10">COUNTY</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd1176.bi1598</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric">
+                <DefaultValues>
+                    <Value>dd1176.bi1181</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd1176.bi1181</Value>
+                    <Value>dd1176.bi1598</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutRegion>
+        <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="left" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+            <CategoryValueAttrs color="16316922"/>
+            <KeyAttrs color="5541834"/>
+        </KeyValue>
+    </LayoutRegion>
+</StatGraph>
+]]>
+		</Graph>
+		<Graph graphType="keyValue" supplementalVisuals="ve1278" resultDefinitions="dd1273" name="ve1279" data="dd1276" label="Key Value - Year 1" applyDynamicBrushes="no" sourceInteractionVariables="bi1600">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<Title><P class="styleForTitle_paragraph4"><Span class="styleForTitle_span11">YEAR</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd1273.bi1600</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric">
+                <DefaultValues>
+                    <Value>dd1273.bi1275</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="time" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd1273.bi1275</Value>
+                    <Value>dd1273.bi1600</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutRegion>
+        <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="left" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+            <CategoryValueAttrs color="16316922"/>
+            <KeyAttrs color="5541834"/>
+        </KeyValue>
+    </LayoutRegion>
+</StatGraph>
+]]>
+		</Graph>
+		<Graph graphType="keyValue" supplementalVisuals="ve1435" resultDefinitions="dd1430" name="ve1436" data="dd1433" label="Key Value - State 1" applyDynamicBrushes="no" sourceInteractionVariables="bi1597">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span8">MOST HIT </Span><Span class="styleForTitle_span9">STATE</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd1430.bi1597</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric">
+                <DefaultValues>
+                    <Value>dd1430.bi1432</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd1430.bi1432</Value>
+                    <Value>dd1430.bi1597</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutRegion>
+        <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="left" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+            <ResponseValueFormatOpts extractScale="true"/>
+            <CategoryValueAttrs color="16316922"/>
+            <KeyAttrs color="5541834"/>
+        </KeyValue>
+    </LayoutRegion>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd1430" name="ve1435" data="dd1433" applyDynamicBrushes="yes" sourceInteractionVariables="bi1597">
+			<Columns>
+				<Column variable="bi1597"/>
+				<Column variable="bi1432"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd1176" name="ve1177" data="dd1174" applyDynamicBrushes="yes" sourceInteractionVariables="bi1598">
+			<Columns>
+				<Column variable="bi1598"/>
+				<Column variable="bi1181"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd1273" name="ve1278" data="dd1276" applyDynamicBrushes="yes" sourceInteractionVariables="bi1600">
+			<Columns>
+				<Column variable="bi1600"/>
+				<Column variable="bi1275"/>
+			</Columns>
+		</Table>
+		<Image scaleType="scale" file="ve1609.png" name="ve1609" label="ViyaLogo" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</Image>
+		<VisualContainer containerType="precision" name="ve1618" label="Precision Container 2" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="isPrecision">true</Property>
+			</EditorProperties>
+			<Title><P class="styleForTitle_paragraph5"><Span class="styleForTitle_span12">Enlarged (right)</Span></P></Title>
+		</VisualContainer>
+		<Text name="ve1620" label="Text 2" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<P><Span class="span42"><Span class="span43"><Span>A </Span><Span class="span44">tropical cyclone</Span><Span> is a rapidly rotating storm system characterized by a low-pressure center, a closed low-level atmospheric circulation, strong winds, and a spiral arrangement of thunderstorms that produce heavy rain. </Span></Span></Span></P>
+			<P><Span> </Span></P>
+			<P><Span class="span45"><Span class="span46"><Span>Depending on its location and strength, a tropical cyclone is referred to by different names, including </Span><Span class="span47">hurricane</Span><Span>, </Span><Span class="span48">typhoon</Span><Span>, </Span><Span class="span49">tropical storm</Span><Span>, cyclonic storm, tropical depression, and simply cyclone.</Span></Span></Span></P>
+			<P><Span> </Span></P>
+			<P><Span class="span50"><Span class="span51">[Source: https://en.wikipedia.org/wiki/Tropical_cyclone]</Span></Span></P>
+		</Text>
+		<Table columnSizing="autoFill" resultDefinitions="dd250" name="ve237" data="dd248" label="StormByHighestWindTable" applyDynamicBrushes="yes" sourceInteractionVariables="bi617 bi618">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span4">HURRICANES WITH MAXIMUM WINDS OF AT LEAST 170 MPH</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+				<Condition ref="rg2434">
+					<ConditionParameters>
+						<ConditionParameter parameter="bi617"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+			<Columns>
+				<Column variable="bi617" isVisible="true"/>
+				<Column variable="bi618" isVisible="true"/>
+				<Column class="tableColumnbi619" variable="bi619" isVisible="true" compactFormat="false"/>
+				<Column variable="bi1788" isVisible="true" compactFormat="false">
+					<Cell>                                                                                        
+						<CellVisuals nestedElementPosition="left">
+							<SparkValue type="bar" response="bi1788" name="cv1797"/>
+						</CellVisuals>
+					</Cell>
+				</Column>
+			</Columns>
+		</Table>
+		<Graph graphType="bar" supplementalVisuals="ve2064" resultDefinitions="dd2063" name="ve2060" data="dd2061" label="Bar - Year 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi2065 bi2069">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span13">COUNT</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" overplottingPolicy="REDUCEMARKERSIZE" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd2063.bi2065</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2063.bi2068</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd2063.bi2069</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2063.bi2065</Value>
+                    <Value>dd2063.bi2068</Value>
+                    <Value>dd2063.bi2069</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_46" data="dd2063"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_46" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D wallDisplay="NONE">
+            <BarChartParm name="BarChart" tipListPolicy="replace" _stmt="barchart" groupDisplay="stack" groupOrder="data" orient="horizontal" stat="none" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP" categoryOrderRole="response">
+                <CompactLabelFormatOpts scaleType="value" precisionType="number"/>
+            </BarChartParm>
+            <XAxisOpts name="categoryAxis" display="TICKVALUES">
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TickValueAttrs color="16316922"/>
+            </XAxisOpts>
+            <YAxisOpts display="LINE TICKS TICKVALUES" reverse="true">
+                <DiscreteOpts tickValueFitPolicy="thin" sortOrder="data" tickValueAppearance="auto"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LineAttrs color="16316922"/>
+                <TickValueAttrs color="16316922"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="center" vAlign="bottom" legendTitlePosition="top" position="bottom" allowCollapsed="true">
+        <AutoLegend sortOrder="ascending">
+            <GraphNames>
+                <Value>BarChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" reverseOrthogonalAxis="true" visible="off" axis="categoryAxis"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2063" name="ve2064" data="dd2061" applyDynamicBrushes="yes" sourceInteractionVariables="bi2065 bi2069">
+			<Columns>
+				<Column variable="bi2065"/>
+				<Column variable="bi2068"/>
+				<Column variable="bi2069"/>
+			</Columns>
+		</Table>
+		<Graph graphType="geo" graphSubType="geoScatter" supplementalVisuals="ve704" mapData="dd697" resultDefinitions="dd1248" name="ve692" data="dd693" label="Coordonnées géographiques - City 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi2569">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="derivedVisualType">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi3093</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span7">HURRICANE STRIKES BY CITY</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph opaque="false" includeMissingDiscrete="true" missingValueDisplay="autolabel" labelingLimit="500" overplottingPolicy="REDUCEMARKERSIZE">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DataNameMap>
+            <Entry model="LayoutOverlayMap_193" data="dd1248"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutOverlayMap name="LayoutOverlayMap_193" cycleAttrs="true" cycleColorResponses="true" dataLabelThinPolicy="nonoverlapping">
+        <MapLayer name="MapLayer_193" dataTransparency="0.00999999977"/>
+        <ScatterPlot name="ScatterPlot_4" dataTransparency="0.129999995" groupDisplay="overlay" sizeMax="31.5px" sizeMin="10.5px" auxiliary="Role1 Role1" tip="Role2 Role3 Role4" x="dd1248#bi702" y="dd1248#bi701" colorResponse="dd1248#bi707" sizeResponse="dd1248#bi1168">
+            <ProximityClusterOptions proximityCluster="auto" clusterDistance="150px"/>
+            <Roles>
+                <Role name="Role1" type="variable">dd1248#bi700</Role>
+                <Role name="Role2" type="variable">dd1248#bi2566</Role>
+                <Role name="Role3" type="variable">dd1248#bi2567</Role>
+                <Role name="Role4" type="variable">dd1248#bi2568</Role>
+            </Roles>
+            <MarkerAttrs size="16.5px"/>
+        </ScatterPlot>
+    </LayoutOverlayMap>
+    <LayoutGlobalLegend hAlign="right" vAlign="center" legendTitlePosition="top" position="right" allowCollapsed="true">
+        <SizeLegend border="false" opaque="false" hAlign="left" vAlign="bottom" orient="horizontal" extractScale="true" type="shape" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>ScatterPlot_4</Value>
+            </GraphNames>
+        </SizeLegend>
+        <ContinuousLegend border="false" opaque="false" vAlign="bottom" valueStyle="inflections" displayMissing="automatic" extractScale="true" type="fillcolor" title_type="KEYWORD" title="AUTO">
+            <PadAttrs top="2px" bottom="2px" left="2px" right="2px"/>
+            <GraphNames>
+                <Value>ScatterPlot_4</Value>
+            </GraphNames>
+        </ContinuousLegend>
+        <AutoLegend opaque="false" sortOrder="ascending">
+            <GraphNames>
+                <Value>ScatterPlot_4</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyframesPerSecond="1" playDirectionForward="true" repeatEnabled="false"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Graph graphType="geo" graphSubType="geoRegion" supplementalVisuals="ve2104" mapData="dd2101" resultDefinitions="dd2099" name="ve2096" data="dd2097" label="Carte géographique avec régions - County 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi2579">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="derivedVisualType">true</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span14">MAXIMUM WINDSPEED AT LANDFALL</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph opaque="false" includeMissingDiscrete="true" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DataNameMap>
+            <Entry model="LayoutOverlayMap_117" data="dd2099"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutOverlayMap name="LayoutOverlayMap_117" cycleAttrs="true" cycleColorResponses="true">
+        <MapLayer name="MapLayer_117" dataTransparency="0.00999999977"/>
+        <MapRegionLayer name="MapRegionLayer_43" dataTransparency="0.125" auxiliary="Role1 Role1" tip="Role2 Role3 Role4" identification="dd2099#bi2109" colorResponse="dd2099#bi2111">
+            <Roles>
+                <Role name="Role1" type="variable">dd2099#bi2105</Role>
+                <Role name="Role2" type="variable">dd2099#bi2577</Role>
+                <Role name="Role3" type="variable">dd2099#bi2578</Role>
+                <Role name="Role4" type="variable">dd2099#bi2661</Role>
+            </Roles>
+        </MapRegionLayer>
+    </LayoutOverlayMap>
+    <LayoutGlobalLegend hAlign="right" vAlign="center" legendTitlePosition="top" position="right" allowCollapsed="true">
+        <ContinuousLegend border="false" opaque="false" vAlign="bottom" valueStyle="inflections" displayMissing="automatic" extractScale="true" type="fillcolor" title_type="KEYWORD" title="AUTO">
+            <PadAttrs top="2px" bottom="2px" left="2px" right="2px"/>
+            <GraphNames>
+                <Value>MapRegionLayer_43</Value>
+            </GraphNames>
+        </ContinuousLegend>
+        <AutoLegend opaque="false" sortOrder="ascending">
+            <GraphNames>
+                <Value>MapRegionLayer_43</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyframesPerSecond="1" playDirectionForward="true" repeatEnabled="false"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Text name="ve2118" label="Text 3" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<P><Span class="span52"><Span class="span53">LANDFALL - CATEGORY 1 OR HIGHER</Span></Span></P>
+		</Text>
+		<Graph graphType="scatter" supplementalVisuals="ve2206" resultDefinitions="dd2205" name="ve2202" data="dd2203" label="Scatter - Minimum Pressure (in millibars) 1" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="fitlineTransparency">0</Property>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="addedInteractionQueryDataItems">bi3094</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span15">WIND RADII MAX EXTENT (nautical miles) vs MIN PRESSURE (mbar)</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph opaque="false" includeMissingDiscrete="true" missingValueDisplay="autolabel" overplottingPolicy="REDUCEMARKERSIZE">
+    <Meta>
+        <DataNameMap>
+            <Entry model="ScatterPlot_117" data="dd2205"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix headerLabelAppearance="auto">
+        <LayoutPrototypeOverlay2D dataLabelThinPolicy="nonoverlapping">
+            <ScatterPlot name="ScatterPlot_117" dataTransparency="0.150000005" tipListPolicy="replace" includeMissingGroup="true" auxiliary="Role1 Role2 Role3 Role4" tip="group Role2 x y" x="dd2205#bi2210" y="dd2205#bi2244" group="dd2205#bi2209">
+                <Roles>
+                    <Role name="Role1" type="variable">dd2205#bi2209</Role>
+                    <Role name="Role2" type="variable">dd2205#bi2239</Role>
+                    <Role name="Role3" type="variable">dd2205#bi2210</Role>
+                    <Role name="Role4" type="variable">dd2205#bi2244</Role>
+                </Roles>
+                <MarkerAttrs size="5px"/>
+            </ScatterPlot>
+            <XAxisOpts display="TICKVALUES" gridDisplay="off">
+                <LinearOpts>
+                    <TickValueFormatOpts maxWidth="2" extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="11pt" weight="bold" color="16316922"/>
+                <TickValueAttrs size="11pt" color="16316922"/>
+            </XAxisOpts>
+            <YAxisOpts display="TICKVALUES" gridDisplay="off">
+                <LinearOpts>
+                    <TickValueFormatOpts maxWidth="2" extractScale="true"/>
+                </LinearOpts>
+                <LabelAttrs size="11pt" weight="bold" color="16316922"/>
+                <TickValueAttrs size="11pt" color="16316922"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="center" vAlign="bottom" position="bottom" allowCollapsed="false" visible="off">
+        <AutoLegend opaque="false" sortOrder="auto">
+            <GraphNames>
+                <Value>ScatterPlot_117</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2205" name="ve2206" data="dd2203" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi2210"/>
+				<Column variable="bi2244"/>
+				<Column variable="bi2209"/>
+				<Column variable="bi2239"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd664" name="ve669" data="dd662" applyDynamicBrushes="yes" sourceInteractionVariables="bi665 bi2255">
+			<Columns>
+				<Column variable="bi2255"/>
+				<Column variable="bi1809"/>
+				<Column variable="bi665"/>
+			</Columns>
+		</Table>
+		<Graph graphType="line" supplementalVisuals="ve2460" resultDefinitions="dd2458" name="ve128" data="dd2456" label="MaxWindsByYear" applyDynamicBrushes="yes" sourceInteractionVariables="bi2031 bi2488">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="measureAxisLayout">automatic</Property>
+				<Property key="addedInteractionQueryDataItems">bi3095</Property>
+			</EditorProperties>
+			<Title><P><Span class="styleForTitle_span5">MAXIMUM WINDS DISTRIBUTION</Span></P></Title>
+			<Conditions>
+				<Condition ref="rg330">
+					<ConditionParameters>
+						<ConditionParameter parameter="*"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" overplottingPolicy="REDUCEMARKERSIZE" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd2458.bi2488</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="any" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2458.bi2022</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd2458.bi2031</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="time" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2458.bi2022</Value>
+                    <Value>dd2458.bi2031</Value>
+                    <Value>dd2458.bi2488</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_16" data="dd2458"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_16" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D wallDisplay="NONE">
+            <LineChart name="LineChart" tipListPolicy="replace" _stmt="linechart" display="MARKERS FILL" groupDisplay="overlay" vertexLabel="false" stat="none" fadeType="auto" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <CompactLabelFormatOpts scaleType="value" precisionType="number"/>
+                <MarkerAttrs size="5px"/>
+            </LineChart>
+            <XAxisOpts name="AxisOptions_998" display="TICKVALUES" gridDisplay="off" reverse="false">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="auto"/>
+                <LinearOpts>
+                    <TickValueFormatOpts/>
+                </LinearOpts>
+                <TickValueAttrs size="9pt" color="14935270"/>
+            </XAxisOpts>
+            <YAxisOpts display="LABEL LINE TICKS TICKVALUES" gridDisplay="on" reverse="false">
+                <DiscreteOpts tickValueFitPolicy="thin" sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <LineAttrs color="2919126"/>
+                <TickValueAttrs color="14935270"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="left" vAlign="center" legendTitlePosition="top" position="left" allowCollapsed="true">
+        <AutoLegend sortOrder="ascending">
+            <GraphNames>
+                <Value>LineChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="AxisOptions_998"/>
+</StatGraph>
+]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2458" name="ve2460" data="dd2456" applyDynamicBrushes="yes" sourceInteractionVariables="bi2031 bi2488">
+			<Columns>
+				<Column variable="bi2488"/>
+				<Column variable="bi2022"/>
+				<Column variable="bi2031"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd515" name="ve524" data="dd513" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi536"/>
+				<Column variable="bi648"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd1248" name="ve704" data="dd693" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi700"/>
+				<Column variable="bi1168"/>
+				<Column variable="bi707"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd825" name="ve840" data="dd823" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi838"/>
+				<Column variable="bi829"/>
+				<Column variable="bi833"/>
+				<Column variable="bi834"/>
+				<Column variable="bi2585"/>
+				<Column variable="bi1006"/>
+				<Column variable="bi999"/>
+				<Column variable="bi1117"/>
+				<Column variable="bi1220"/>
+				<Column variable="bi2301"/>
+				<Column variable="bi1033"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd2582" name="ve2584" data="dd823" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi2583"/>
+			</Columns>
+		</Table>
+		<Table columnSizing="autoFill" resultDefinitions="dd2099" name="ve2104" data="dd2097" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi2105"/>
+				<Column variable="bi2111"/>
+				<Column variable="bi2578"/>
+			</Columns>
+		</Table>
+	</VisualElements>
+	<View fixedBodyWidth="3500px" fixedBodyHeight="1500px">
+		<Header>
+			<MediaContainer target="mt2">
+				<ResponsiveLayout orientation="horizontal" overflow="fit">
+					<Weights mediaTarget="mt5" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+					<Weights mediaTarget="mt4" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+					<Weights mediaTarget="mt3" unit="percent">
+						<Weight value="100%"/>
+					</Weights>
+				</ResponsiveLayout>
+			</MediaContainer>
+		</Header>
+		<Section name="vi6" label="Page 1">
+			<Header>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve142" name="vi141">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="grow"/>
+						<Container ref="ve230" name="vi229">
+							<ResponsiveConstraint>
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+								</HeightConstraint>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve2202" name="vi2201">
+								<ResponsiveConstraint zIndex="22">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="80%"/>
+									<HorizontalConstraint anchor="vi229" offset="65%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve2118" name="vi2117">
+								<ResponsiveConstraint zIndex="21">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="12.56%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="75%"/>
+									<HorizontalConstraint anchor="vi229" offset="10%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve2096" name="vi2095">
+								<ResponsiveConstraint zIndex="20">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20.08%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="30%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="14.71%"/>
+									<HorizontalConstraint anchor="vi229" offset="41.16%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve2060" name="vi2059">
+								<ResponsiveConstraint zIndex="19">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="5.25%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="64%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="15%"/>
+									<HorizontalConstraint anchor="vi229" offset="0.5%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1620" name="vi1619">
+								<ResponsiveConstraint zIndex="18">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="15%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="25%" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="66.43%"/>
+									<HorizontalConstraint anchor="vi229" offset="84.34%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve692" name="vi691">
+								<ResponsiveConstraint zIndex="17">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="37%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="46.5%"/>
+									<HorizontalConstraint anchor="vi229" offset="36.12%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Container ref="ve1618" name="vi1617">
+								<ResponsiveConstraint zIndex="16">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="8%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="16%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="62%"/>
+									<HorizontalConstraint anchor="vi229" offset="24%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="vertical" overflow="fit">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+							</Container>
+							<Visual ref="ve1609" name="vi1608">
+								<ResponsiveConstraint zIndex="15">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="15%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="90%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1436" name="vi1585">
+								<ResponsiveConstraint zIndex="14">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="6%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="10%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="40%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1279" name="vi1417">
+								<ResponsiveConstraint zIndex="13">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="6%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="10%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="50%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve237" name="vi236">
+								<ResponsiveConstraint zIndex="12">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="10%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="35.5%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="14.77%"/>
+									<HorizontalConstraint anchor="vi229" offset="89%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1173" name="vi1172">
+								<ResponsiveConstraint zIndex="11">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="6%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="10%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="45%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1160" name="vi1159">
+								<ResponsiveConstraint zIndex="10">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="19%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="80%"/>
+									<HorizontalConstraint anchor="vi229" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1148" name="vi1147">
+								<ResponsiveConstraint zIndex="9">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="7%" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="93%"/>
+									<HorizontalConstraint anchor="vi229" offset="80%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve822" name="vi821">
+								<ResponsiveConstraint zIndex="8">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="35%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="60%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="20%"/>
+									<HorizontalConstraint anchor="vi229" offset="61.5%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve725" name="vi724">
+								<ResponsiveConstraint zIndex="7">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="15%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="28.58%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="14.73%"/>
+									<HorizontalConstraint anchor="vi229" offset="10%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve661" name="vi660">
+								<ResponsiveConstraint zIndex="6">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="25%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="15%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="15%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve512" name="vi511">
+								<ResponsiveConstraint zIndex="5">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="39%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="60%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="19%"/>
+									<HorizontalConstraint anchor="vi229" offset="6%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve232" name="vi231">
+								<ResponsiveConstraint zIndex="4">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="19.5%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="15%" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve128" name="vi127">
+								<ResponsiveConstraint zIndex="3">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="35%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="15%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="55%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve144" name="vi143">
+								<ResponsiveConstraint zIndex="2">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="45%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="80%"/>
+									<HorizontalConstraint anchor="vi229" offset="20%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve1143" name="vi1142">
+								<ResponsiveConstraint zIndex="1">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi229" offset="0%"/>
+									<HorizontalConstraint anchor="vi229" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+					</Container>
+				</MediaContainer>
+			</Body>
+		</Section>
+	</View>
+	<Interactions>
+		<Interaction name="ia1256" type="brush" derived="false">
+			<InteractionElementReference purpose="source" ref="ve512" variable="bi2558"/>
+			<InteractionElementReference purpose="target" ref="ve725" variable="bi730"/>
+		</Interaction>
+		<Interaction name="ia1257" type="brush" derived="true">
+			<InteractionElementReference purpose="source" ref="ve725" variable="bi729 bi730"/>
+			<InteractionElementReference purpose="target" ref="ve512" variable="bi3091 bi2558"/>
+		</Interaction>
+		<Interaction name="ia1212" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve237" variable="bi617 bi618"/>
+			<InteractionElementReference purpose="target" ref="ve822" variable="bi1219 bi3092"/>
+		</Interaction>
+		<Interaction name="ia2024" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve237" variable="bi617 bi618"/>
+			<InteractionElementReference purpose="target" ref="ve128" variable="bi2031 bi3095"/>
+		</Interaction>
+		<Interaction name="ia1129" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve512" variable="bi2558"/>
+			<InteractionElementReference purpose="target" ref="ve692" variable="bi3093"/>
+		</Interaction>
+		<Interaction name="ia1258" type="filter" derived="true">
+			<InteractionElementReference purpose="source" ref="ve725" variable="bi729 bi730"/>
+			<InteractionElementReference purpose="target" ref="ve692" variable="bi2569 bi3093"/>
+		</Interaction>
+		<Interaction name="ia2342" type="brush" derived="false">
+			<InteractionElementReference purpose="source" ref="ve237" variable="bi617 bi618"/>
+			<InteractionElementReference purpose="target" ref="ve144" variable="bi3089 bi3090"/>
+		</Interaction>
+		<Interaction name="ia2246" type="brush" derived="false">
+			<InteractionElementReference purpose="source" ref="ve237" variable="bi617 bi618"/>
+			<InteractionElementReference purpose="target" ref="ve2202" variable="bi2239 bi3094"/>
+		</Interaction>
+	</Interactions>
+	<Conditions>
+		<Range scope="global" name="rg330">
+			<DiscreteAttrMap>
+				<Category categoryColor="#B0B7C2">Tropical Storm</Category>
+				<Category categoryColor="#DD5757">Category 5</Category>
+				<Category categoryColor="#FF8224">Category 4</Category>
+				<Category categoryColor="#FFCC32">Category 3</Category>
+				<Category categoryColor="#F9EDC6">Category 2</Category>
+				<Category categoryColor="#E9ECEF">Category 1</Category>
+			</DiscreteAttrMap>
+		</Range>
+		<Range scope="local" name="rg2434">
+			<DiscreteAttrMap>
+				<Category categoryColor="#2C8AD6">Wilma</Category>
+				<Category categoryColor="#F8F9FA">Katrina</Category>
+				<Category categoryColor="#16976D">Rita</Category>
+				<Other categoryColor="#E3E4E6"/>
+			</DiscreteAttrMap>
+		</Range>
+	</Conditions>
+	<MediaSchemes>
+		<MediaScheme name="ms1">
+			<BaseStylesheetResource file="basems1.css" theme="marine"/>
+			<StylesheetFile file="ms1.css"/>
+		</MediaScheme>
+	</MediaSchemes>
+	<MediaTargets>
+		<MediaTarget windowSize="default" scheme="ms1" name="mt2"/>
+		<MediaTarget windowSize="small" scheme="ms1" name="mt3"/>
+		<MediaTarget windowSize="medium" scheme="ms1" name="mt4"/>
+		<MediaTarget windowSize="large" scheme="ms1" name="mt5"/>
+	</MediaTargets>
+	<Properties>
+		<Property key="lastSection">vi6</Property>
+		<Property key="displayDataSource">ds429</Property>
+		<Property key="loadedFromXML">true</Property>
+		<Property key="ReportPackagesServiceVersion">Viya4 2026.06</Property>
+		<Property key="ReportDataServiceVersion">Viya4 2026.06</Property>
+	</Properties>
+	<Groupings>
+		<Grouping outputType="string" name="gr162">
+			<GroupingVariables>
+				<GroupingVariable variable="var161" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Closest approach to a coast, not followed by a landfall&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;C&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Genesis&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;G&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;An intensity peak in terms of both pressure and wind&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;I&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Landfall (center of system crossing a coastline)&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;L&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Minimum in central pressure&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;P&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Provides additional detail on the intensity of the cyclone when rapid changes are underway&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;R&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Change of status of the system&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;S&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Provides additional detail on the track (position) of the cyclone&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;T&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Maximum sustained wind speed&apos;</ValueExpression>
+				<TestExpression>in(${var161,binned},&apos;W&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos;Unknown&apos;</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr165">
+			<GroupingVariables>
+				<GroupingVariable variable="var164" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Tropical cyclone of tropical depression intensity (&lt; 34 knots)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;TD&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Tropical cyclone of tropical storm intensity (34-63 knots)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;TS&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Tropical cyclone of hurricane intensity (&gt; 64 knots)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;HU&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Extratropical cyclone (of any intensity)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;EX&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Subtropical cyclone of subtropical depression intensity (&lt; 34 knots)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;SD&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Subtropical cyclone of subtropical storm intensity (&gt; 34 knots)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;SS&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;A low that is neither a tropical cyclone, a subtropical cyclone, nor an extratropical cyclone (of any intensity)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;LO&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Tropical Wave (of any intensity)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;WV&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Disturbance (of any intensity)&apos;</ValueExpression>
+				<TestExpression>in(${var164,binned},&apos;DB&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos;Other&apos;</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr284">
+			<GroupingVariables>
+				<GroupingVariable variable="var283" type="double"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Category 1&apos;</ValueExpression>
+				<TestExpression>between(${var283,raw},74,95)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Category 2&apos;</ValueExpression>
+				<TestExpression>between(${var283,raw},95,110)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Category 3&apos;</ValueExpression>
+				<TestExpression>between(${var283,raw},110,129)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Category 4&apos;</ValueExpression>
+				<TestExpression>between(${var283,raw},129,156)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Category 5&apos;</ValueExpression>
+				<TestExpression>between(${var283,raw},156,200)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos;Tropical Storm&apos;</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr2058">
+			<GroupingVariables>
+				<GroupingVariable variable="var2057" type="double"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;Hurricans&apos;</ValueExpression>
+				<TestExpression>between(${var2057,raw},74,110)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;Major Hurricans&apos;</ValueExpression>
+				<TestExpression>between(${var2057,raw},110,200)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos; &apos;</ValueExpression>
+			</Other>
+		</Grouping>
+	</Groupings>
+	<CustomSorts>
+		<CustomSort type="string" name="cs336">
+			<Value>Tropical Storm</Value>
+			<Value>Category 1</Value>
+			<Value>Category 2</Value>
+			<Value>Category 3</Value>
+			<Value>Category 4</Value>
+			<Value>Category 5</Value>
+		</CustomSort>
+	</CustomSorts>
+	<DataSourceMappings>
+		<InternalDataSourceMapping source="ds7" target="ds429" name="dm971">
+			<InternalColumnMapping source="bi333" target="bi431"/>
+		</InternalDataSourceMapping>
+		<InternalDataSourceMapping source="ds362" target="ds429" name="dm972">
+			<InternalColumnMapping source="bi368" target="bi431"/>
+		</InternalDataSourceMapping>
+	</DataSourceMappings>
+	<ExportProperties>
+		<Export destination="pdf">
+			<Property key="showCoverPage" value="false"></Property>
+			<Property key="showPageNumbers" value="false"></Property>
+			<Property key="paperType" value="CUSTOM"></Property>
+			<Property key="paperWidth" value="36in"></Property>
+			<Property key="paperHeight" value="14.25in"></Property>
+			<Property key="marginTop" value="0in"></Property>
+			<Property key="marginRight" value="0in"></Property>
+			<Property key="marginLeft" value="0in"></Property>
+			<Property key="marginBottom" value="0in"></Property>
+			<Property key="showAppendix" value="false"></Property>
+		</Export>
+	</ExportProperties>
+	<History>
+	<Versions>
+		<Version key="4.1.3" lastNonce="20180615_referenceLines" lastDate="2018-08-01T00:00:00Z"/>
+		<Version key="4.1.2" lastDate="2019-03-19T00:00:00Z"/>
+		<Version key="4.3.0" lastDate="2021-03-17T00:00:00Z"/>
+		<Version key="4.6.0" lastDate="2021-04-30T00:00:00Z"/>
+		<Version key="4.65.0" lastDate="2026-12-14T00:00:00Z"/>
+	</Versions>
+	<Conversions>
+		<Conversion startVersion="4.1.3" finalVersion="4.1.2" date="2019-03-19T00:00:00Z"/>
+		<Conversion startVersion="4.1.2" finalVersion="4.3.0" date="2021-03-17T00:00:00Z"/>
+		<Conversion startVersion="4.3.0" finalVersion="4.6.0" date="2021-04-30T00:00:00Z"/>
+		<Conversion startVersion="4.6.0" finalVersion="4.65.0" date="2026-12-14T00:00:00Z"/>
+	</Conversions>
+	<Editors>
+		<Editor applicationName="VA">
+			<Revision editorVersion="2020.1" lastDate="2021-03-22T03:15:06.098Z"/>
+			<Revision editorVersion="2020" lastDate="2021-04-30T04:40:58.800Z"/>
+			<Revision editorVersion="2026.06" lastDate="2026-12-15T09:04:14.369Z"/>
+		</Editor>
+	</Editors>
+</History>
+	<SASReportState date="2026-12-15T09:04:14Z">
+		<VisualElements>
+			<GraphState element="ve512">
+				<Viewports>
+					<LayoutOverlayMapViewport top="7599790.5" bottom="2584954.25" left="-1.2804843E7" right="-5694687.5"/>
+				</Viewports>
+				<RendererStates>
+					<LayoutOverlayMap>
+						<Properties>
+							<Property key="locationFeature0">FeatureType=Pin Name=&quot;Miami%201&quot; Address=&quot;91-99%20NW%202nd%20Ave%2c%20Miami%2c%20FL%2c%2033128%2c%20USA&quot; LatLon=-80.1977310180664,25.774810791015626 VisualState=DISPLAYED Selected=false Color=1538143 PinType=CUSTOM</Property>
+							<Property key="locationFeature1">FeatureType=Pin Name=&quot;Orlando%201&quot; Address=&quot;400-418%20S%20Magnolia%20Ave%2c%20Orlando%2c%20FL%2c%2032801%2c%20USA&quot; LatLon=-81.37738800048828,28.538230895996095 VisualState=DISPLAYED Selected=false Color=4444317 PinType=CUSTOM</Property>
+						</Properties>
+					</LayoutOverlayMap>
+				</RendererStates>
+			</GraphState>
+			<GraphState element="ve661">
+				<Viewports>
+					<LayoutDataMatrixViewport dimension="Y" min="0.0" max="735.0"/>
+					<LayoutDataMatrixViewport dimension="X" min="0.0" max="11.0"/>
+				</Viewports>
+			</GraphState>
+			<GraphState element="ve822">
+				<RendererStates>
+					<LayoutOverlayMap>
+						<Properties>
+							<Property key="locationFeature0">FeatureType=Pin Name=&quot;Miami%201&quot; Address=&quot;91-99%20NW%202nd%20Ave%2c%20Miami%2c%20FL%2c%2033128%2c%20USA&quot; LatLon=-80.1977310180664,25.774810791015626 VisualState=DISPLAYED Selected=false Color=1480557 PinType=CUSTOM</Property>
+							<Property key="locationFeature1">FeatureType=Pin Name=&quot;Orlando&quot; Address=&quot;400-418%20S%20Magnolia%20Ave%2c%20Orlando%2c%20FL%2c%2032801%2c%20USA&quot; LatLon=-81.37738800048828,28.538230895996095 VisualState=DISPLAYED Selected=false Color=4444317 PinType=CUSTOM</Property>
+						</Properties>
+					</LayoutOverlayMap>
+				</RendererStates>
+			</GraphState>
+			<GraphState element="ve692">
+				<Viewports>
+					<LayoutOverlayMapViewport top="3988737.0" bottom="2935558.25" left="-9681710.0" right="-8531613.0"/>
+				</Viewports>
+				<RendererStates>
+					<LayoutOverlayMap>
+						<Properties>
+							<Property key="locationFeature0">FeatureType=Pin Name=&quot;Miami%201&quot; Address=&quot;91-99%20NW%202nd%20Ave%2c%20Miami%2c%20FL%2c%2033128%2c%20USA&quot; LatLon=-80.1977310180664,25.774810791015626 VisualState=DISPLAYED Selected=false Color=1538143 PinType=CUSTOM</Property>
+							<Property key="locationFeature1">FeatureType=Pin Name=&quot;Orlando%201&quot; Address=&quot;400-418%20S%20Magnolia%20Ave%2c%20Orlando%2c%20FL%2c%2032801%2c%20USA&quot; LatLon=-81.37738800048828,28.538230895996095 VisualState=DISPLAYED Selected=false Color=4444317 PinType=CUSTOM</Property>
+						</Properties>
+					</LayoutOverlayMap>
+				</RendererStates>
+			</GraphState>
+			<GraphState element="ve2096">
+				<RendererStates>
+					<LayoutOverlayMap/>
+				</RendererStates>
+			</GraphState>
+		</VisualElements>
+		<View/>
+	</SASReportState>
+</SASReport>

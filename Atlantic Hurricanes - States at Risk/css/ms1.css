@@ -1,0 +1,573 @@
+#ve2060 .GraphDataStyle2 {
+  fill-color : #FFAE70;
+}
+#ve2060 .styleForTitle_span13 {
+  color : #ffffff;
+}
+#ve2060 .GraphDataStyle1 {
+  fill-color : #FCDD7C;
+}
+#ve2060 .LegendFill {
+  transparency : 0.6;
+  frame-border : true;
+}
+#ve1618 .Container {
+  background-color : #000000;
+  transparency : 0.8;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve692 .DataText {
+  font-family : AvenirNext;
+}
+#ve144 .ReportElementContainer {
+  padding : 5px;
+}
+#ve512 .GraphDataStyle1 {
+  fill-color : #E99596;
+}
+#ve237 .Header {
+  background-color : #E9ECEF;
+  color : #353535;
+  font-size : 9pt;
+  font-family : Arial;
+}
+#ve692 .GraphSkin {
+  data-skin : CRISP;
+}
+#ve2096 .styleForTitle_span14 {
+  color : #ffffff;
+}
+.GraphDataStyleDefault {
+  fill-color : #548FCA;
+}
+#ve2060 .BorderLines {
+  line-color : #F8F9FA;
+}
+#ve692 .Container {
+  background-color : #3D4550;
+  transparency : 0.1;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve128 .GraphDataStyleDefault {
+  marker-color : #F8F9FA;
+  text-color : #F8F9FA;
+  fill-color : #F8F9FA;
+  line-color : #F8F9FA;
+}
+#ve725 .Table {
+  row-color : #FFFFFF;
+  horizontal-line-style : none;
+  vertical-line-style : none;
+  alt-row-color : #FAFAFA;
+}
+#ve2118 .span52 {
+  font-size : 14pt;
+}
+* {
+  color : #000000;
+}
+.TwoColorAltRamp {
+  fill-gradient-start-color : #C4DBEF;
+  fill-gradient-end-color : #548FCA;
+}
+#ve2118 .span53 {
+  color : #ffffff;
+}
+#ve692 .BorderLines {
+  line-color : #FFFFFF;
+}
+#ve1436 .ReportElementContainer {
+  padding : 5px;
+}
+#ve725 .Header {
+  background-color : #E3E4E6;
+}
+#ve822 .BorderLines {
+  line-color : #FFFFFF;
+}
+#ve512 .GraphDataStyleDefault {
+  fill-color : #E99596;
+}
+#ve692 .LegendFill {
+  transparency : 0.3;
+  frame-border : true;
+}
+.TitleText {
+  text-color : #000000;
+}
+#ve661 .GraphSkin {
+  data-skin : CRISP;
+}
+#ve512 .styleForTitle_span2 {
+  color : #ffffff;
+}
+#ve1148 .ReportElementContainer {
+  padding : 5px;
+}
+#ve1160 .Container {
+  background-color : #2C8AD6;
+  transparency : 0.5;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve2202 .ReportElementContainer {
+  padding : 5px;
+}
+#ve1279 .styleForTitle_paragraph4 {
+  text-align : center;
+}
+#ve237 .styleForTitle_span4 {
+  color : #000000;
+}
+#ve2096 .GraphSkin {
+  data-skin : NONE;
+}
+#ve1620 .span50 {
+  color : #ffffff;
+}
+#ve237 .tableColumnbi619 {
+  width : 89px;
+}
+#ve512 .BorderLines {
+  line-color : #D5D5D5;
+}
+#ve1620 .span51 {
+  font-size : 10pt;
+}
+#ve2060 .GraphDataStyleDefault {
+  fill-color : #FCDD7C;
+}
+#ve1618 .styleForTitle_paragraph5 {
+  text-align : right;
+}
+#ve1279 .ReportElementContainer {
+  padding : 5px;
+}
+#ve661 .styleForTitle_span1 {
+  color : #ffffff;
+}
+#ve2096 .LegendFill {
+  transparency : 0.3;
+  frame-border : true;
+}
+#ve1620 .span47 {
+  font-weight : bold;
+}
+#ve1620 .span48 {
+  font-weight : bold;
+}
+#ve1620 .span49 {
+  font-weight : bold;
+}
+#ve237 .Table {
+  wrap-text : normal;
+  row-color : #FFFFFF;
+  horizontal-line-style : none;
+  vertical-line-style : none;
+  font-size : 9pt;
+  font-family : Arial;
+  border-style : solid;
+  alt-row-color : #FAFAFA;
+}
+.NodeInputLabel {
+  text-color : #000000;
+}
+#ve725 .Container {
+  background-color : #000000;
+  transparency : 0.5;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve2202 .styleForTitle_span15 {
+  color : #ffffff;
+}
+#ve1160 .span19 {
+  font-weight : bold;
+}
+#ve1160 .span18 {
+  color : #ffffff;
+}
+#ve692 .ValueText {
+  font-family : AvenirNext;
+}
+#ve1143 .ReportElementContainer {
+  padding : 0px;
+}
+#ve1620 .span42 {
+  color : #ffffff;
+}
+#ve1620 .span43 {
+  font-size : 14pt;
+}
+#ve1620 .span44 {
+  font-weight : bold;
+}
+#ve1620 .span45 {
+  color : #ffffff;
+}
+#ve1620 .span46 {
+  font-size : 14pt;
+}
+#ve1148 .span12 {
+  color : #ecf0f1;
+}
+#ve512 .LegendFill {
+  transparency : 0.57;
+  frame-border : true;
+}
+#ve1148 .span11 {
+  font-weight : bold;
+}
+#ve1148 .paragraph1 {
+  text-align : right;
+}
+#ve1148 .span10 {
+  color : #ecf0f1;
+}
+#ve128 .styleForTitle_span5 {
+  color : #ffffff;
+}
+.KPIValueText {
+  text-color : #000000;
+  alt-text-color : #000000;
+}
+#ve232 .span9 {
+  font-weight : bold;
+}
+#ve232 .span7 {
+  color : #dddddd;
+}
+#ve2096 .TwoColorRamp {
+  fill-gradient-start-color : #F9EDC6;
+  fill-gradient-end-color : #DD5757;
+}
+#ve232 .span8 {
+  font-size : 20pt;
+}
+#ve1620 .Container {
+  background-color : #2C8AD6;
+  transparency : 0.3;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve1148 .paragraph3 {
+  text-align : right;
+}
+.DataText {
+  text-color : #000000;
+}
+#ve692 .GraphDataStyle6 {
+  marker-symbol : starfilled;
+}
+#ve1148 .paragraph2 {
+  text-align : right;
+}
+#ve692 .GraphDataStyle7 {
+  marker-symbol : triangledownfilled;
+}
+#ve692 .GraphDataStyle4 {
+  marker-symbol : trianglefilled;
+}
+#ve822 .GraphSkin {
+  data-skin : CRISP;
+}
+#ve1148 .paragraph4 {
+  text-align : right;
+}
+#ve692 .GraphDataStyle5 {
+  marker-symbol : diamondfilled;
+}
+#ve1173 .styleForTitle_paragraph3 {
+  text-align : center;
+}
+#ve692 .GraphDataStyle2 {
+  marker-symbol : circlefilled;
+}
+#ve692 .GraphDataStyle3 {
+  marker-symbol : squarefilled;
+}
+#ve692 .GraphDataStyle1 {
+  marker-symbol : hexagonfilled;
+}
+#ve1160 .span29 {
+  color : #ffcc32;
+}
+#ve1160 .span28 {
+  color : #ffffff;
+}
+#ve1160 .span27 {
+  color : #ffffff;
+}
+#ve822 .LegendFill {
+  transparency : 0.39;
+  fill-color : #9F9F9F;
+  frame-border : true;
+}
+#ve1160 .span26 {
+  font-weight : bold;
+}
+#ve237 .Container {
+  background-color : #F8F9FA;
+  transparency : 0.1;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve1160 .span25 {
+  color : #f9edc6;
+}
+#ve1160 .span24 {
+  color : #ffffff;
+}
+#ve692 .LabelText {
+  font-family : AvenirNext;
+}
+#ve1160 .span23 {
+  color : #ffffff;
+}
+#ve1173 .ReportElementContainer {
+  padding : 5px;
+}
+#ve2096 .Container {
+  background-color : #000000;
+  transparency : 0.19;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve1148 .span17 {
+  font-weight : bold;
+}
+#ve1160 .span22 {
+  font-weight : bold;
+}
+.FootnoteText {
+  text-color : #000000;
+}
+#ve1148 .span16 {
+  color : #ecf0f1;
+}
+#ve1160 .span21 {
+  color : #e9ecef;
+}
+#ve1148 .span15 {
+  font-weight : bold;
+}
+#ve1160 .span20 {
+  color : #ffffff;
+}
+#ve128 .GraphDataStyle1 {
+  marker-color : #F8F9FA;
+  text-color : #F8F9FA;
+  fill-color : #F8F9FA;
+  line-color : #F8F9FA;
+}
+#ve1148 .span14 {
+  color : #ecf0f1;
+}
+#ve128 .GraphDataStyle2 {
+  marker-color : #16976D;
+  text-color : #16976D;
+  fill-color : #16976D;
+  line-color : #16976D;
+}
+#ve1148 .span13 {
+  font-weight : bold;
+}
+#ve128 .GraphDataStyle3 {
+  marker-color : #2C8AD6;
+  text-color : #2C8AD6;
+  fill-color : #2C8AD6;
+  line-color : #2C8AD6;
+}
+#ve2060 .Container {
+  background-color : #98863C;
+  transparency : 0.5;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve128 .BorderLines {
+  line-color : #FFFFFF;
+}
+#ve1436 .styleForTitle_span8 {
+  color : #ffffff;
+}
+#ve1436 .styleForTitle_span9 {
+  color : #ffffff;
+  font-weight : bold;
+}
+#ve725 .styleForTitle_span3 {
+  color : #ffffff;
+}
+#ve692 .styleForTitle_span7 {
+  color : #ffffff;
+}
+#ve822 .GraphDataStyleDefault {
+  marker-color : #F8F9FA;
+  text-color : #F8F9FA;
+  line-color : #F8F9FA;
+}
+#ve661 .LegendFill {
+  transparency : 0.2;
+}
+.ValueText {
+  text-color : #000000;
+}
+.KPIRangeText {
+  text-color : #000000;
+  alt-text-color : #000000;
+}
+#ve1160 .span39 {
+  color : #ffffff;
+}
+#ve1160 .span38 {
+  font-weight : bold;
+}
+#ve1160 .span37 {
+  color : #dd5757;
+}
+#ve1160 .span36 {
+  color : #ffffff;
+}
+#ve1160 .span35 {
+  color : #ffffff;
+}
+#ve1160 .span34 {
+  font-weight : bold;
+}
+#ve1160 .span33 {
+  color : #ff8224;
+}
+#ve1160 .span32 {
+  color : #ffffff;
+}
+#ve512 .Container {
+  background-color : #000000;
+  transparency : 0.5;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve822 .GraphDataStyle2 {
+  marker-color : #17785F;
+  text-color : #17785F;
+  line-color : #17785F;
+}
+#ve1160 .span31 {
+  color : #ffffff;
+}
+#ve822 .Container {
+  background-color : #F8F9FA;
+  transparency : 0.5;
+  border-color : #FFFFFF;
+  border-width : 1px;
+}
+#ve822 .GraphDataStyle1 {
+  marker-color : #F8F9FA;
+  text-color : #F8F9FA;
+  line-color : #F8F9FA;
+}
+#ve1160 .span30 {
+  font-weight : bold;
+}
+#ve822 .GraphDataStyle4 {
+  marker-color : #6D69FF;
+  text-color : #6D69FF;
+  line-color : #6D69FF;
+}
+#ve822 .GraphDataStyle3 {
+  marker-color : #33A3FF;
+  text-color : #33A3FF;
+  line-color : #33A3FF;
+}
+#ve2060 .GraphSkin {
+  data-skin : CRISP;
+}
+#ve692 .GraphDataStyleDefault {
+  marker-symbol : hexagonfilled;
+}
+#ve512 .GraphSkin {
+  data-skin : FLAT;
+}
+.GraphDataStyle1 {
+  fill-color : #548FCA;
+}
+#ve1279 .styleForTitle_span11 {
+  color : #ffffff;
+  font-weight : bold;
+}
+#ve1618 .styleForTitle_span12 {
+  color : #ecf0f1;
+  font-size : 10pt;
+}
+#ve512 .styleForTitle_paragraph1 {
+  text-align : right;
+}
+#ve144 .styleForTitle_span6 {
+  color : #ffffff;
+}
+#ve2096 .BorderLines {
+  line-color : #FFFFFF;
+}
+#ve1160 .ReportElementContainer {
+  padding : 5px;
+}
+#ve2202 .GraphSkin {
+  data-skin : NONE;
+}
+.NodeLabel {
+  text-color : #000000;
+}
+.LabelText {
+  text-color : #000000;
+}
+#ve2584 .Table {
+  wrap-text : normal;
+  display-opts : retainnewline;
+}
+#ve1160 .span41 {
+  color : #ffffff;
+}
+#ve1160 .span40 {
+  font-size : 10pt;
+}
+#ve128 .LegendFill {
+  transparency : 0.2;
+  fill-color : #FFFFFF;
+  frame-border : true;
+}
+#ve232 .span1 {
+  color : #ffffff;
+}
+#ve232 .span2 {
+  font-size : 28pt;
+}
+#ve232 .span5 {
+  font-size : 40pt;
+}
+#ve232 .span6 {
+  font-weight : bold;
+}
+#ve1173 .styleForTitle_span10 {
+  color : #ffffff;
+  font-weight : bold;
+}
+#ve232 .span3 {
+  font-weight : bold;
+}
+#ve232 .span4 {
+  color : #ffffff;
+}
+.TwoColorRamp {
+  fill-gradient-start-color : #C4DBEF;
+  fill-gradient-end-color : #548FCA;
+}
+#vi6 .ReportPagePadding {
+  padding : 0px;
+}
+#ve822 .styleForTitle_span16 {
+  color : #000000;
+}
+#ve2096 .TwoColorRamp1 {
+  fill-gradient-start-color : #F9EDC6;
+  fill-gradient-end-color : #DD5757;
+}
